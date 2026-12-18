@@ -1,0 +1,48 @@
+{
+  "started": "2026-12-13T19:10:04.868111+00:00",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.13.0",
+    "peft": "0.19.1",
+    "accelerate": "1.15.0",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3"
+  },
+  "gpu": "Tesla T4",
+  "model": "Qwen/Qwen3.5-2B",
+  "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "prompt_mode": "chat",
+  "batch_size": 16,
+  "dtype": "float16",
+  "generation": {
+    "do_sample": false,
+    "temperature": 0.0,
+    "max_new_tokens": 8
+  },
+  "inputs": {
+    "baseline": {
+      "adapter_model.safetensors": "55eede37a7d2b839f3b38314ffd62365ed4372db035c3b7092b38ba2591753cf",
+      "adapter_config.json": "2c142aa2e1c5455008d477c3edb7e97f55e34a309113f7db2b88896e9b553f0f",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    },
+    "verified": {
+      "adapter_model.safetensors": "3851f53ec24ec1140d90f84936e0ba9e8245d1c44f390daf2a65b30198cf43b0",
+      "adapter_config.json": "ddd861c094b7a93b8d6c69b978f38415d665dd4a2521f9df28aced2c51279771",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10",
+      "held_out_test.jsonl": "a974e2868d9f1077b6b5e30f90b64a03a4bcab41c313977e18b81fb02335f1ae"
+    }
+  },
+  "synthetic_only": false,
+  "finished": "2026-12-13T19:16:54.522743+00:00"
+}

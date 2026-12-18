@@ -1,0 +1,26 @@
+{
+  "id": "adityakymarmishra/thrive-ade-four",
+  "id_no": 152078711,
+  "title": "THRIVE ADE Four",
+  "code_file": "thrive-ade-four.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "adityakymarmishra/thrive-ade-baseline",
+    "adityakymarmishra/thrive-ade-clean",
+    "adityakymarmishra/thrive-ade-random-control",
+    "adityakymarmishra/thrive-ade-verified"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4"
+}

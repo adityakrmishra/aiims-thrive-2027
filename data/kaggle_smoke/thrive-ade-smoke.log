@@ -1,0 +1,58 @@
+[{"stream_name":"stdout","time":2.140472318,"data":"Validated private inputs for smoke\n"}
+,{"stream_name":"stdout","time":2.919784424,"data":"Found existing installation: torchao 0.10.0\n"}
+,{"stream_name":"stdout","time":3.679717293,"data":"Uninstalling torchao-0.10.0:\n"}
+,{"stream_name":"stdout","time":4.006427512,"data":"  Successfully uninstalled torchao-0.10.0\n"}
+,{"stream_name":"stdout","time":28.272247057,"data":"{\n"}
+,{"stream_name":"stdout","time":28.272282434,"data":"  \"started\": \"2026-12-13T18:31:07.197432+00:00\",\n"}
+,{"stream_name":"stdout","time":28.27228792,"data":"  \"platform\": \"Linux-6.18.55+-x86_64-with-glibc2.39\",\n"}
+,{"stream_name":"stdout","time":28.272292346,"data":"  \"packages\": {\n"}
+,{"stream_name":"stdout","time":28.272296359,"data":"    \"torch\": \"2.11.0+cu130\",\n"}
+,{"stream_name":"stdout","time":28.272299815,"data":"    \"transformers\": \"5.13.0\",\n"}
+,{"stream_name":"stdout","time":28.272303257,"data":"    \"peft\": \"0.19.1\",\n"}
+,{"stream_name":"stdout","time":28.272306625,"data":"    \"accelerate\": \"1.15.0\",\n"}
+,{"stream_name":"stdout","time":28.272310062,"data":"    \"numpy\": \"2.1.3\",\n"}
+,{"stream_name":"stdout","time":28.272313379,"data":"    \"pandas\": \"2.3.3\",\n"}
+,{"stream_name":"stdout","time":28.272316725,"data":"    \"scikit-learn\": \"1.6.1\",\n"}
+,{"stream_name":"stdout","time":28.272320028,"data":"    \"scipy\": \"1.16.3\"\n"}
+,{"stream_name":"stdout","time":28.272323398,"data":"  },\n"}
+,{"stream_name":"stdout","time":28.272326575,"data":"  \"gpu\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":28.272357515,"data":"  \"model\": \"Qwen/Qwen3.5-2B\",\n"}
+,{"stream_name":"stdout","time":28.272374457,"data":"  \"revision\": \"15852e8c16360a2fea060d615a32b45270f8a8fc\",\n"}
+,{"stream_name":"stdout","time":28.272378669,"data":"  \"prompt_mode\": \"chat\",\n"}
+,{"stream_name":"stdout","time":28.272382962000002,"data":"  \"batch_size\": 16,\n"}
+,{"stream_name":"stdout","time":28.27238688,"data":"  \"dtype\": \"float16\",\n"}
+,{"stream_name":"stdout","time":28.272391432,"data":"  \"generation\": {\n"}
+,{"stream_name":"stdout","time":28.272394694,"data":"    \"do_sample\": false,\n"}
+,{"stream_name":"stdout","time":28.272398014,"data":"    \"temperature\": 0.0,\n"}
+,{"stream_name":"stdout","time":28.272401238,"data":"    \"max_new_tokens\": 8\n"}
+,{"stream_name":"stdout","time":28.272404516,"data":"  },\n"}
+,{"stream_name":"stdout","time":28.272407663,"data":"  \"inputs\": {\n"}
+,{"stream_name":"stdout","time":28.272410872000002,"data":"    \"baseline\": {\n"}
+,{"stream_name":"stdout","time":28.27241414,"data":"      \"adapter_model.safetensors\": \"55eede37a7d2b839f3b38314ffd62365ed4372db035c3b7092b38ba2591753cf\",\n"}
+,{"stream_name":"stdout","time":28.272417723,"data":"      \"adapter_config.json\": \"2c142aa2e1c5455008d477c3edb7e97f55e34a309113f7db2b88896e9b553f0f\",\n"}
+,{"stream_name":"stdout","time":28.272421285,"data":"      \"config.json\": \"7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63\",\n"}
+,{"stream_name":"stdout","time":28.272424758,"data":"      \"tokenizer.json\": \"06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523\",\n"}
+,{"stream_name":"stdout","time":28.272428233,"data":"      \"tokenizer_config.json\": \"00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2\",\n"}
+,{"stream_name":"stdout","time":28.272431707,"data":"      \"chat_template.jinja\": \"d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364\",\n"}
+,{"stream_name":"stdout","time":28.272435169,"data":"      \"special_tokens_map.json\": \"b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10\"\n"}
+,{"stream_name":"stdout","time":28.272455995,"data":"    }\n"}
+,{"stream_name":"stdout","time":28.272471815,"data":"  },\n"}
+,{"stream_name":"stdout","time":28.272475503,"data":"  \"synthetic_only\": true\n"}
+,{"stream_name":"stdout","time":28.272479541,"data":"}\n"}
+,{"stream_name":"stdout","time":46.770854599,"data":"Loading Qwen/Qwen3.5-2B 15852e8c16360a2fea060d615a32b45270f8a8fc\n"}
+,{"stream_name":"stderr","time":46.923166328,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":123.948403819,"data":"[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d\n"}
+,{"stream_name":"stderr","time":126.336291158,"data":"\rLoading weights:   0%|          | 0/617 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/617 [00:01\u003c14:39,  1.43s/it]\rLoading weights:  44%|████▍     | 273/617 [00:01\u003c00:01, 242.34it/s]\rLoading weights:  65%|██████▍   | 401/617 [00:01\u003c00:00, 321.04it/s]\rLoading weights:  82%|████████▏ | 506/617 [00:01\u003c00:00, 410.45it/s]\rLoading weights:  99%|█████████▉| 610/617 [00:01\u003c00:00, 498.06it/s]\rLoading weights: 100%|██████████| 617/617 [00:01\u003c00:00, 312.45it/s]\n"}
+,{"stream_name":"stdout","time":126.926438865,"data":"Validated all 192 adapter tensors\n"}
+,{"stream_name":"stderr","time":126.967206982,"data":"[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":131.374084668,"data":"Decoded 2 of 2\n"}
+,{"stream_name":"stdout","time":131.374160936,"data":"Synthetic probe chat ['Yes', 'No']\n"}
+,{"stream_name":"stdout","time":131.958156273,"data":"Decoded 2 of 2\n"}
+,{"stream_name":"stdout","time":131.958192134,"data":"Synthetic probe raw ['\\n\\n\u003cthink\u003e\\nThinking Process:\\n\\n1', '\\n\\n\u003cthink\u003e\\nThinking Process:\\n\\n1']\n"}
+,{"stream_name":"stderr","time":139.287573129,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":139.287613067,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":139.494432456,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":139.494491368,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":140.226872748,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":141.301567993,"data":"[NbConvertApp] Writing 396429 bytes to __results__.html\n"}
+]

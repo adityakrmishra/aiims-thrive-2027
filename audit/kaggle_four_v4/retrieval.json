@@ -1,0 +1,59 @@
+{
+  "checked": "2026-12-17T07:43:56.981295+05:30",
+  "ref": "adityakymarmishra/thrive-ade-four/4",
+  "source_sha256_normalized": "dada4ca60b6d1917a4e87ca95235794937b558e9a6cd9ad32845b9c76bf45f5b",
+  "is_private": true,
+  "outputs": {
+    "baseline_raw.json": {
+      "bytes": 19617,
+      "sha256": "ed62c2def28fb86ecc87fe34f6ea5ca8ce9280ff406e9b0ca388d90e7c7fce25"
+    },
+    "clean_raw.json": {
+      "bytes": 19357,
+      "sha256": "77a1e83c02a5eb8a3d0efe34d0af939176b7714fccfe4e0a27fcdf7aeeeb4576"
+    },
+    "eval_predictions.jsonl": {
+      "bytes": 1919253,
+      "sha256": "6269c85bcbb2d3d1b501787f8a3d228318e038a14a11edf97ce5f1759765fa29"
+    },
+    "final_results.json": {
+      "bytes": 6365,
+      "sha256": "dc7f4528b34685c537087fbf70ad135a3fff6b2a9cca26be299774fba576dbaa"
+    },
+    "local_audit.json": {
+      "bytes": 5817,
+      "sha256": "eb779a4ff706ea641b94970b5223c66f2805033152ec00bb038f17d438591192"
+    },
+    "random_control_raw.json": {
+      "bytes": 19740,
+      "sha256": "273fd8c9c64c59734cf7d04ebc7786494106f8cb878c363f0838694f78f98811"
+    },
+    "run_manifest.json": {
+      "bytes": 4327,
+      "sha256": "6f577ac56975d43c84ed6e4562db95a7e0dd49eb21f39d6ec4fb35cffaa68c24"
+    },
+    "thrive-ade-four.log": {
+      "bytes": 22874,
+      "sha256": "01f8f8639f2057a9c36f596e129c94cf3fee86d22f9bf73137cca5fd16f5dfc8"
+    },
+    "verified_raw.json": {
+      "bytes": 19364,
+      "sha256": "12676f70cfea8d7a95d33106a270936ab9dcbf09c62ef7b2d919261868db9d45"
+    }
+  },
+  "raw_changes_from_version_3": {
+    "clean": 0,
+    "baseline": 0,
+    "random_control": 0,
+    "verified": 0
+  },
+  "original_pair_unchanged": {
+    "run_manifest.json": "104e57485f0215e351a4ad1553b55256ef7a94e645a929358b2edb497cbb2ec0",
+    "baseline_raw.json": "ed62c2def28fb86ecc87fe34f6ea5ca8ce9280ff406e9b0ca388d90e7c7fce25",
+    "verified_raw.json": "12676f70cfea8d7a95d33106a270936ab9dcbf09c62ef7b2d919261868db9d45",
+    "eval_predictions.jsonl": "d21e1a31397123e38ab561838ca993692c98da36de304491f230184712c67cad",
+    "final_results.json": "46df9b0401f69526c1206c9369cf4611701e1c158005a0f1c78d857ace47462c",
+    "local_audit.json": "17d8f89de77d018a7caa5e1a42d42089ae9e32ee45b9e4a8e77800e7ea7e457a",
+    "thrive-ade-evaluation.log": "cb6f574b5db233729611773377325c47b00304580a33993e067a5f6f973fd67b"
+  }
+}

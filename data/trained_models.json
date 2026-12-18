@@ -1,0 +1,973 @@
+{
+  "baseline": {
+    "run_name": "ade-baseline",
+    "source_file": "data/noisy_train.jsonl",
+    "prompt_completion_file": "data/baseline_train_pc.jsonl",
+    "num_rows": 17761,
+    "dataset_upload_state": "uploaded",
+    "dataset_id": "f74a8f39-2d73-473d-900b-d57330237d80",
+    "dataset_status": "succeeded",
+    "dataset_row_count": 17761,
+    "idempotency_key": "ade-baseline-3961e587eded",
+    "requested_config": {
+      "dataset_id": "f74a8f39-2d73-473d-900b-d57330237d80",
+      "model": "Qwen/Qwen3.5-2B",
+      "training_method": "instruction",
+      "data_format": "instruction",
+      "hyperparams": {
+        "training_type": "lora",
+        "n_epochs": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": "max",
+        "lora_r": 16.0,
+        "lora_alpha": 32.0,
+        "lora_dropout": 0.0,
+        "lora_trainable_modules": "all-linear",
+        "lr_scheduler_type": "cosine",
+        "min_lr_ratio": 0.1,
+        "scheduler_num_cycles": 0.5,
+        "warmup_ratio": 0.1,
+        "max_grad_norm": 1.0,
+        "weight_decay": 0.0,
+        "train_on_inputs": false
+      },
+      "augmentation_domain_rows": 0,
+      "augmentation_general_rows": 0,
+      "max_iterations": 1
+    },
+    "submission_state": "submitted",
+    "submitted_at_utc": "2026-12-13T17:50:11.392349+00:00",
+    "experiment_id": "56871364-024b-432c-b02d-d972dee910db",
+    "model": "Qwen/Qwen3.5-2B",
+    "status": "succeeded",
+    "best_win_rate": 0.4829,
+    "iterations_completed": 1.0,
+    "max_iterations": 1.0,
+    "target_win_rate": 0.7,
+    "training_method": "instruction",
+    "best_hyperparams": {
+      "training_type": "lora",
+      "n_epochs": 1.0,
+      "learning_rate": 1e-05,
+      "batch_size": "max",
+      "lora_r": 16.0,
+      "lora_alpha": 32.0,
+      "lora_dropout": 0.0,
+      "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+      "lr_scheduler_type": "cosine",
+      "min_lr_ratio": 0.1,
+      "scheduler_num_cycles": 0.5,
+      "warmup_ratio": 0.1,
+      "max_grad_norm": 1.0,
+      "weight_decay": 0.0,
+      "train_on_inputs": false,
+      "dpo_beta": null,
+      "dpo_normalize_logratios_by_length": null,
+      "rpo_alpha": null,
+      "simpo_gamma": null
+    },
+    "download_available": true,
+    "created_at": "2026-12-13 17:50:13.005000+00:00",
+    "completed_at": "2026-12-13 18:07:07.782000+00:00",
+    "error": null,
+    "status_history": [
+      {
+        "timestamp_utc": "2026-12-13T17:50:12.283330+00:00",
+        "status": "running",
+        "iterations_completed": 0.0,
+        "best_win_rate": null
+      },
+      {
+        "timestamp_utc": "2026-12-13T18:07:27.853471+00:00",
+        "status": "succeeded",
+        "iterations_completed": 1.0,
+        "best_win_rate": 0.4829
+      }
+    ],
+    "duration_seconds": 1014.78,
+    "hyperparam_drift": {
+      "lora_trainable_modules": {
+        "requested": "all-linear",
+        "actual": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj"
+      }
+    },
+    "checkpoint_archive": "data/checkpoints/ade-baseline.tgz",
+    "checkpoint_size_bytes": 43877914,
+    "checkpoint_sha256": "8ddb2e409861c74411d4e8626b52f7812810bae7b847f81fdccf1083102fad37",
+    "checkpoint_inspection": {
+      "archive_path": "data/checkpoints/ade-baseline.tgz",
+      "archive_compression": "zstd",
+      "archive_size_bytes": 43877914,
+      "archive_size_mib": 41.85,
+      "archive_sha256": "8ddb2e409861c74411d4e8626b52f7812810bae7b847f81fdccf1083102fad37",
+      "extract_dir": "data/checkpoints/ade-baseline",
+      "archive_contents": [
+        {
+          "name": "./",
+          "size_bytes": null,
+          "is_dir": true
+        },
+        {
+          "name": "./README.md",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./adapter_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./adapter_model.safetensors",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./chat_template.jinja",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./preprocessor_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./processor_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./special_tokens_map.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./tokenizer.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./tokenizer_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./trainer_state.json",
+          "size_bytes": null,
+          "is_dir": false
+        }
+      ],
+      "extracted_files": [
+        "adapter_config.json",
+        "adapter_model.safetensors",
+        "chat_template.jinja",
+        "config.json",
+        "preprocessor_config.json",
+        "processor_config.json",
+        "README.md",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "trainer_state.json"
+      ],
+      "weight_files": [
+        {
+          "path": "adapter_model.safetensors",
+          "size_bytes": 43675104,
+          "format": "safetensors"
+        }
+      ],
+      "structure_type": "peft_adapter",
+      "base_model_config": {
+        "adapter_config": {
+          "base_model_name_or_path": "togethercomputer/Qwen3.5-2B",
+          "peft_type": "LORA",
+          "task_type": "CAUSAL_LM",
+          "r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "v_proj",
+            "k_proj",
+            "down_proj",
+            "up_proj",
+            "o_proj",
+            "q_proj",
+            "gate_proj"
+          ],
+          "bias": "none"
+        },
+        "model_config": {
+          "model_type": "qwen3_5",
+          "architectures": [
+            "Qwen3_5ForConditionalGeneration"
+          ],
+          "torch_dtype": "bfloat16"
+        }
+      },
+      "tokenizer_files": [
+        "chat_template.jinja",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "metadata_files": [
+        "README.md",
+        "trainer_state.json"
+      ],
+      "kaggle_metadata": {
+        "tokenizer_class": "Qwen2Tokenizer",
+        "has_chat_template": true,
+        "chat_template_mentions_think": true,
+        "generation_config": null,
+        "trainer_state_summary": {
+          "global_step": 21,
+          "epoch": 1.0,
+          "best_metric": null,
+          "best_model_checkpoint": null
+        }
+      }
+    }
+  },
+  "shared_protocol": {
+    "base_model": "Qwen/Qwen3.5-2B",
+    "training_method": "instruction",
+    "data_format": "instruction",
+    "processing_mode": "raw",
+    "augmentation_domain_rows": 0,
+    "augmentation_general_rows": 0,
+    "max_iterations": 1,
+    "hyperparams_source": "recommend_hyperparams(dataset_id=f74a8f39-2d73-473d-900b-d57330237d80, model=Qwen/Qwen3.5-2B)",
+    "shared_hyperparams": {
+      "training_type": "lora",
+      "n_epochs": 1.0,
+      "learning_rate": 1e-05,
+      "batch_size": "max",
+      "lora_r": 16.0,
+      "lora_alpha": 32.0,
+      "lora_dropout": 0.0,
+      "lora_trainable_modules": "all-linear",
+      "lr_scheduler_type": "cosine",
+      "min_lr_ratio": 0.1,
+      "scheduler_num_cycles": 0.5,
+      "warmup_ratio": 0.1,
+      "max_grad_norm": 1.0,
+      "weight_decay": 0.0,
+      "train_on_inputs": false
+    }
+  },
+  "verified": {
+    "run_name": "ade-verified",
+    "source_file": "data/verified_train.jsonl",
+    "prompt_completion_file": "data/verified_train_pc.jsonl",
+    "num_rows": 14209,
+    "dataset_upload_state": "uploaded",
+    "dataset_id": "eb718283-2da4-4659-9a1d-e6b2dc3741b9",
+    "dataset_status": "succeeded",
+    "dataset_row_count": 14209,
+    "idempotency_key": "ade-verified-9c62c529b277",
+    "requested_config": {
+      "dataset_id": "eb718283-2da4-4659-9a1d-e6b2dc3741b9",
+      "model": "Qwen/Qwen3.5-2B",
+      "training_method": "instruction",
+      "data_format": "instruction",
+      "hyperparams": {
+        "training_type": "lora",
+        "n_epochs": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": "max",
+        "lora_r": 16.0,
+        "lora_alpha": 32.0,
+        "lora_dropout": 0.0,
+        "lora_trainable_modules": "all-linear",
+        "lr_scheduler_type": "cosine",
+        "min_lr_ratio": 0.1,
+        "scheduler_num_cycles": 0.5,
+        "warmup_ratio": 0.1,
+        "max_grad_norm": 1.0,
+        "weight_decay": 0.0,
+        "train_on_inputs": false
+      },
+      "augmentation_domain_rows": 0,
+      "augmentation_general_rows": 0,
+      "max_iterations": 1
+    },
+    "submission_state": "submitted",
+    "submitted_at_utc": "2026-12-13T18:22:20.026603+00:00",
+    "experiment_id": "cb90c974-cc85-4d5d-8224-1c0c06498102",
+    "model": "Qwen/Qwen3.5-2B",
+    "status": "succeeded",
+    "best_win_rate": 0.5077,
+    "iterations_completed": 1.0,
+    "max_iterations": 1.0,
+    "target_win_rate": 0.7,
+    "training_method": "instruction",
+    "best_hyperparams": {
+      "training_type": "lora",
+      "n_epochs": 1.0,
+      "learning_rate": 1e-05,
+      "batch_size": "max",
+      "lora_r": 16.0,
+      "lora_alpha": 32.0,
+      "lora_dropout": 0.0,
+      "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+      "lr_scheduler_type": "cosine",
+      "min_lr_ratio": 0.1,
+      "scheduler_num_cycles": 0.5,
+      "warmup_ratio": 0.1,
+      "max_grad_norm": 1.0,
+      "weight_decay": 0.0,
+      "train_on_inputs": false,
+      "dpo_beta": null,
+      "dpo_normalize_logratios_by_length": null,
+      "rpo_alpha": null,
+      "simpo_gamma": null
+    },
+    "download_available": true,
+    "created_at": "2026-12-13 18:22:21.566000+00:00",
+    "completed_at": "2026-12-13 18:40:07.909000+00:00",
+    "error": null,
+    "status_history": [
+      {
+        "timestamp_utc": "2026-12-13T18:22:20.866636+00:00",
+        "status": "running",
+        "iterations_completed": 0.0,
+        "best_win_rate": null
+      },
+      {
+        "timestamp_utc": "2026-12-13T18:40:16.605737+00:00",
+        "status": "succeeded",
+        "iterations_completed": 1.0,
+        "best_win_rate": 0.5077
+      }
+    ],
+    "duration_seconds": 1066.34,
+    "hyperparam_drift": {
+      "lora_trainable_modules": {
+        "requested": "all-linear",
+        "actual": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj"
+      }
+    },
+    "checkpoint_archive": "data/checkpoints/ade-verified.tgz",
+    "checkpoint_size_bytes": 44255655,
+    "checkpoint_sha256": "686b8546e701cdee41e7d5c4162e00899b1b0da84bab2a74557ff5935bda8208",
+    "checkpoint_inspection": {
+      "archive_path": "data/checkpoints/ade-verified.tgz",
+      "archive_compression": "zstd",
+      "archive_size_bytes": 44255655,
+      "archive_size_mib": 42.21,
+      "archive_sha256": "686b8546e701cdee41e7d5c4162e00899b1b0da84bab2a74557ff5935bda8208",
+      "extract_dir": "data/checkpoints/ade-verified",
+      "archive_contents": [
+        {
+          "name": "./",
+          "size_bytes": null,
+          "is_dir": true
+        },
+        {
+          "name": "./README.md",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./adapter_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./adapter_model.safetensors",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./chat_template.jinja",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./preprocessor_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./processor_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./special_tokens_map.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./tokenizer.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./tokenizer_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./trainer_state.json",
+          "size_bytes": null,
+          "is_dir": false
+        }
+      ],
+      "extracted_files": [
+        "adapter_config.json",
+        "adapter_model.safetensors",
+        "chat_template.jinja",
+        "config.json",
+        "preprocessor_config.json",
+        "processor_config.json",
+        "README.md",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "trainer_state.json"
+      ],
+      "weight_files": [
+        {
+          "path": "adapter_model.safetensors",
+          "size_bytes": 43675104,
+          "format": "safetensors"
+        }
+      ],
+      "structure_type": "peft_adapter",
+      "base_model_config": {
+        "adapter_config": {
+          "base_model_name_or_path": "togethercomputer/Qwen3.5-2B",
+          "peft_type": "LORA",
+          "task_type": "CAUSAL_LM",
+          "r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "v_proj",
+            "up_proj",
+            "k_proj",
+            "q_proj",
+            "down_proj",
+            "gate_proj",
+            "o_proj"
+          ],
+          "bias": "none"
+        },
+        "model_config": {
+          "model_type": "qwen3_5",
+          "architectures": [
+            "Qwen3_5ForConditionalGeneration"
+          ],
+          "torch_dtype": "bfloat16"
+        }
+      },
+      "tokenizer_files": [
+        "chat_template.jinja",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "metadata_files": [
+        "README.md",
+        "trainer_state.json"
+      ],
+      "kaggle_metadata": {
+        "tokenizer_class": "Qwen2Tokenizer",
+        "has_chat_template": true,
+        "chat_template_mentions_think": true,
+        "generation_config": null,
+        "trainer_state_summary": {
+          "global_step": 21,
+          "epoch": 1.0,
+          "best_metric": null,
+          "best_model_checkpoint": null
+        }
+      }
+    }
+  },
+  "clean": {
+    "run_name": "ade-clean",
+    "source_file": "data/baseline_train.jsonl",
+    "prompt_completion_file": "data/clean_train_pc.jsonl",
+    "num_rows": 17761,
+    "dataset_upload_state": "uploaded",
+    "dataset_id": "8c72631b-86fa-4b99-af49-d923df64dc82",
+    "dataset_status": "succeeded",
+    "dataset_row_count": 17761,
+    "idempotency_key": "ade-clean-27b110ebbecd",
+    "requested_config": {
+      "dataset_id": "8c72631b-86fa-4b99-af49-d923df64dc82",
+      "model": "Qwen/Qwen3.5-2B",
+      "training_method": "instruction",
+      "data_format": "instruction",
+      "hyperparams": {
+        "training_type": "lora",
+        "n_epochs": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": "max",
+        "lora_r": 16.0,
+        "lora_alpha": 32.0,
+        "lora_dropout": 0.0,
+        "lora_trainable_modules": "all-linear",
+        "lr_scheduler_type": "cosine",
+        "min_lr_ratio": 0.1,
+        "scheduler_num_cycles": 0.5,
+        "warmup_ratio": 0.1,
+        "max_grad_norm": 1.0,
+        "weight_decay": 0.0,
+        "train_on_inputs": false
+      },
+      "augmentation_domain_rows": 0,
+      "augmentation_general_rows": 0,
+      "max_iterations": 1
+    },
+    "submission_state": "submitted",
+    "submitted_at_utc": "2026-12-14T09:51:19.527262+00:00",
+    "experiment_id": "8d663df5-f375-48cd-98a2-be42fb18c4cf",
+    "model": "Qwen/Qwen3.5-2B",
+    "status": "succeeded",
+    "best_win_rate": 0.513,
+    "iterations_completed": 1.0,
+    "max_iterations": 1.0,
+    "target_win_rate": 0.7,
+    "training_method": "instruction",
+    "best_hyperparams": {
+      "training_type": "lora",
+      "n_epochs": 1.0,
+      "learning_rate": 1e-05,
+      "batch_size": "max",
+      "lora_r": 16.0,
+      "lora_alpha": 32.0,
+      "lora_dropout": 0.0,
+      "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+      "lr_scheduler_type": "cosine",
+      "min_lr_ratio": 0.1,
+      "scheduler_num_cycles": 0.5,
+      "warmup_ratio": 0.1,
+      "max_grad_norm": 1.0,
+      "weight_decay": 0.0,
+      "train_on_inputs": false,
+      "dpo_beta": null,
+      "dpo_normalize_logratios_by_length": null,
+      "rpo_alpha": null,
+      "simpo_gamma": null
+    },
+    "download_available": true,
+    "created_at": "2026-12-14 09:51:21.565000+00:00",
+    "completed_at": "2026-12-14 10:08:18.897000+00:00",
+    "error": null,
+    "status_history": [
+      {
+        "timestamp_utc": "2026-12-14T09:51:21.352024+00:00",
+        "status": "running",
+        "iterations_completed": 0.0,
+        "best_win_rate": null
+      },
+      {
+        "timestamp_utc": "2026-12-14T10:08:28.416165+00:00",
+        "status": "succeeded",
+        "iterations_completed": 1.0,
+        "best_win_rate": 0.513
+      }
+    ],
+    "duration_seconds": 1017.33,
+    "hyperparam_drift": {
+      "lora_trainable_modules": {
+        "requested": "all-linear",
+        "actual": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj"
+      }
+    },
+    "checkpoint_archive": "data/checkpoints/ade-clean.tgz",
+    "checkpoint_size_bytes": 44195753,
+    "checkpoint_sha256": "07a8f5d660969ec2cee41554034d8421868b56f6dd628007a39c9ebc1d63bede",
+    "checkpoint_inspection": {
+      "archive_path": "data/checkpoints/ade-clean.tgz",
+      "archive_compression": "zstd",
+      "archive_size_bytes": 44195753,
+      "archive_size_mib": 42.15,
+      "archive_sha256": "07a8f5d660969ec2cee41554034d8421868b56f6dd628007a39c9ebc1d63bede",
+      "extract_dir": "data/checkpoints/ade-clean",
+      "archive_contents": [
+        {
+          "name": "./",
+          "size_bytes": null,
+          "is_dir": true
+        },
+        {
+          "name": "./README.md",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./adapter_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./adapter_model.safetensors",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./chat_template.jinja",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./preprocessor_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./processor_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./special_tokens_map.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./tokenizer.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./tokenizer_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./trainer_state.json",
+          "size_bytes": null,
+          "is_dir": false
+        }
+      ],
+      "extracted_files": [
+        "adapter_config.json",
+        "adapter_model.safetensors",
+        "chat_template.jinja",
+        "config.json",
+        "preprocessor_config.json",
+        "processor_config.json",
+        "README.md",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "trainer_state.json"
+      ],
+      "weight_files": [
+        {
+          "path": "adapter_model.safetensors",
+          "size_bytes": 43675104,
+          "format": "safetensors"
+        }
+      ],
+      "structure_type": "peft_adapter",
+      "base_model_config": {
+        "adapter_config": {
+          "base_model_name_or_path": "togethercomputer/Qwen3.5-2B",
+          "peft_type": "LORA",
+          "task_type": "CAUSAL_LM",
+          "r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "gate_proj",
+            "up_proj",
+            "k_proj",
+            "o_proj",
+            "down_proj",
+            "v_proj"
+          ],
+          "bias": "none"
+        },
+        "model_config": {
+          "model_type": "qwen3_5",
+          "architectures": [
+            "Qwen3_5ForConditionalGeneration"
+          ],
+          "torch_dtype": "bfloat16"
+        }
+      },
+      "tokenizer_files": [
+        "chat_template.jinja",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "metadata_files": [
+        "README.md",
+        "trainer_state.json"
+      ],
+      "kaggle_metadata": {
+        "tokenizer_class": "Qwen2Tokenizer",
+        "has_chat_template": true,
+        "chat_template_mentions_think": true,
+        "generation_config": null,
+        "trainer_state_summary": {
+          "global_step": 21,
+          "epoch": 1.0,
+          "best_metric": null,
+          "best_model_checkpoint": null
+        }
+      }
+    }
+  },
+  "random_control": {
+    "run_name": "ade-random-control",
+    "source_file": "data/random_control_train.jsonl",
+    "prompt_completion_file": "data/random_control_train_pc.jsonl",
+    "num_rows": 14209,
+    "dataset_upload_state": "uploaded",
+    "dataset_id": "8e67cfd3-ca3b-4b3d-afff-6471670e27ee",
+    "dataset_status": "succeeded",
+    "dataset_row_count": 14209,
+    "idempotency_key": "ade-random-control-872bf535e011",
+    "requested_config": {
+      "dataset_id": "8e67cfd3-ca3b-4b3d-afff-6471670e27ee",
+      "model": "Qwen/Qwen3.5-2B",
+      "training_method": "instruction",
+      "data_format": "instruction",
+      "hyperparams": {
+        "training_type": "lora",
+        "n_epochs": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": "max",
+        "lora_r": 16.0,
+        "lora_alpha": 32.0,
+        "lora_dropout": 0.0,
+        "lora_trainable_modules": "all-linear",
+        "lr_scheduler_type": "cosine",
+        "min_lr_ratio": 0.1,
+        "scheduler_num_cycles": 0.5,
+        "warmup_ratio": 0.1,
+        "max_grad_norm": 1.0,
+        "weight_decay": 0.0,
+        "train_on_inputs": false
+      },
+      "augmentation_domain_rows": 0,
+      "augmentation_general_rows": 0,
+      "max_iterations": 1
+    },
+    "submission_state": "submitted",
+    "submitted_at_utc": "2026-12-14T10:10:51.817561+00:00",
+    "experiment_id": "c619fb4e-6508-4a27-a778-0a387b69d73b",
+    "model": "Qwen/Qwen3.5-2B",
+    "status": "succeeded",
+    "best_win_rate": 0.4897,
+    "iterations_completed": 1.0,
+    "max_iterations": 1.0,
+    "target_win_rate": 0.7,
+    "training_method": "instruction",
+    "best_hyperparams": {
+      "training_type": "lora",
+      "n_epochs": 1.0,
+      "learning_rate": 1e-05,
+      "batch_size": "max",
+      "lora_r": 16.0,
+      "lora_alpha": 32.0,
+      "lora_dropout": 0.0,
+      "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+      "lr_scheduler_type": "cosine",
+      "min_lr_ratio": 0.1,
+      "scheduler_num_cycles": 0.5,
+      "warmup_ratio": 0.1,
+      "max_grad_norm": 1.0,
+      "weight_decay": 0.0,
+      "train_on_inputs": false,
+      "dpo_beta": null,
+      "dpo_normalize_logratios_by_length": null,
+      "rpo_alpha": null,
+      "simpo_gamma": null
+    },
+    "download_available": true,
+    "created_at": "2026-12-14 10:10:53.585000+00:00",
+    "completed_at": "2026-12-14 10:28:45.546000+00:00",
+    "error": null,
+    "status_history": [
+      {
+        "timestamp_utc": "2026-12-14T10:10:52.607230+00:00",
+        "status": "running",
+        "iterations_completed": 0.0,
+        "best_win_rate": null
+      },
+      {
+        "timestamp_utc": "2026-12-14T10:28:46.424402+00:00",
+        "status": "succeeded",
+        "iterations_completed": 1.0,
+        "best_win_rate": 0.4897
+      }
+    ],
+    "duration_seconds": 1071.96,
+    "hyperparam_drift": {
+      "lora_trainable_modules": {
+        "requested": "all-linear",
+        "actual": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj"
+      }
+    },
+    "checkpoint_archive": "data/checkpoints/ade-random-control.tgz",
+    "checkpoint_size_bytes": 43855854,
+    "checkpoint_sha256": "c59daa11f81b1d3b1abc637464f4f28d4789b5811ee99c6c00a68596e5ad3ffb",
+    "checkpoint_inspection": {
+      "archive_path": "data/checkpoints/ade-random-control.tgz",
+      "archive_compression": "zstd",
+      "archive_size_bytes": 43855854,
+      "archive_size_mib": 41.82,
+      "archive_sha256": "c59daa11f81b1d3b1abc637464f4f28d4789b5811ee99c6c00a68596e5ad3ffb",
+      "extract_dir": "data/checkpoints/ade-random-control",
+      "archive_contents": [
+        {
+          "name": "./",
+          "size_bytes": null,
+          "is_dir": true
+        },
+        {
+          "name": "./README.md",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./adapter_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./adapter_model.safetensors",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./chat_template.jinja",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./preprocessor_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./processor_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./special_tokens_map.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./tokenizer.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./tokenizer_config.json",
+          "size_bytes": null,
+          "is_dir": false
+        },
+        {
+          "name": "./trainer_state.json",
+          "size_bytes": null,
+          "is_dir": false
+        }
+      ],
+      "extracted_files": [
+        "adapter_config.json",
+        "adapter_model.safetensors",
+        "chat_template.jinja",
+        "config.json",
+        "preprocessor_config.json",
+        "processor_config.json",
+        "README.md",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "trainer_state.json"
+      ],
+      "weight_files": [
+        {
+          "path": "adapter_model.safetensors",
+          "size_bytes": 43675104,
+          "format": "safetensors"
+        }
+      ],
+      "structure_type": "peft_adapter",
+      "base_model_config": {
+        "adapter_config": {
+          "base_model_name_or_path": "togethercomputer/Qwen3.5-2B",
+          "peft_type": "LORA",
+          "task_type": "CAUSAL_LM",
+          "r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "v_proj",
+            "q_proj",
+            "k_proj",
+            "o_proj",
+            "down_proj",
+            "up_proj",
+            "gate_proj"
+          ],
+          "bias": "none"
+        },
+        "model_config": {
+          "model_type": "qwen3_5",
+          "architectures": [
+            "Qwen3_5ForConditionalGeneration"
+          ],
+          "torch_dtype": "bfloat16"
+        }
+      },
+      "tokenizer_files": [
+        "chat_template.jinja",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "metadata_files": [
+        "README.md",
+        "trainer_state.json"
+      ],
+      "kaggle_metadata": {
+        "tokenizer_class": "Qwen2Tokenizer",
+        "has_chat_template": true,
+        "chat_template_mentions_think": true,
+        "generation_config": null,
+        "trainer_state_summary": {
+          "global_step": 21,
+          "epoch": 1.0,
+          "best_metric": null,
+          "best_model_checkpoint": null
+        }
+      }
+    }
+  }
+}

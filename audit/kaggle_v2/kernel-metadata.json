@@ -1,0 +1,1 @@
+{"id": "adityakymarmishra/thrive-ade-evaluation", "title": "THRIVE ADE Evaluation", "code_file": "evaluate.py", "language": "python", "kernel_type": "script", "is_private": true, "enable_internet": true, "enable_gpu": true, "dataset_sources": ["adityakymarmishra/thrive-ade-baseline", "adityakymarmishra/thrive-ade-verified"]}

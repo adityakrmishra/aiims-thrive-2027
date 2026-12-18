@@ -1,0 +1,34 @@
+{
+  "audited_utc": "2026-12-13T19:19:33.919286+00:00",
+  "test_sha256": "a974e2868d9f1077b6b5e30f90b64a03a4bcab41c313977e18b81fb02335f1ae",
+  "n_paired": 3135,
+  "files": {
+    "eval_predictions.jsonl": "d21e1a31397123e38ab561838ca993692c98da36de304491f230184712c67cad",
+    "baseline_raw.json": "ed62c2def28fb86ecc87fe34f6ea5ca8ce9280ff406e9b0ca388d90e7c7fce25",
+    "verified_raw.json": "12676f70cfea8d7a95d33106a270936ab9dcbf09c62ef7b2d919261868db9d45",
+    "final_results.json": "46df9b0401f69526c1206c9369cf4611701e1c158005a0f1c78d857ace47462c",
+    "run_manifest.json": "104e57485f0215e351a4ad1553b55256ef7a94e645a929358b2edb497cbb2ec0"
+  },
+  "baseline": {
+    "experiment_id": "56871364-024b-432c-b02d-d972dee910db",
+    "archive_sha256": "8ddb2e409861c74411d4e8626b52f7812810bae7b847f81fdccf1083102fad37",
+    "optimizer_steps": 21,
+    "adapter_sha256": "55eede37a7d2b839f3b38314ffd62365ed4372db035c3b7092b38ba2591753cf"
+  },
+  "verified": {
+    "experiment_id": "cb90c974-cc85-4d5d-8224-1c0c06498102",
+    "archive_sha256": "686b8546e701cdee41e7d5c4162e00899b1b0da84bab2a74557ff5935bda8208",
+    "optimizer_steps": 21,
+    "adapter_sha256": "3851f53ec24ec1140d90f84936e0ba9e8245d1c44f390daf2a65b30198cf43b0"
+  },
+  "paired": {
+    "baseline_only_correct": 67,
+    "verified_only_correct": 186,
+    "exact_p": 3.9594989074516826e-14,
+    "replicates": 10000,
+    "interval": [
+      0.0070184946358034465,
+      0.04960752930501237
+    ]
+  }
+}

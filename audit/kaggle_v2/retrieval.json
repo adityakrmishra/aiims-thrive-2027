@@ -1,0 +1,37 @@
+{
+  "ref": "adityakymarmishra/thrive-ade-evaluation/2",
+  "status": "KernelWorkerStatus.COMPLETE",
+  "outputs": {
+    "run_manifest.json": {
+      "local_bytes": 2198,
+      "second_download_identical": true,
+      "sha256": "104e57485f0215e351a4ad1553b55256ef7a94e645a929358b2edb497cbb2ec0",
+      "size_reported_by_list_api": 862
+    },
+    "baseline_raw.json": {
+      "local_bytes": 19617,
+      "second_download_identical": true,
+      "sha256": "ed62c2def28fb86ecc87fe34f6ea5ca8ce9280ff406e9b0ca388d90e7c7fce25",
+      "size_reported_by_list_api": 863
+    },
+    "verified_raw.json": {
+      "local_bytes": 19364,
+      "second_download_identical": true,
+      "sha256": "12676f70cfea8d7a95d33106a270936ab9dcbf09c62ef7b2d919261868db9d45",
+      "size_reported_by_list_api": 863
+    },
+    "eval_predictions.jsonl": {
+      "local_bytes": 1223464,
+      "second_download_identical": true,
+      "sha256": "d21e1a31397123e38ab561838ca993692c98da36de304491f230184712c67cad",
+      "size_reported_by_list_api": 879
+    },
+    "final_results.json": {
+      "local_bytes": 2478,
+      "second_download_identical": true,
+      "sha256": "46df9b0401f69526c1206c9369cf4611701e1c158005a0f1c78d857ace47462c",
+      "size_reported_by_list_api": 865
+    }
+  },
+  "checked": "2026-12-14T00:49:48.587411+05:30"
+}
