@@ -1,0 +1,21 @@
+{
+  "id": "adityakymarmishra/thrive-ade-phase-b-2873740890",
+  "id_no": 152826956,
+  "title": "Thrive Ade Phase B 2873740890",
+  "code_file": "thrive-ade-phase-b-2873740890.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "adityakymarmishra/thrive-ade-phase-b-2873740890-input"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "",
+  "machine_shape": "NvidiaTeslaT4"
+}

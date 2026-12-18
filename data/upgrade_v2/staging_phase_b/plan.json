@@ -1,0 +1,87 @@
+{
+  "conditions": [
+    "prior_matched_noisy",
+    "cleanlab_verified",
+    "asymmetric_fn_noisy",
+    "asymmetric_fn_cleanlab"
+  ],
+  "archives": {
+    "prior_matched_noisy": "aaaab35b84fd0309d0d752274069c37a2a9cbc00e1763c728ac4d6b5416c13e8",
+    "cleanlab_verified": "ba3fdcdd11da9030914d33b56349755ba2db475c86ef0c26377177bee9692611",
+    "asymmetric_fn_noisy": "f9a7a1b216c892833526471215348a4b34504548ecee0cb4929c28e928b3623b",
+    "asymmetric_fn_cleanlab": "a09fc770a9616fa56900f06e4e8f1dcf79ef56f9ec8a4cc52dde556fb6b78d50"
+  },
+  "inputs": {
+    "prior_matched_noisy": {
+      "adapter_config.json": "47a2f7336dec4015d3f9bc965b63a55a51522483bd70cc80418e8b52980fce58",
+      "adapter_model.safetensors": "dd68a387c09c72ddad8049676f4b3cf85a370b06005f91439f278264fc9f8c25",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    },
+    "cleanlab_verified": {
+      "adapter_config.json": "9e0c6ed486d3f6eb856d642b8cee25f4a1f27e066ba90a403b5730ee059d1acc",
+      "adapter_model.safetensors": "8a89ff4a8f33486ae09064d90a4a888bcdef9f11d58a38032e3d3eb66e956210",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    },
+    "asymmetric_fn_noisy": {
+      "adapter_config.json": "03bd6ec3587bc5e73a178bde211c6c16d0e2176d95859a4d505135b1bd6ee47f",
+      "adapter_model.safetensors": "f056bff46c7c8f7eb4c308d29c78c00376844d1174e56468efe76a23fbf54c1b",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    },
+    "asymmetric_fn_cleanlab": {
+      "adapter_config.json": "f30aa00a513ff5b149d2998b00a17c493162a26bb99991abb7e4180752ab09e2",
+      "adapter_model.safetensors": "cb4cf263ace5aa8b246836ff6d7f91289534e29558960f6d1aaac8465f88a0dd",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    }
+  },
+  "weights": {
+    "prior_matched_noisy": "526bddb0d7835192471bdc5ff074f0dc716b43c1f50655c7cf4a61aa6a984003",
+    "cleanlab_verified": "e53ee8e32fe8b198613948cc5ed6ed6fb07f6a1cad45cdfbea6b353e2846e241",
+    "asymmetric_fn_noisy": "413174d931c3152882907c0ca1fa483084c5d49c98ab06be307a4f967de20b27",
+    "asymmetric_fn_cleanlab": "fc2914d3b26fe9b3a2259d51b5c735d5914296e6d8ce9675bd024613f0085e12"
+  },
+  "test_sha256": "a974e2868d9f1077b6b5e30f90b64a03a4bcab41c313977e18b81fb02335f1ae",
+  "parity": {
+    "model": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "generation": {
+      "do_sample": false,
+      "temperature": 0.0,
+      "max_new_tokens": 8
+    },
+    "prompt_template": "Does the following sentence from a medical case report describe a drug-related adverse event? Answer with exactly one word: Yes or No.\n\nSentence: {text}",
+    "enable_thinking": false,
+    "batch_size": 16,
+    "dtype": "float16",
+    "prompt_mode": "chat",
+    "synthetic_only": false
+  },
+  "prior": {
+    "clean": "c5bdd955f0cc5e86bd4dd23cd0969d98cf061eb1c81ce43517429d9ae97cb081",
+    "baseline": "31ccf5db36f5b5961f86467015eb0aa7b0351395727fbc72e05e4150abc42269",
+    "random_control": "02eab2efacda8c4aebe25addfc91b3142ff19531ebe2abf6221cd78ca24ef080",
+    "verified": "f7c8243d2a7b1e9ee74d6cfc288a30c03043a8026e5f4e846b708873d0e8b6ba"
+  },
+  "external_phee": {
+    "status": "BLOCKED",
+    "repo": "sarus-tech/phee",
+    "hub_http": 401,
+    "reason": "Phase A did not produce an external test set.",
+    "schema_manifest_sha256": "05ccea9fd79f0fc1e6f756b8f6df20fe962b309ca6653c83abd7022a1b195453"
+  }
+}

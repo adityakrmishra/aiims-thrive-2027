@@ -1,0 +1,207 @@
+{
+  "seed": 42,
+  "n_bootstrap": 10000,
+  "single_class_draws_replaced": 0,
+  "method": "First minus second. Shared sentence resamples with replacement using NumPy default_rng and linear percentile intervals (2.5%, 97.5%). Resample single-class draws. McNemar uses the exact two-sided binomial test on discordant greedy correctness. No multiplicity adjustment. Skipped contrasts list missing adapters.",
+  "comparisons": {
+    "verified_vs_prior_matched_noisy": {
+      "mcnemar": {
+        "first_only_correct": 407,
+        "second_only_correct": 139,
+        "p_value": 1.7162667450353897e-31
+      },
+      "f1": {
+        "delta": 0.6713153805984102,
+        "ci_95_lower": 0.6375363644554843,
+        "ci_95_upper": 0.7021632299196631
+      },
+      "auroc": {
+        "delta": 0.05589983823891864,
+        "ci_95_lower": 0.04785962173166245,
+        "ci_95_upper": 0.06425849989515811
+      },
+      "auprc": {
+        "delta": 0.14584929033662097,
+        "ci_95_lower": 0.1245880412089066,
+        "ci_95_upper": 0.16719229183277057
+      }
+    },
+    "cleanlab_verified_vs_noisy": {
+      "mcnemar": {
+        "first_only_correct": 147,
+        "second_only_correct": 32,
+        "p_value": 8.15506033000325e-19
+      },
+      "f1": {
+        "delta": 0.05647809801745174,
+        "ci_95_lower": 0.04008968757201402,
+        "ci_95_upper": 0.07288891457171381
+      },
+      "auroc": {
+        "delta": 0.03794942495374232,
+        "ci_95_lower": 0.032339015972843214,
+        "ci_95_upper": 0.043797437518391845
+      },
+      "auprc": {
+        "delta": 0.11662645738107291,
+        "ci_95_lower": 0.0976358707788713,
+        "ci_95_upper": 0.13676729866425014
+      }
+    },
+    "cleanlab_verified_vs_random_control": {
+      "mcnemar": {
+        "first_only_correct": 215,
+        "second_only_correct": 45,
+        "p_value": 9.394584512975431e-28
+      },
+      "f1": {
+        "delta": 0.06520938435018842,
+        "ci_95_lower": 0.04677332297413935,
+        "ci_95_upper": 0.08383019845144876
+      },
+      "auroc": {
+        "delta": 0.03753751593528043,
+        "ci_95_lower": 0.03192703403837864,
+        "ci_95_upper": 0.043395743511159615
+      },
+      "auprc": {
+        "delta": 0.11506981965509522,
+        "ci_95_lower": 0.0966496005991123,
+        "ci_95_upper": 0.13473892440359336
+      }
+    },
+    "cleanlab_verified_vs_prior_matched_noisy": {
+      "mcnemar": {
+        "first_only_correct": 472,
+        "second_only_correct": 208,
+        "p_value": 1.65833382188561e-24
+      },
+      "f1": {
+        "delta": 0.699271090211137,
+        "ci_95_lower": 0.66774856187557,
+        "ci_95_upper": 0.7292940744183719
+      },
+      "auroc": {
+        "delta": 0.05954696888757671,
+        "ci_95_lower": 0.051065008036308424,
+        "ci_95_upper": 0.06836563658313265
+      },
+      "auprc": {
+        "delta": 0.15975475351561763,
+        "ci_95_lower": 0.1359319833498176,
+        "ci_95_upper": 0.18326932802378
+      }
+    },
+    "cleanlab_verified_vs_verified": {
+      "mcnemar": {
+        "first_only_correct": 65,
+        "second_only_correct": 69,
+        "p_value": 0.7956287149703885
+      },
+      "f1": {
+        "delta": 0.027955709612726753,
+        "ci_95_lower": 0.009799528907312375,
+        "ci_95_upper": 0.04677884832069356
+      },
+      "auroc": {
+        "delta": 0.00364713064865807,
+        "ci_95_lower": 0.0027962661926403233,
+        "ci_95_upper": 0.004502952729732656
+      },
+      "auprc": {
+        "delta": 0.013905463178996658,
+        "ci_95_lower": 0.009274446795032578,
+        "ci_95_upper": 0.018687804355083278
+      }
+    },
+    "asymmetric_fn_noisy_vs_clean": {
+      "mcnemar": {
+        "first_only_correct": 134,
+        "second_only_correct": 405,
+        "p_value": 1.238635354878008e-32
+      },
+      "f1": {
+        "delta": -0.6720310449124008,
+        "ci_95_lower": -0.7034227438261691,
+        "ci_95_upper": -0.6383091695508629
+      },
+      "auroc": {
+        "delta": -0.030446237897631345,
+        "ci_95_lower": -0.035182829393887755,
+        "ci_95_upper": -0.02580963333275405
+      },
+      "auprc": {
+        "delta": -0.09153821690081032,
+        "ci_95_lower": -0.10740434336138523,
+        "ci_95_upper": -0.0754455384287157
+      }
+    },
+    "asymmetric_fn_cleanlab_vs_asymmetric_fn_noisy": {
+      "mcnemar": {
+        "first_only_correct": 169,
+        "second_only_correct": 33,
+        "p_value": 3.328373089557639e-23
+      },
+      "f1": {
+        "delta": 0.3920593736363817,
+        "ci_95_lower": 0.3497694694470773,
+        "ci_95_upper": 0.4327486325683886
+      },
+      "auroc": {
+        "delta": 0.015168698167333239,
+        "ci_95_lower": 0.012500169853551842,
+        "ci_95_upper": 0.017923693125109184
+      },
+      "auprc": {
+        "delta": 0.0532631730084534,
+        "ci_95_lower": 0.044229548377033516,
+        "ci_95_upper": 0.0623928577415721
+      }
+    },
+    "asymmetric_fn_cleanlab_vs_clean": {
+      "mcnemar": {
+        "first_only_correct": 101,
+        "second_only_correct": 236,
+        "p_value": 1.365201001712332e-13
+      },
+      "f1": {
+        "delta": -0.2799716712760191,
+        "ci_95_lower": -0.319304311105092,
+        "ci_95_upper": -0.24120084544010836
+      },
+      "auroc": {
+        "delta": -0.015277539730298106,
+        "ci_95_lower": -0.017964593391413083,
+        "ci_95_upper": -0.012656590564694582
+      },
+      "auprc": {
+        "delta": -0.03827504389235692,
+        "ci_95_lower": -0.04670460271221142,
+        "ci_95_upper": -0.029710639412765825
+      }
+    }
+  },
+  "skipped": {
+    "causal_evidence_verified_vs_noisy": [
+      "causal_evidence_verified"
+    ],
+    "causal_evidence_verified_vs_random_control": [
+      "causal_evidence_verified"
+    ],
+    "causal_evidence_verified_vs_prior_matched_noisy": [
+      "causal_evidence_verified"
+    ],
+    "causal_evidence_verified_vs_cleanlab_verified": [
+      "causal_evidence_verified"
+    ],
+    "causal_evidence_verified_vs_verified": [
+      "causal_evidence_verified"
+    ],
+    "asymmetric_fn_verified_vs_asymmetric_fn_noisy": [
+      "asymmetric_fn_verified"
+    ],
+    "asymmetric_fn_verified_vs_clean": [
+      "asymmetric_fn_verified"
+    ]
+  }
+}

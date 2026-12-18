@@ -1,0 +1,127 @@
+- **2026-12-17 08:00:04 +05:30** — Read-only recon complete before writing code. Archived v4 manifest, inputs, tokenizer, templates, four SHA-256 archive digests, scripts and test file verified. Confirmed noisy alias baseline. Preparing new jobs and candidates with no Adaption access. Hugging Face connector did not find the PHEE ID, checking Hub directly.
+- **2026-12-17 08:02:41 +05:30** — PHEE blocked. Named Hugging Face repository, metadata and parquet endpoints returned 401. Installed client lacked existing access or cached copy. Recorded indexed viewer fields separately from unavailable live schema. No substitute or derived labels. Verified tokenizer vocabulary for literal and leading-space Yes/No. Candidate prep created symmetric prior match and asymmetric inputs.
+- **2026-12-17T11:59:39+05:30** logits staged and compiled. Script SHA-256 38dcb24fb24611c75af6f8ed72ffef4b43b16e7f6e475d891b7fe2d94a057028. Private inputs ['adityakymarmishra/thrive-ade-clean', 'adityakymarmishra/thrive-ade-baseline', 'adityakymarmishra/thrive-ade-random-control', 'adityakymarmishra/thrive-ade-verified'].
+- **2026-12-17T12:00:09+05:30** logits staged and compiled. Script SHA-256 38dcb24fb24611c75af6f8ed72ffef4b43b16e7f6e475d891b7fe2d94a057028. Private inputs ['adityakymarmishra/thrive-ade-clean', 'adityakymarmishra/thrive-ade-baseline', 'adityakymarmishra/thrive-ade-random-control', 'adityakymarmishra/thrive-ade-verified'].
+- **2026-12-17T12:00:10+05:30** adityakymarmishra/thrive-ade-clean status ready
+- **2026-12-17T12:00:11+05:30** adityakymarmishra/thrive-ade-baseline status ready
+- **2026-12-17T12:00:12+05:30** adityakymarmishra/thrive-ade-random-control status ready
+- **2026-12-17T12:00:14+05:30** adityakymarmishra/thrive-ade-verified status ready
+- **2026-12-17T12:00:17+05:30** logits Kaggle submission https://www.kaggle.com/code/adityakymarmishra/thrive-ade-logits-v2 v1  []
+- **2026-12-17T12:00:20+05:30** bert staged and compiled. Script SHA-256 251f33654a3f92f80d75c68e9ba49ae1fe26e192783c6f6c6afb4ee0c5c79981. Private inputs ['adityakymarmishra/thrive-ade-bert-v2-input'].
+- **2026-12-17T12:00:32+05:30** adityakymarmishra/thrive-ade-logits-v2/1 status running 
+- **2026-12-17T12:01:04+05:30** bert private dataset Ok 
+- **2026-12-17T12:01:57+05:30** bert staged and compiled. Script SHA-256 251f33654a3f92f80d75c68e9ba49ae1fe26e192783c6f6c6afb4ee0c5c79981. Private inputs ['adityakymarmishra/thrive-ade-bert-v2-input'].
+- **2026-12-17T12:01:58+05:30** adityakymarmishra/thrive-ade-bert-v2-input status ready
+- **2026-12-17T12:02:01+05:30** bert Kaggle submission https://www.kaggle.com/code/adityakymarmishra/thrive-ade-bert-v2 v1  []
+- **2026-12-17T12:02:18+05:30** adityakymarmishra/thrive-ade-bert-v2/1 status running 
+- **2026-12-17T12:02:37+05:30** oof_noise staged and compiled. Script SHA-256 5d7010256fe7cdbea650fbd9214dbae19ac3d4a3d80f7e5e5bfbf15113177545. Private inputs ['adityakymarmishra/thrive-ade-oof-noise-v2-input'].
+- **2026-12-17T12:02:42+05:30** oof_asym staged and compiled. Script SHA-256 3a977bcf3d04879317828ba4a91b0d5fbd7b31760db85414a921542c31ed5bf3. Private inputs ['adityakymarmishra/thrive-ade-oof-asym-v2-input'].
+- **2026-12-17T12:03:02+05:30** oof_noise private dataset Ok 
+- **2026-12-17T12:03:03+05:30** adityakymarmishra/thrive-ade-oof-noise-v2-input status ready
+- **2026-12-17T12:03:10+05:30** oof_asym private dataset Ok 
+- **2026-12-17T12:03:12+05:30** adityakymarmishra/thrive-ade-oof-asym-v2-input status ready
+- **2026-12-17T12:04:13+05:30** causal staged and compiled. Script SHA-256 929af71cf06edb6ae4e90651ced3cc67795668f3096bb1ac55069ecd7ea2157b. Private inputs ['adityakymarmishra/thrive-ade-causal-v2-input'].
+- **2026-12-17T12:04:31+05:30** causal private dataset Ok 
+- **2026-12-17T12:04:33+05:30** adityakymarmishra/thrive-ade-causal-v2-input status ready
+- **2026-12-17 12:05:51 +05:30** — Prior-matched and asymmetric unfiltered candidate files exist. Verified counts in preparation. Live Kaggle token IDs Yes=9175, No=2665, leading-space Yes=7179 and No=2233. Logit clean finished 3,135 rows, noisy started. BERT started noisy. The initial private input HTTP 403 cleared on read-only recheck. Installed isolated Cleanlab 2.9.0 and verified signature including default prune_by_noise_rate. Both OOF datasets ready with only observed labels, causal dataset ready without labels.
+- **2026-12-17 12:08:15 +05:30** — Ran tests/test_upgrade_v2.py only, 6/6 passed. Validated exact prior, injection counts, train/test isolation, staged file allowlists, CV grouping, abstention and independent calibration reconstruction. Live noisy Qwen decoding reached 3,135. BERT reached random control. Implemented local inference and audit checks.
+- **2026-12-17T12:10:39+05:30** adityakymarmishra/thrive-ade-bert-v2/1 status complete 
+- **2026-12-17T12:10:52+05:30** bert saved to C:\Users\adity\Pictures\Thrive2027\ade-verified-pipeline\data\upgrade_v2\biomedbert_four with retrieval hashes. Independent checks pending.
+- **2026-12-17T12:10:53+05:30** causal staged and compiled. Script SHA-256 929af71cf06edb6ae4e90651ced3cc67795668f3096bb1ac55069ecd7ea2157b. Private inputs ['adityakymarmishra/thrive-ade-causal-v2-input'].
+- **2026-12-17T12:10:55+05:30** adityakymarmishra/thrive-ade-causal-v2-input status ready
+- **2026-12-17T12:10:59+05:30** causal Kaggle submission https://www.kaggle.com/code/adityakymarmishra/thrive-ade-causal-v2 v1  []
+- **2026-12-17T12:11:06+05:30** bert audited 3135 paired rows and 3840 numeric fields. Maximum absolute error 1.1102230246251565e-16.
+- **2026-12-17T12:11:09+05:30** adityakymarmishra/thrive-ade-causal-v2/1 status running 
+- **2026-12-17T12:12:30+05:30** adityakymarmishra/thrive-ade-logits-v2/1 status complete 
+- **2026-12-17T12:12:44+05:30** logits saved to C:\Users\adity\Pictures\Thrive2027\ade-verified-pipeline\data\upgrade_v2\logits_four with retrieval hashes. Independent checks pending.
+- **2026-12-17T12:12:55+05:30** oof_noise staged and compiled. Script SHA-256 5d7010256fe7cdbea650fbd9214dbae19ac3d4a3d80f7e5e5bfbf15113177545. Private inputs ['adityakymarmishra/thrive-ade-oof-noise-v2-input'].
+- **2026-12-17T12:12:56+05:30** adityakymarmishra/thrive-ade-oof-noise-v2-input status ready
+- **2026-12-17T12:12:59+05:30** oof_noise Kaggle submission https://www.kaggle.com/code/adityakymarmishra/thrive-ade-oof-noise-v2 v1  []
+- **2026-12-17T12:13:09+05:30** adityakymarmishra/thrive-ade-oof-noise-v2/1 status running 
+- **2026-12-17T12:13:25+05:30** logits audited 3135 paired rows and 3859 numeric fields. Maximum absolute error 2.3592239273284576e-16.
+- **2026-12-17 12:13:53 +05:30** — Logits independent check confirmed 12,540/12,540 identical greedy and raw outputs. Full-vocabulary mass checked from saved logits and log normalizers. All five paired AUROC/AP intervals reconstructed. At target 0.85, verified out-of-fold recall 0.845554 missed the target. BiomedBERT also independently audited. Started isolated OOF and causal runs with no ground-truth labels in either input.
+- **2026-12-17 12:17:30 +05:30** — Checked remote private source snapshots and exact mounts for logits, BERT, causal and symmetric OOF jobs. Reconstructed the prior and asymmetric candidate uploads and their metrics from original files. No cross-set normalized matches. Causal stream reached 2,928 with 2,835 valid responses, no invalid rows used as a reason to drop. Installed Cleanlab synthetic replay succeeded.
+- **2026-12-17T12:22:08+05:30** adityakymarmishra/thrive-ade-oof-noise-v2/1 status complete 
+- **2026-12-17T12:22:15+05:30** oof_noise saved to C:\Users\adity\Pictures\Thrive2027\ade-verified-pipeline\data\upgrade_v2\oof_noise with retrieval hashes. Independent checks pending.
+- **2026-12-17T12:22:28+05:30** oof_asym staged and compiled. Script SHA-256 3a977bcf3d04879317828ba4a91b0d5fbd7b31760db85414a921542c31ed5bf3. Private inputs ['adityakymarmishra/thrive-ade-oof-asym-v2-input'].
+- **2026-12-17T12:22:29+05:30** oof_noise staged inputs, kernel and downloaded hashes verified. Filter audit pending.
+- **2026-12-17T12:22:29+05:30** adityakymarmishra/thrive-ade-oof-asym-v2-input status ready
+- **2026-12-17T12:22:32+05:30** oof_asym Kaggle submission https://www.kaggle.com/code/adityakymarmishra/thrive-ade-oof-asym-v2 v1  []
+- **2026-12-17T12:22:45+05:30** adityakymarmishra/thrive-ade-oof-asym-v2/1 status running 
+- **2026-12-17 12:25:26 +05:30** — Symmetric-noise OOF outputs independently reconstructed. Local Cleanlab 2.9.0 replay matched every decision, 3,205 flips removed, 730 unflipped rows removed, 347 flips retained, zero token groups across folds. Verified the private asymmetric kernel source against the upload and saw causal inference reach 7,248 rows. Built and exercised the initial results tables.
+- **2026-12-17 12:28:17 +05:30** — Rechecked the completed private job snapshots and OOF fold totals. Byte comparison initially flagged Windows CRLF line endings in the Kaggle pull. All five scripts match once CRLF is normalized. All 60 Qwen ties decoded No. Five-decimal rounding changed six recalls, so retained round-trip cutoffs and reproduced all 48 contingency tables using the saved CSV. Compared all 20 protected file hashes, timestamps and paths to the local reference. Asymmetric job reached fold three.
+- **2026-12-17 12:31:00 +05:30** — Causal stream reached 10,608 rows with 10,107 valid. Added final handoff and directional error checks plus tests for tied scores, full-precision CSV replay, bad IDs and prohibited truth fields. Offline tests/test_upgrade_v2.py passed 8/8 in 19.78 s.
+- **2026-12-17T12:31:45+05:30** adityakymarmishra/thrive-ade-oof-asym-v2/1 status complete 
+- **2026-12-17T12:31:52+05:30** oof_asym saved to C:\Users\adity\Pictures\Thrive2027\ade-verified-pipeline\data\upgrade_v2\oof_asym with retrieval hashes. Independent checks pending.
+- **2026-12-17T12:31:58+05:30** oof_asym staged inputs, kernel and downloaded hashes verified. Filter audit pending.
+- **2026-12-17 12:32:40 +05:30** — Verified asymmetric and symmetric OOF label masks using two local Cleanlab replays. The same 17,761 token digests matched by ID, and no digest crossed folds. Asymmetric Cleanlab dropped 1,118 flips and 570 unflipped rows. Of 254 residual flips, 243 were formerly positive and 11 formerly negative. Only the two causal uploads are still pending.
+- **2026-12-17 12:34:52 +05:30** — Causal log reached 13,488 of 17,761 with 12,791 valid. Expanded the handoff to count dropped unflipped positives and negatives separately, cross-check original greedy metrics and compare the three BiomedBERT job settings. New Python sources and tests compiled in memory. No new submissions.
+- **2026-12-17 12:37:54 +05:30** — Kaggle reported causal job running. Last streamed batch covered 15,888 sentences with 14,964 valid outputs at 1,483.47 seconds of inference. Waiting for the recorded version to finish before building the two remaining uploads.
+- **2026-12-17T12:41:42+05:30** adityakymarmishra/thrive-ade-causal-v2/1 status complete 
+- **2026-12-17T12:41:49+05:30** causal saved to C:\Users\adity\Pictures\Thrive2027\ade-verified-pipeline\data\upgrade_v2\causal with retrieval hashes. Independent checks pending.
+- **2026-12-17T12:41:55+05:30** causal staged inputs, kernel and downloaded hashes verified. Filter audit pending.
+- **2026-12-17 12:43:02 +05:30** — Causal download verified and all six uploads passed local independent audits including Cleanlab decision replay and raw response parsing. All 17,761 causal responses had readable fields, with 1,162 logically inconsistent cases retained. Asymmetric causal dropped 1,513 unflipped ADEs compared with 274 for Cleanlab. Confirmed 20 protected hashes and mtimes and replayed all 48 score cutoffs.
+- **2026-12-17T12:43:30+05:30** Checked all five job receipts and the protected inventory. Saved PHASE_A_AND_ZERO_ORACLE_FILTER_BRIEF.md and handoff_checks.json. PHEE remains blocked. No Adaption operation.
+- **2026-12-17 12:44:24 +05:30** — Read the saved 15,525-byte Markdown brief and causal response audit. Final rerun of tests/test_upgrade_v2.py passed 8/8 in 17.26 s. Revalidated 29 local links, all ten handoff file hashes, 48 threshold confusion tables and 20 protected files. Recommended four future conditions only. No Adaption SDK access, training, or credit use in this phase.
+- **2026-12-17 13:35:11 +05:30** — Phase B. Read the original training script, saved settings and candidate inventory. The request still has a placeholder, so asked for explicit conditions and count. No asymmetric_fn_verified upload exists. PHEE access record indicates HTTP 401 and no external test set. No training submission.
+- **2026-12-17 17:03:01 +05:30** — Phase B. User authorized exactly 4 existing-credit-only submissions, prior_matched_noisy, cleanlab_verified, asymmetric_fn_noisy, asymmetric_fn_cleanlab. No paid retries or purchases. All 4 original archives verified including hashes and 192 finite LoRA tensors each. Inspected Adaption 0.21.0 method signatures and source. Signed-in billing page displayed 4,838.996 available credits and manual top-up. No changes to billing.
+- **2026-12-17 17:06:17 +05:30** — Phase B. Read-only Adaption lists matched all previous runs and no Phase B duplicates. Developed separate single-submit launcher, fixed an offline msvcrt unlock error and reran preflight. All four source hashes/labels and exact original settings checked. 5 guard tests passed. Local analysis and audit suites reported 4 and 5 synthetic tests passed respectively. Four submissions authorized, starting prior_matched_noisy only.
+- **2026-12-17T17:06:34+05:30** prior_matched_noisy starting one raw upload
+- **2026-12-17T17:06:42+05:30** prior_matched_noisy dataset uploaded 343b6999-eba6-494d-8439-7f2271ec894a
+- **2026-12-17T17:06:53+05:30** prior_matched_noisy dataset status succeeded rows 14209
+- **2026-12-17T17:06:54+05:30** prior_matched_noisy submitting once with zero retries
+- **2026-12-17T17:06:55+05:30** prior_matched_noisy experiment 1c84a400-4cea-4c0b-9809-5170cd1aa638 status running, iterations 0.0
+- **2026-12-17T17:07:34+05:30** cleanlab_verified starting one raw upload
+- **2026-12-17T17:07:43+05:30** cleanlab_verified dataset uploaded 59860339-cebf-439b-b60f-5a626ec97597
+- **2026-12-17T17:07:55+05:30** cleanlab_verified dataset status succeeded rows 13826
+- **2026-12-17T17:07:55+05:30** cleanlab_verified submitting once with zero retries
+- **2026-12-17T17:07:56+05:30** cleanlab_verified experiment 4916bf98-3127-4816-94f0-5fccddc383db status running, iterations 0.0
+- **2026-12-17 17:08:40 +05:30** — Phase B. Third command stopped during the initial read-only datasets.list duplicate check (APITimeoutError). No upload or create call was reached, and only the first two IDs are present. Rechecking connectivity and remote identities before the first asymmetric upload.
+- **2026-12-17T17:09:26+05:30** asymmetric_fn_noisy starting one raw upload
+- **2026-12-17T17:09:37+05:30** asymmetric_fn_noisy dataset uploaded 5f2eb740-02ed-4ff4-a102-0424bb52b9e9
+- **2026-12-17T17:09:49+05:30** asymmetric_fn_noisy dataset status succeeded rows 17761
+- **2026-12-17T17:09:49+05:30** asymmetric_fn_noisy submitting once with zero retries
+- **2026-12-17T17:09:50+05:30** asymmetric_fn_noisy experiment 33ccaedf-17e9-49c5-8c4d-bf01d874e079 status running, iterations 0.0
+- **2026-12-17T17:10:05+05:30** asymmetric_fn_cleanlab starting one raw upload
+- **2026-12-17T17:10:16+05:30** asymmetric_fn_cleanlab dataset uploaded cff39c30-8311-48c9-aa7a-28846bc5aa0e
+- **2026-12-17T17:10:28+05:30** asymmetric_fn_cleanlab dataset status succeeded rows 16073
+- **2026-12-17T17:10:29+05:30** asymmetric_fn_cleanlab submitting once with zero retries
+- **2026-12-17T17:10:29+05:30** asymmetric_fn_cleanlab submission uncertain, no retry RateLimitError
+- **2026-12-17 17:11:05 +05:30** — Phase B. Adaption returned HTTP 429 on the fourth create request, Rate limit exceeded for autoscientist requests. Retry after 1172 seconds. Both account and dataset-scoped lists show zero experiments for asymmetric_fn_cleanlab, and the other three running. Asked for fresh approval before any repeat create. No training retry. Read-only reconnect guard tests passed.
+- **2026-12-17T17:12:16+05:30** Phase B rechecked named PHEE dataset access. Hub and parquet statuses [401, 401]. No Workstream 2 evaluation set on disk.
+- **2026-12-17 17:12:51 +05:30** — Phase B. User authorized one further attempt only for asymmetric_fn_cleanlab after the 1,172 s cooldown and fresh duplicate checks. Added and tested a guard bound to the existing dataset, key and exact 429. Zero automatic submit retries. Private Kaggle staging source compiled offline against the four original FP16 fingerprints.
+- **2026-12-17 17:15:20 +05:30** — Phase B. Compiled all 11 Phase B Python sources and tests in memory. Reran 14 offline tests in 17.322 seconds, all passed including synthetic 10,000-draw comparisons and tamper checks. Built report, CSV and audit code. No held-out Phase B metrics computed yet.
+- **2026-12-17T17:29:37+05:30** Read-only get interrupted APITimeoutError, reconnecting
+- **2026-12-17T17:30:52+05:30** asymmetric_fn_cleanlab duplicate checks clear after HTTP 429. One additional user-approved submission, same idempotency key
+- **2026-12-17T17:30:52+05:30** asymmetric_fn_cleanlab experiment abf10dd3-8e8a-495f-b177-701ee6970f3e status running, iterations 0.0
+- **2026-12-17T17:34:30+05:30** prior_matched_noisy experiment 1c84a400-4cea-4c0b-9809-5170cd1aa638 status succeeded, iterations 1.0
+- **2026-12-17T17:36:34+05:30** prior_matched_noisy downloaded 43810472 bytes SHA-256 aaaab35b84fd0309d0d752274069c37a2a9cbc00e1763c728ac4d6b5416c13e8
+- **2026-12-17 17:36:59 +05:30** — Phase B. First training succeeded. Local Windows folder rename returned WinError 5 after extraction. Verified partial inventory and added archive member checks before promoting the same extraction, with a copy fallback. Resuming original IDs only.
+- **2026-12-17T17:37:11+05:30** prior_matched_noisy experiment 1c84a400-4cea-4c0b-9809-5170cd1aa638 status succeeded, iterations 1.0
+- **2026-12-17T17:37:25+05:30** prior_matched_noisy verified 192 finite LoRA tensors and all archived files, adapter SHA-256 dd68a387c09c72ddad8049676f4b3cf85a370b06005f91439f278264fc9f8c25
+- **2026-12-17T17:37:26+05:30** asymmetric_fn_noisy experiment 33ccaedf-17e9-49c5-8c4d-bf01d874e079 status succeeded, iterations 1.0
+- **2026-12-17T17:37:41+05:30** asymmetric_fn_noisy downloaded 43997807 bytes SHA-256 f9a7a1b216c892833526471215348a4b34504548ecee0cb4929c28e928b3623b
+- **2026-12-17T17:38:00+05:30** asymmetric_fn_noisy verified 192 finite LoRA tensors and all archived files, adapter SHA-256 f056bff46c7c8f7eb4c308d29c78c00376844d1174e56468efe76a23fbf54c1b
+- **2026-12-17 17:51:00 +05:30** — Phase B. Rechecked all four datasets and the account-wide experiment list. Exactly one run per dataset, no provider errors. Two completed, both passed 192-tensor verification. Cleanlab runs still marked running without download availability. No additional submissions.
+- **2026-12-17T17:55:23+05:30** cleanlab_verified experiment 4916bf98-3127-4816-94f0-5fccddc383db status succeeded, iterations 1.0
+- **2026-12-17T17:56:31+05:30** cleanlab_verified downloaded 44206950 bytes SHA-256 ba3fdcdd11da9030914d33b56349755ba2db475c86ef0c26377177bee9692611
+- **2026-12-17T17:56:36+05:30** cleanlab_verified verified 192 finite LoRA tensors and all archived files, adapter SHA-256 8a89ff4a8f33486ae09064d90a4a888bcdef9f11d58a38032e3d3eb66e956210
+- **2026-12-17 17:58:43 +05:30** — Phase B. Three completed archives independently matched all 11 extracted files each. Verified Kaggle SDK 2.2.5 signatures and expected account, GPU quota 21,600 s total with 0 reserved and pay-to-scale false. No Kaggle submission yet.
+- **2026-12-17T17:59:45+05:30** asymmetric_fn_cleanlab experiment abf10dd3-8e8a-495f-b177-701ee6970f3e status succeeded, iterations 1.0
+- **2026-12-17T18:00:19+05:30** asymmetric_fn_cleanlab downloaded 44142504 bytes SHA-256 a09fc770a9616fa56900f06e4e8f1dcf79ef56f9ec8a4cc52dde556fb6b78d50
+- **2026-12-17T18:00:24+05:30** asymmetric_fn_cleanlab verified 192 finite LoRA tensors and all archived files, adapter SHA-256 cb4cf263ace5aa8b246836ff6d7f91289534e29558960f6d1aaac8465f88a0dd
+- **2026-12-17T18:00:39+05:30** All four Phase B archives verified again against extracted bytes, adapter layout and job metadata.
+- **2026-12-17T18:00:56+05:30** Phase B prepared 4 verified checkpoints ['prior_matched_noisy', 'cleanlab_verified', 'asymmetric_fn_noisy', 'asymmetric_fn_cleanlab']. Script SHA-256 7c4c163fb4686a857a227c4c44b3426d81e06bf554f380fa51a9be655fdb6a25. No submission.
+- **2026-12-17T18:05:06+05:30** Phase B Kaggle private dataset adityakymarmishra/thrive-ade-phase-b-2873740890-input response Ok 
+- **2026-12-17T18:05:19+05:30** Phase B Kaggle confirmed ready and private adityakymarmishra/thrive-ade-phase-b-2873740890-input
+- **2026-12-17T18:05:41+05:30** Phase B Kaggle confirmed ready and private adityakymarmishra/thrive-ade-phase-b-2873740890-input
+- **2026-12-17T18:05:44+05:30** Phase B Kaggle submission https://www.kaggle.com/code/adityakymarmishra/thrive-ade-phase-b-2873740890 v1  []
+- **2026-12-17T18:06:02+05:30** Phase B checked remote source, private status, T4 and dataset for adityakymarmishra/thrive-ade-phase-b-2873740890/1
+- **2026-12-17T18:06:04+05:30** Phase B adityakymarmishra/thrive-ade-phase-b-2873740890/1 running 
+- **2026-12-17 18:10:21 +05:30** — Phase B. Transient ChunkedEncodingError in the optional log stream after 2,896 first-adapter rows. Reconnected read-only to version 1, confirmed first release and cleanlab_verified decoding reached 656 after 192 tensors validated. Main status watcher remained active.
+- **2026-12-17T18:17:01+05:30** Phase B adityakymarmishra/thrive-ade-phase-b-2873740890/1 complete 
+- **2026-12-17T18:17:16+05:30** Phase B downloaded adityakymarmishra/thrive-ade-phase-b-2873740890/1 and verified output hashes and row alignment. Statistical audit pending.
+- **2026-12-17T18:17:40+05:30** Phase B verified all new checkpoint archives, 192 tensors each, and Kaggle receipt for adityakymarmishra/thrive-ade-phase-b-2873740890/1
+- **2026-12-17T18:18:43+05:30** Phase B saved Markdown and full-precision CSVs. Checked file links, thresholds, score audit, receipts and protected files.
+- **2026-12-17T18:19:41+05:30** Phase B saved Markdown and full-precision CSVs. Checked file links, thresholds, score audit, receipts and protected files.
+- **2026-12-17 18:19:58 +05:30** — Phase B. Phase B independent reconstruction passed 4,675 numeric values and 25,080 paired greedy/logit records across eight models. Prior matched and asymmetric noisy both predicted 8 Yes with 7 true positives, but differ on four greedy answers and 3,117 probabilities. Added and verified diagnostic and results interpretation, all report links, CSVs, receipt hashes, four distinct IDs and protected inventory. External PHEE unavailable (401).

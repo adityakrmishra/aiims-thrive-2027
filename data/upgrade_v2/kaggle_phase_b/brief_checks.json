@@ -1,0 +1,21 @@
+{
+  "verified": "2026-12-17T18:19:41.829340+05:30",
+  "protected": 20,
+  "files": {
+    "ade_metrics.csv": "8b44c558d6c870752f3594633c5d2efb80d6e69ac902e97e7b5cefa995e22c6c",
+    "asymmetric_fn_cleanlab.jsonl": "a9022082063432d0dec906b5526206bd5fd256a1cbb227ecc36f8026b9e53436",
+    "asymmetric_fn_noisy.jsonl": "ec8ea0206e19b544bf2852341d0162e9552c905ccdc06619efd8395ebbd6c758",
+    "cleanlab_verified.jsonl": "55bd86c86b01f0da3019fc52794bab666196c51a94c6ed332c8129218adcf202",
+    "comparisons.json": "3e9df3d0d3183d35c783534e413d444add02f092153cc96d469a5257ef6330b6",
+    "download_receipt.json": "4aa5644802301437a172a12b2c9acc32b8d15f45ef4db56e70fc1229ad0830fd",
+    "greedy_diagnostic.json": "dee538c761ff49b4c8c5ca6076ec7e6957544822ca9be0a35ba4b32d68c89d25",
+    "independent_audit.json": "01afe1a7c202cea6f7a89c5ede21a4e86b726b7c8be74ef1463108e1f0c6d0d1",
+    "manifest.json": "89b6be02ac07fe4e3a62fe598bd12e385de8339216a6529067204bb4759a89ff",
+    "metrics.json": "02011cc6e487d58ef272b11951571556353d7941ea12f8e732ff72befb8cbfd4",
+    "paired_contrasts.csv": "a797c2000344edbabe503f7f2a34190fb058ba5a0d447d8884503a706c617901",
+    "PHASE_B_COMPLETE_RESULTS_BRIEF.md": "23e66e59077570cf27f068a4a37fb140628ba4f2945b465b0a42abdbcc04f4a7",
+    "prior_matched_noisy.jsonl": "e2cb1743546abcc18cf51df518f1b2ce15ac26e48f805c537368855f43e2503e",
+    "thresholds.csv": "58947bdeefe390e0417541b0db200226bd2d1509a26fd9350606bc1ef976cb65",
+    "thrive-ade-phase-b-2873740890.log": "0aff391b7601beb89ab6bae342c64037d0984891c254a26d3cf88880ebe05c4e"
+  }
+}

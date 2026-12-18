@@ -1,0 +1,65 @@
+{
+  "conditions": {
+    "prior_matched_noisy": {
+      "archive_sha256": "aaaab35b84fd0309d0d752274069c37a2a9cbc00e1763c728ac4d6b5416c13e8",
+      "training_sha256": "fce8729b81cdec67dd25e83e10793587c0a95f6be489b894bc62db3ff4864f21",
+      "experiment_id": "1c84a400-4cea-4c0b-9809-5170cd1aa638",
+      "inference_fp16_sha256": "526bddb0d7835192471bdc5ff074f0dc716b43c1f50655c7cf4a61aa6a984003",
+      "predictions_sha256": "e2cb1743546abcc18cf51df518f1b2ce15ac26e48f805c537368855f43e2503e",
+      "positive_ids": [
+        372,
+        475,
+        838,
+        1468,
+        1606,
+        1633,
+        2153,
+        2816
+      ],
+      "median_p_yes": 0.2146914191122419,
+      "tied_logits": 1,
+      "true_positives": 7,
+      "false_positives": 1,
+      "false_negatives": 634
+    },
+    "asymmetric_fn_noisy": {
+      "archive_sha256": "f9a7a1b216c892833526471215348a4b34504548ecee0cb4929c28e928b3623b",
+      "training_sha256": "a78183631be6679c2cdf8a2bad54717a93774023592a2b95ec64d965ede662ca",
+      "experiment_id": "33ccaedf-17e9-49c5-8c4d-bf01d874e079",
+      "inference_fp16_sha256": "413174d931c3152882907c0ca1fa483084c5d49c98ab06be307a4f967de20b27",
+      "predictions_sha256": "ec8ea0206e19b544bf2852341d0162e9552c905ccdc06619efd8395ebbd6c758",
+      "positive_ids": [
+        116,
+        475,
+        838,
+        1468,
+        1633,
+        2153,
+        2265,
+        2816
+      ],
+      "median_p_yes": 0.1143685261818125,
+      "tied_logits": 1,
+      "true_positives": 7,
+      "false_positives": 1,
+      "false_negatives": 634
+    }
+  },
+  "n": 3135,
+  "greedy_disagreements": [
+    116,
+    372,
+    1606,
+    2265
+  ],
+  "raw_disagreements": 4,
+  "probability_disagreements": 3117,
+  "common_positive_predictions": [
+    475,
+    838,
+    1468,
+    1633,
+    2153,
+    2816
+  ]
+}

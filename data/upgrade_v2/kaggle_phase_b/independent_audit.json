@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "audited_at": "2026-12-17T18:18:35.173562+05:30",
+  "selected_conditions": [
+    "prior_matched_noisy",
+    "cleanlab_verified",
+    "asymmetric_fn_noisy",
+    "asymmetric_fn_cleanlab"
+  ],
+  "n": 3135,
+  "n_predictions": 25080,
+  "n_bootstrap": 10000,
+  "seed": 42,
+  "comparisons_checked": [
+    "verified_vs_prior_matched_noisy",
+    "cleanlab_verified_vs_noisy",
+    "cleanlab_verified_vs_random_control",
+    "cleanlab_verified_vs_prior_matched_noisy",
+    "cleanlab_verified_vs_verified",
+    "asymmetric_fn_noisy_vs_clean",
+    "asymmetric_fn_cleanlab_vs_asymmetric_fn_noisy",
+    "asymmetric_fn_cleanlab_vs_clean"
+  ],
+  "skipped": {
+    "causal_evidence_verified_vs_noisy": [
+      "causal_evidence_verified"
+    ],
+    "causal_evidence_verified_vs_random_control": [
+      "causal_evidence_verified"
+    ],
+    "causal_evidence_verified_vs_prior_matched_noisy": [
+      "causal_evidence_verified"
+    ],
+    "causal_evidence_verified_vs_cleanlab_verified": [
+      "causal_evidence_verified"
+    ],
+    "causal_evidence_verified_vs_verified": [
+      "causal_evidence_verified"
+    ],
+    "asymmetric_fn_verified_vs_asymmetric_fn_noisy": [
+      "asymmetric_fn_verified"
+    ],
+    "asymmetric_fn_verified_vs_clean": [
+      "asymmetric_fn_verified"
+    ]
+  },
+  "non_label_first_tokens": {
+    "clean": 0,
+    "noisy": 0,
+    "random_control": 0,
+    "verified": 0,
+    "prior_matched_noisy": 0,
+    "cleanlab_verified": 0,
+    "asymmetric_fn_noisy": 0,
+    "asymmetric_fn_cleanlab": 0
+  },
+  "input_sha256": {
+    "held_out_test.jsonl": "a974e2868d9f1077b6b5e30f90b64a03a4bcab41c313977e18b81fb02335f1ae",
+    "clean.jsonl": "b0f4a06c3caf04d6803824c8b707b490633e8b05e8613b5a0f0a25fac68401b0",
+    "noisy.jsonl": "fd19a16d2ad8d91203a9f10f08ca8299c77c6f333d45ab5ead5b6ff6c642c0b9",
+    "random_control.jsonl": "a5a8404fcc097d04ec216bbc6f8218b5323d241f4cb06b908b9ddd6e0c7ed712",
+    "verified.jsonl": "a13d70696c35840907fee6d6fc2bf4686378d7725b5eaee342c6338342183a83",
+    "prior_matched_noisy.jsonl": "e2cb1743546abcc18cf51df518f1b2ce15ac26e48f805c537368855f43e2503e",
+    "cleanlab_verified.jsonl": "55bd86c86b01f0da3019fc52794bab666196c51a94c6ed332c8129218adcf202",
+    "asymmetric_fn_noisy.jsonl": "ec8ea0206e19b544bf2852341d0162e9552c905ccdc06619efd8395ebbd6c758",
+    "asymmetric_fn_cleanlab.jsonl": "a9022082063432d0dec906b5526206bd5fd256a1cbb227ecc36f8026b9e53436",
+    "manifest.json": "89b6be02ac07fe4e3a62fe598bd12e385de8339216a6529067204bb4759a89ff",
+    "metrics.json": "02011cc6e487d58ef272b11951571556353d7941ea12f8e732ff72befb8cbfd4",
+    "comparisons.json": "3e9df3d0d3183d35c783534e413d444add02f092153cc96d469a5257ef6330b6"
+  },
+  "checked_numeric_values": 4675,
+  "max_absolute_error": 7.771561172376096e-16,
+  "absolute_tolerance": 1e-12,
+  "p_value_relative_tolerance": 1e-12,
+  "methods": [
+    "Independent decoded answer parse and first-token logit reconstruction",
+    "Exact threshold replay and scikit-learn classification metrics",
+    "Mann-Whitney AUROC and precision at tied positive ranks",
+    "Paired sentence index resampling with inclusive percentile intervals",
+    "Exact McNemar test using integer binomial coefficients"
+  ]
+}

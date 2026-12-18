@@ -1,0 +1,162 @@
+[{"stream_name":"stdout","time":3.477360001,"data":"Validated private inputs for phase_b\n"}
+,{"stream_name":"stdout","time":4.130280789,"data":"Found existing installation: torchao 0.10.0\n"}
+,{"stream_name":"stdout","time":4.204381966,"data":"Uninstalling torchao-0.10.0:\n"}
+,{"stream_name":"stdout","time":4.468544917,"data":"  Successfully uninstalled torchao-0.10.0\n"}
+,{"stream_name":"stdout","time":26.761408955,"data":"{\n"}
+,{"stream_name":"stdout","time":26.761441147,"data":"  \"started\": \"2026-12-17T12:36:34.390077+00:00\",\n"}
+,{"stream_name":"stdout","time":26.761446443,"data":"  \"platform\": \"Linux-6.18.55+-x86_64-with-glibc2.39\",\n"}
+,{"stream_name":"stdout","time":26.761450871,"data":"  \"packages\": {\n"}
+,{"stream_name":"stdout","time":26.761454985,"data":"    \"torch\": \"2.11.0+cu130\",\n"}
+,{"stream_name":"stdout","time":26.76145945,"data":"    \"transformers\": \"5.13.0\",\n"}
+,{"stream_name":"stdout","time":26.761463354,"data":"    \"peft\": \"0.19.1\",\n"}
+,{"stream_name":"stdout","time":26.761467723,"data":"    \"accelerate\": \"1.15.0\",\n"}
+,{"stream_name":"stdout","time":26.76147124,"data":"    \"numpy\": \"2.1.3\",\n"}
+,{"stream_name":"stdout","time":26.761474812,"data":"    \"pandas\": \"2.3.3\",\n"}
+,{"stream_name":"stdout","time":26.761479094,"data":"    \"scikit-learn\": \"1.6.1\",\n"}
+,{"stream_name":"stdout","time":26.76148307,"data":"    \"scipy\": \"1.16.3\"\n"}
+,{"stream_name":"stdout","time":26.761486803,"data":"  },\n"}
+,{"stream_name":"stdout","time":26.761489965,"data":"  \"gpu\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":26.761493749,"data":"  \"model\": \"Qwen/Qwen3.5-2B\",\n"}
+,{"stream_name":"stdout","time":26.761497412,"data":"  \"revision\": \"15852e8c16360a2fea060d615a32b45270f8a8fc\",\n"}
+,{"stream_name":"stdout","time":26.761501422,"data":"  \"prompt_mode\": \"chat\",\n"}
+,{"stream_name":"stdout","time":26.761505653,"data":"  \"batch_size\": 16,\n"}
+,{"stream_name":"stdout","time":26.761509907,"data":"  \"dtype\": \"float16\",\n"}
+,{"stream_name":"stdout","time":26.761513399000002,"data":"  \"generation\": {\n"}
+,{"stream_name":"stdout","time":26.761517101,"data":"    \"do_sample\": false,\n"}
+,{"stream_name":"stdout","time":26.761520451,"data":"    \"temperature\": 0.0,\n"}
+,{"stream_name":"stdout","time":26.761524149,"data":"    \"max_new_tokens\": 8\n"}
+,{"stream_name":"stdout","time":26.761527779,"data":"  },\n"}
+,{"stream_name":"stdout","time":26.761531024,"data":"  \"inputs\": {\n"}
+,{"stream_name":"stdout","time":26.761534539,"data":"    \"prior_matched_noisy\": {\n"}
+,{"stream_name":"stdout","time":26.761538201,"data":"      \"adapter_config.json\": \"47a2f7336dec4015d3f9bc965b63a55a51522483bd70cc80418e8b52980fce58\",\n"}
+,{"stream_name":"stdout","time":26.761542049,"data":"      \"adapter_model.safetensors\": \"dd68a387c09c72ddad8049676f4b3cf85a370b06005f91439f278264fc9f8c25\",\n"}
+,{"stream_name":"stdout","time":26.761546221,"data":"      \"config.json\": \"7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63\",\n"}
+,{"stream_name":"stdout","time":26.761549832,"data":"      \"tokenizer.json\": \"06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523\",\n"}
+,{"stream_name":"stdout","time":26.761553723,"data":"      \"tokenizer_config.json\": \"00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2\",\n"}
+,{"stream_name":"stdout","time":26.761557213,"data":"      \"chat_template.jinja\": \"d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364\",\n"}
+,{"stream_name":"stdout","time":26.761560901,"data":"      \"special_tokens_map.json\": \"b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10\"\n"}
+,{"stream_name":"stdout","time":26.761575983,"data":"    },\n"}
+,{"stream_name":"stdout","time":26.761579647,"data":"    \"cleanlab_verified\": {\n"}
+,{"stream_name":"stdout","time":26.761583023,"data":"      \"adapter_config.json\": \"9e0c6ed486d3f6eb856d642b8cee25f4a1f27e066ba90a403b5730ee059d1acc\",\n"}
+,{"stream_name":"stdout","time":26.761586904,"data":"      \"adapter_model.safetensors\": \"8a89ff4a8f33486ae09064d90a4a888bcdef9f11d58a38032e3d3eb66e956210\",\n"}
+,{"stream_name":"stdout","time":26.761590419,"data":"      \"config.json\": \"7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63\",\n"}
+,{"stream_name":"stdout","time":26.761594264,"data":"      \"tokenizer.json\": \"06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523\",\n"}
+,{"stream_name":"stdout","time":26.761597851,"data":"      \"tokenizer_config.json\": \"00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2\",\n"}
+,{"stream_name":"stdout","time":26.761601523,"data":"      \"chat_template.jinja\": \"d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364\",\n"}
+,{"stream_name":"stdout","time":26.761605555,"data":"      \"special_tokens_map.json\": \"b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10\"\n"}
+,{"stream_name":"stdout","time":26.761609727,"data":"    },\n"}
+,{"stream_name":"stdout","time":26.761615679,"data":"    \"asymmetric_fn_noisy\": {\n"}
+,{"stream_name":"stdout","time":26.761619463,"data":"      \"adapter_config.json\": \"03bd6ec3587bc5e73a178bde211c6c16d0e2176d95859a4d505135b1bd6ee47f\",\n"}
+,{"stream_name":"stdout","time":26.761623218,"data":"      \"adapter_model.safetensors\": \"f056bff46c7c8f7eb4c308d29c78c00376844d1174e56468efe76a23fbf54c1b\",\n"}
+,{"stream_name":"stdout","time":26.761627224,"data":"      \"config.json\": \"7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63\",\n"}
+,{"stream_name":"stdout","time":26.76163062,"data":"      \"tokenizer.json\": \"06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523\",\n"}
+,{"stream_name":"stdout","time":26.761634519,"data":"      \"tokenizer_config.json\": \"00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2\",\n"}
+,{"stream_name":"stdout","time":26.761638427,"data":"      \"chat_template.jinja\": \"d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364\",\n"}
+,{"stream_name":"stdout","time":26.761642296,"data":"      \"special_tokens_map.json\": \"b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10\"\n"}
+,{"stream_name":"stdout","time":26.761646206,"data":"    },\n"}
+,{"stream_name":"stdout","time":26.761649647,"data":"    \"asymmetric_fn_cleanlab\": {\n"}
+,{"stream_name":"stdout","time":26.761653228,"data":"      \"adapter_config.json\": \"f30aa00a513ff5b149d2998b00a17c493162a26bb99991abb7e4180752ab09e2\",\n"}
+,{"stream_name":"stdout","time":26.761668147,"data":"      \"adapter_model.safetensors\": \"cb4cf263ace5aa8b246836ff6d7f91289534e29558960f6d1aaac8465f88a0dd\",\n"}
+,{"stream_name":"stdout","time":26.761671993,"data":"      \"config.json\": \"7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63\",\n"}
+,{"stream_name":"stdout","time":26.761675565,"data":"      \"tokenizer.json\": \"06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523\",\n"}
+,{"stream_name":"stdout","time":26.761703797,"data":"      \"tokenizer_config.json\": \"00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2\",\n"}
+,{"stream_name":"stdout","time":26.761709284,"data":"      \"chat_template.jinja\": \"d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364\",\n"}
+,{"stream_name":"stdout","time":26.761716538,"data":"      \"special_tokens_map.json\": \"b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10\"\n"}
+,{"stream_name":"stdout","time":26.761726314,"data":"    }\n"}
+,{"stream_name":"stdout","time":26.761729717,"data":"  },\n"}
+,{"stream_name":"stdout","time":26.761732917,"data":"  \"synthetic_only\": false,\n"}
+,{"stream_name":"stdout","time":26.76173639,"data":"  \"conditions\": [\n"}
+,{"stream_name":"stdout","time":26.761739953,"data":"    \"prior_matched_noisy\",\n"}
+,{"stream_name":"stdout","time":26.761743367,"data":"    \"cleanlab_verified\",\n"}
+,{"stream_name":"stdout","time":26.76174699,"data":"    \"asymmetric_fn_noisy\",\n"}
+,{"stream_name":"stdout","time":26.761750715,"data":"    \"asymmetric_fn_cleanlab\"\n"}
+,{"stream_name":"stdout","time":26.761758002,"data":"  ],\n"}
+,{"stream_name":"stdout","time":26.761761422,"data":"  \"prompt_template\": \"Does the following sentence from a medical case report describe a drug-related adverse event? Answer with exactly one word: Yes or No.\\n\\nSentence: {text}\",\n"}
+,{"stream_name":"stdout","time":26.761765575,"data":"  \"enable_thinking\": false,\n"}
+,{"stream_name":"stdout","time":26.761768645,"data":"  \"loaded_adapter_sha256\": {},\n"}
+,{"stream_name":"stdout","time":26.761771864,"data":"  \"condition_aliases\": {}\n"}
+,{"stream_name":"stdout","time":26.761775098,"data":"}\n"}
+,{"stream_name":"stdout","time":26.761780004,"data":"PHEE {'status': 'BLOCKED', 'repo': 'sarus-tech/phee', 'hub_http': 401, 'reason': 'Phase A did not produce an external test set.', 'schema_manifest_sha256': '05ccea9fd79f0fc1e6f756b8f6df20fe962b309ca6653c83abd7022a1b195453'}\n"}
+,{"stream_name":"stdout","time":26.761785569,"data":"Starting prior_matched_noisy\n"}
+,{"stream_name":"stdout","time":45.914731056,"data":"Loading Qwen/Qwen3.5-2B 15852e8c16360a2fea060d615a32b45270f8a8fc\n"}
+,{"stream_name":"stderr","time":46.221392748,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":87.49803894,"data":"[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d\n"}
+,{"stream_name":"stderr","time":89.836351199,"data":"\rLoading weights:   0%|          | 0/617 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/617 [00:01\u003c13:03,  1.27s/it]\rLoading weights:  40%|████      | 248/617 [00:01\u003c00:01, 249.39it/s]\rLoading weights:  63%|██████▎   | 390/617 [00:01\u003c00:00, 319.14it/s]\rLoading weights:  80%|████████  | 494/617 [00:01\u003c00:00, 409.47it/s]\rLoading weights:  99%|█████████▉| 610/617 [00:01\u003c00:00, 503.92it/s]\rLoading weights: 100%|██████████| 617/617 [00:01\u003c00:00, 325.41it/s]\n"}
+,{"stream_name":"stdout","time":90.509758315,"data":"Validated all 192 adapter tensors\n"}
+,{"stream_name":"stdout","time":90.51035207,"data":"prior_matched_noisy FP16 adapter SHA-256 526bddb0d7835192471bdc5ff074f0dc716b43c1f50655c7cf4a61aa6a984003\n"}
+,{"stream_name":"stdout","time":90.511941835,"data":"Bare labels used. Token IDs {'Yes': 9175, 'No': 2665, ' Yes': 7179, ' No': 2233}\n"}
+,{"stream_name":"stderr","time":91.06513838,"data":"[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":95.284936483,"data":"prior_matched_noisy Decoded 16 of 3135\n"}
+,{"stream_name":"stdout","time":104.603755457,"data":"prior_matched_noisy Decoded 336 of 3135\n"}
+,{"stream_name":"stdout","time":114.360134728,"data":"prior_matched_noisy Decoded 656 of 3135\n"}
+,{"stream_name":"stdout","time":125.285166074,"data":"prior_matched_noisy Decoded 976 of 3135\n"}
+,{"stream_name":"stdout","time":137.06121241,"data":"prior_matched_noisy Decoded 1296 of 3135\n"}
+,{"stream_name":"stdout","time":149.15659974,"data":"prior_matched_noisy Decoded 1616 of 3135\n"}
+,{"stream_name":"stdout","time":161.713266353,"data":"prior_matched_noisy Decoded 1936 of 3135\n"}
+,{"stream_name":"stdout","time":174.884318171,"data":"prior_matched_noisy Decoded 2256 of 3135\n"}
+,{"stream_name":"stdout","time":188.763856747,"data":"prior_matched_noisy Decoded 2576 of 3135\n"}
+,{"stream_name":"stdout","time":203.873889964,"data":"prior_matched_noisy Decoded 2896 of 3135\n"}
+,{"stream_name":"stdout","time":217.560742232,"data":"prior_matched_noisy Decoded 3135 of 3135\n"}
+,{"stream_name":"stdout","time":217.97656989,"data":"prior_matched_noisy released 8519680\n"}
+,{"stream_name":"stdout","time":217.976604461,"data":"Starting cleanlab_verified\n"}
+,{"stream_name":"stdout","time":219.29185225,"data":"Loading Qwen/Qwen3.5-2B 15852e8c16360a2fea060d615a32b45270f8a8fc\n"}
+,{"stream_name":"stderr","time":221.814378646,"data":"\rLoading weights:   0%|          | 0/617 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/617 [00:01\u003c12:33,  1.22s/it]\rLoading weights:  38%|███▊      | 234/617 [00:01\u003c00:01, 237.41it/s]\rLoading weights:  55%|█████▌    | 341/617 [00:01\u003c00:01, 270.44it/s]\rLoading weights:  72%|███████▏  | 446/617 [00:01\u003c00:00, 366.36it/s]\rLoading weights:  92%|█████████▏| 566/617 [00:01\u003c00:00, 489.41it/s]\rLoading weights: 100%|██████████| 617/617 [00:01\u003c00:00, 318.66it/s]\n"}
+,{"stream_name":"stdout","time":222.405362915,"data":"Validated all 192 adapter tensors\n"}
+,{"stream_name":"stdout","time":222.406051517,"data":"cleanlab_verified FP16 adapter SHA-256 e53ee8e32fe8b198613948cc5ed6ed6fb07f6a1cad45cdfbea6b353e2846e241\n"}
+,{"stream_name":"stdout","time":222.407235023,"data":"Bare labels used. Token IDs {'Yes': 9175, 'No': 2665, ' Yes': 7179, ' No': 2233}\n"}
+,{"stream_name":"stdout","time":223.492985314,"data":"cleanlab_verified Decoded 16 of 3135\n"}
+,{"stream_name":"stdout","time":234.121524637,"data":"cleanlab_verified Decoded 336 of 3135\n"}
+,{"stream_name":"stdout","time":245.054623986,"data":"cleanlab_verified Decoded 656 of 3135\n"}
+,{"stream_name":"stdout","time":257.135865983,"data":"cleanlab_verified Decoded 976 of 3135\n"}
+,{"stream_name":"stdout","time":269.990658886,"data":"cleanlab_verified Decoded 1296 of 3135\n"}
+,{"stream_name":"stdout","time":283.088710915,"data":"cleanlab_verified Decoded 1616 of 3135\n"}
+,{"stream_name":"stdout","time":296.61506591,"data":"cleanlab_verified Decoded 1936 of 3135\n"}
+,{"stream_name":"stdout","time":310.708397193,"data":"cleanlab_verified Decoded 2256 of 3135\n"}
+,{"stream_name":"stdout","time":325.178561782,"data":"cleanlab_verified Decoded 2576 of 3135\n"}
+,{"stream_name":"stdout","time":340.387980976,"data":"cleanlab_verified Decoded 2896 of 3135\n"}
+,{"stream_name":"stdout","time":353.457839612,"data":"cleanlab_verified Decoded 3135 of 3135\n"}
+,{"stream_name":"stdout","time":353.877853642,"data":"cleanlab_verified released 8519680\n"}
+,{"stream_name":"stdout","time":353.877909115,"data":"Starting asymmetric_fn_noisy\n"}
+,{"stream_name":"stdout","time":355.161311192,"data":"Loading Qwen/Qwen3.5-2B 15852e8c16360a2fea060d615a32b45270f8a8fc\n"}
+,{"stream_name":"stderr","time":357.623651689,"data":"\rLoading weights:   0%|          | 0/617 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/617 [00:01\u003c13:15,  1.29s/it]\rLoading weights:  42%|████▏     | 258/617 [00:01\u003c00:01, 256.20it/s]\rLoading weights:  66%|██████▌   | 407/617 [00:01\u003c00:00, 338.63it/s]\rLoading weights:  84%|████████▍ | 520/617 [00:01\u003c00:00, 438.92it/s]\rLoading weights: 100%|██████████| 617/617 [00:01\u003c00:00, 329.50it/s]\n"}
+,{"stream_name":"stdout","time":358.192929852,"data":"Validated all 192 adapter tensors\n"}
+,{"stream_name":"stdout","time":358.193781557,"data":"asymmetric_fn_noisy FP16 adapter SHA-256 413174d931c3152882907c0ca1fa483084c5d49c98ab06be307a4f967de20b27\n"}
+,{"stream_name":"stdout","time":358.195096838,"data":"Bare labels used. Token IDs {'Yes': 9175, 'No': 2665, ' Yes': 7179, ' No': 2233}\n"}
+,{"stream_name":"stdout","time":359.243502533,"data":"asymmetric_fn_noisy Decoded 16 of 3135\n"}
+,{"stream_name":"stdout","time":369.655295843,"data":"asymmetric_fn_noisy Decoded 336 of 3135\n"}
+,{"stream_name":"stdout","time":380.681837782,"data":"asymmetric_fn_noisy Decoded 656 of 3135\n"}
+,{"stream_name":"stdout","time":393.121405099,"data":"asymmetric_fn_noisy Decoded 976 of 3135\n"}
+,{"stream_name":"stdout","time":406.195733285,"data":"asymmetric_fn_noisy Decoded 1296 of 3135\n"}
+,{"stream_name":"stdout","time":419.29972708,"data":"asymmetric_fn_noisy Decoded 1616 of 3135\n"}
+,{"stream_name":"stdout","time":432.656936931,"data":"asymmetric_fn_noisy Decoded 1936 of 3135\n"}
+,{"stream_name":"stdout","time":446.530926543,"data":"asymmetric_fn_noisy Decoded 2256 of 3135\n"}
+,{"stream_name":"stdout","time":461.003596297,"data":"asymmetric_fn_noisy Decoded 2576 of 3135\n"}
+,{"stream_name":"stdout","time":476.390577818,"data":"asymmetric_fn_noisy Decoded 2896 of 3135\n"}
+,{"stream_name":"stdout","time":489.569761027,"data":"asymmetric_fn_noisy Decoded 3135 of 3135\n"}
+,{"stream_name":"stdout","time":489.98518582,"data":"asymmetric_fn_noisy released 8519680\n"}
+,{"stream_name":"stdout","time":489.985226574,"data":"Starting asymmetric_fn_cleanlab\n"}
+,{"stream_name":"stdout","time":491.217750814,"data":"Loading Qwen/Qwen3.5-2B 15852e8c16360a2fea060d615a32b45270f8a8fc\n"}
+,{"stream_name":"stderr","time":493.75890207,"data":"\rLoading weights:   0%|          | 0/617 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/617 [00:01\u003c12:34,  1.22s/it]\rLoading weights:  39%|███▊      | 238/617 [00:01\u003c00:01, 244.62it/s]\rLoading weights:  58%|█████▊    | 360/617 [00:01\u003c00:00, 288.65it/s]\rLoading weights:  76%|███████▋  | 471/617 [00:01\u003c00:00, 391.31it/s]\rLoading weights:  96%|█████████▌| 592/617 [00:01\u003c00:00, 515.30it/s]\rLoading weights: 100%|██████████| 617/617 [00:01\u003c00:00, 326.10it/s]\n"}
+,{"stream_name":"stdout","time":494.320713633,"data":"Validated all 192 adapter tensors\n"}
+,{"stream_name":"stdout","time":494.321486712,"data":"asymmetric_fn_cleanlab FP16 adapter SHA-256 fc2914d3b26fe9b3a2259d51b5c735d5914296e6d8ce9675bd024613f0085e12\n"}
+,{"stream_name":"stdout","time":494.322628408,"data":"Bare labels used. Token IDs {'Yes': 9175, 'No': 2665, ' Yes': 7179, ' No': 2233}\n"}
+,{"stream_name":"stdout","time":495.386111453,"data":"asymmetric_fn_cleanlab Decoded 16 of 3135\n"}
+,{"stream_name":"stdout","time":505.837345628,"data":"asymmetric_fn_cleanlab Decoded 336 of 3135\n"}
+,{"stream_name":"stdout","time":516.835008097,"data":"asymmetric_fn_cleanlab Decoded 656 of 3135\n"}
+,{"stream_name":"stdout","time":529.230369293,"data":"asymmetric_fn_cleanlab Decoded 976 of 3135\n"}
+,{"stream_name":"stdout","time":542.299187829,"data":"asymmetric_fn_cleanlab Decoded 1296 of 3135\n"}
+,{"stream_name":"stdout","time":555.366299905,"data":"asymmetric_fn_cleanlab Decoded 1616 of 3135\n"}
+,{"stream_name":"stdout","time":568.70279018,"data":"asymmetric_fn_cleanlab Decoded 1936 of 3135\n"}
+,{"stream_name":"stdout","time":582.568736793,"data":"asymmetric_fn_cleanlab Decoded 2256 of 3135\n"}
+,{"stream_name":"stdout","time":597.005287778,"data":"asymmetric_fn_cleanlab Decoded 2576 of 3135\n"}
+,{"stream_name":"stdout","time":612.400412472,"data":"asymmetric_fn_cleanlab Decoded 2896 of 3135\n"}
+,{"stream_name":"stdout","time":625.584177202,"data":"asymmetric_fn_cleanlab Decoded 3135 of 3135\n"}
+,{"stream_name":"stdout","time":626.012993863,"data":"asymmetric_fn_cleanlab released 8519680\n"}
+,{"stream_name":"stdout","time":626.014086279,"data":"Completed ['prior_matched_noisy', 'cleanlab_verified', 'asymmetric_fn_noisy', 'asymmetric_fn_cleanlab']\n"}
+,{"stream_name":"stderr","time":631.876190332,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":631.876252143,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":632.086221416,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":632.086261909,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":632.830529259,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":633.79888094,"data":"[NbConvertApp] Writing 448106 bytes to __results__.html\n"}
+]

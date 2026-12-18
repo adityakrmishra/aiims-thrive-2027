@@ -1,0 +1,39 @@
+{
+  "checked": "2026-12-17T12:30:38.999467+00:00",
+  "phase_b": {
+    "prior_matched_noisy": {
+      "archive_sha256": "aaaab35b84fd0309d0d752274069c37a2a9cbc00e1763c728ac4d6b5416c13e8",
+      "adapter_sha256": "dd68a387c09c72ddad8049676f4b3cf85a370b06005f91439f278264fc9f8c25",
+      "tensors": 192,
+      "epoch": 1.0,
+      "steps": 21,
+      "batch": 1
+    },
+    "cleanlab_verified": {
+      "archive_sha256": "ba3fdcdd11da9030914d33b56349755ba2db475c86ef0c26377177bee9692611",
+      "adapter_sha256": "8a89ff4a8f33486ae09064d90a4a888bcdef9f11d58a38032e3d3eb66e956210",
+      "tensors": 192,
+      "epoch": 1.0,
+      "steps": 21,
+      "batch": 1
+    },
+    "asymmetric_fn_noisy": {
+      "archive_sha256": "f9a7a1b216c892833526471215348a4b34504548ecee0cb4929c28e928b3623b",
+      "adapter_sha256": "f056bff46c7c8f7eb4c308d29c78c00376844d1174e56468efe76a23fbf54c1b",
+      "tensors": 192,
+      "epoch": 1.0,
+      "steps": 21,
+      "batch": 1
+    },
+    "asymmetric_fn_cleanlab": {
+      "archive_sha256": "a09fc770a9616fa56900f06e4e8f1dcf79ef56f9ec8a4cc52dde556fb6b78d50",
+      "adapter_sha256": "cb4cf263ace5aa8b246836ff6d7f91289534e29558960f6d1aaac8465f88a0dd",
+      "tensors": 192,
+      "epoch": 1.0,
+      "steps": 21,
+      "batch": 1
+    }
+  },
+  "metadata_sha256": "293fe9e9a75216df1fc840aa4a8da46ffd85e6f14a8c2f7789f5c28e5bdf02ec",
+  "protected": 20
+}
