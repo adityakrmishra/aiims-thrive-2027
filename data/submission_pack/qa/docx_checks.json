@@ -1,0 +1,17 @@
+{
+  "sha256": "fd954ea7a139724cc93ba2ed20df6f663ead59f81da2c4c885595998e4e08f37",
+  "bytes": 38493,
+  "author": "Aditya Kumar Mishra",
+  "presenter_underlined": true,
+  "text_matches": true,
+  "auto_hyphenation": false,
+  "body_headings": [
+    "Background",
+    "Objectives",
+    "Methods",
+    "Results",
+    "Conclusion"
+  ],
+  "tables": 0,
+  "figures": 0
+}

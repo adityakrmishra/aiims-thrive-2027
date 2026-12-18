@@ -1,0 +1,24 @@
+{
+  "live_report": "qa/pytest/live_20261218T134015239597+0530.xml",
+  "live_tests": 63,
+  "live_passed": 58,
+  "setup_errors": [
+    "test_ambiguous",
+    "test_bad_upload",
+    "test_duplicate",
+    "test_remote_duplicate",
+    "test_selection"
+  ],
+  "immutable_reference_differences": [
+    "EXPERIMENT_PROTOCOL.md",
+    "ABSTRACT_DRAFT.md"
+  ],
+  "fixture_report": "qa/pytest/historical_phase_b_fixture_20261218T134100801399+0530.xml",
+  "fixture_passed": 5,
+  "negative_checker_tests": 15,
+  "table_links_verified": 50,
+  "figures_checked": 4,
+  "tables": 17,
+  "docx_sha256": "fd954ea7a139724cc93ba2ed20df6f663ead59f81da2c4c885595998e4e08f37",
+  "rendered_pages": 1
+}

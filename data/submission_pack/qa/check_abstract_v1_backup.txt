@@ -1,0 +1,108 @@
+"""Read-only cross-check of the current THRIVE draft against the local study files."""
+import hashlib
+import math
+from pathlib import Path
+import runpy
+import sys
+
+import numpy as np
+
+
+ROOT = Path(__file__).resolve().parents[1]
+HEADINGS = ("Background", "Objectives", "Methods", "Results", "Conclusion")
+CONDITIONS = ("baseline", "verified")
+# Reuse the offline arithmetic without invoking the checkpoint audit's main().
+audit = runpy.run_path(str(Path(__file__).with_name("05_audit_results.py")))
+require = audit["require"]
+lines = audit["lines"]
+counts = audit["counts"]
+
+
+def sections(text):
+    parts = [part.partition(":") for part in text.strip().split("\n\n")]
+    expected = ["Title", "Track", *HEADINGS, "Keywords"]
+    require([p[0] for p in parts] == expected and all(p[1] and p[2].strip() for p in parts),
+            "expected the eight labeled paragraphs in the saved draft")
+    fields = {name: value.strip() for name, _, value in parts}
+    lengths = {name: 1 + len(fields[name].split()) for name in HEADINGS}
+    require(sum(lengths.values()) <= 300, "body exceeds 300 words including headings")
+    return fields, lengths
+
+
+def read_pairs(test, rows):
+    require(len(test) == len(rows) > 0, "unpaired or empty prediction file")
+    triplets = []
+    for i, (gold, row) in enumerate(zip(test, rows, strict=True)):
+        require((row["index"], row["text"], row["true_label"]) == (i, gold["text"], gold["label"]),
+                f"row order, text or gold label at index {i}")
+        outputs = [row[key]["raw_output"] for key in CONDITIONS]
+        # The saved study reports zero invalid answers. Reject any departure
+        # from the actual one-word output format instead of silently reparsing it.
+        require(all(x in ("Yes", "No") for x in outputs), f"unexpected raw output at index {i}")
+        triplets.append((gold["label"], *(int(x == "Yes") for x in outputs)))
+    return np.asarray(triplets, dtype=np.int64).T
+
+
+def check_results(body, gold, baseline, verified, summary):
+    for key, pred in zip(CONDITIONS, (baseline, verified)):
+        stats = counts(gold.tolist(), pred.tolist())
+        saved = summary[key]
+        require(saved["total"] == saved["valid_count"] == len(gold) and saved["invalid_count"] == 0,
+                f"{key} response counts")
+        require(stats["confusion_matrix"] == saved["confusion_matrix"], f"{key} matrix")
+        for metric in stats.keys() - {"confusion_matrix"}:
+            require(math.isclose(stats[metric], saved[metric], rel_tol=1e-12), f"{key} {metric}")
+        print(key, stats["confusion_matrix"])
+        print("  " + ", ".join(f"{k} {v:.2%}" for k, v in stats.items() if k != "confusion_matrix"))
+
+    paired = audit["paired_audit"](gold, baseline, verified, summary)
+    changed = baseline != verified
+    require(np.all(baseline[changed] == 1) and np.all(verified[changed] == 0),
+            "observed a change other than Yes to No")
+    reductions = int(np.sum(changed & (gold == 0)))
+    misses = int(np.sum(changed & (gold == 1)))
+    low, high = paired["interval"]
+    require(paired["exact_p"] < 1e-13, "McNemar bound in draft")
+    claims = [f"All {changed.sum()} changed predictions moved from positive to negative",
+              f"{reductions} false positives", f"{misses} false negatives",
+              f"95% CI for the difference {100*low:+.1f} to {100*high:+.1f} points",
+              "McNemar p<10⁻¹³"]
+    for metric, prefix in (("f1", "F1 ("), ("precision", "precision ("), ("recall", "recall fell (")):
+        claims.append(prefix + "→".join(f"{summary[k][metric]:.1%}" for k in CONDITIONS))
+    for phrase in claims:
+        require(phrase in body, f"draft wording or figure differs, expected {phrase!r}")
+    print(f"Yes to No {changed.sum()}, false positives removed {reductions}, new misses {misses}")
+    print(f"Paired F1 difference CI [{low:+.6f}, {high:+.6f}], McNemar p {paired['exact_p']:.4e}")
+
+
+def main():
+    data = ROOT / "data"
+    draft = (ROOT / "ABSTRACT_DRAFT.md").read_text(encoding="utf-8-sig")
+    fields, lengths = sections(draft)
+    total = sum(lengths.values())
+    print(f"Body {total}/300 words including headings, {total-len(HEADINGS)} without")
+    print(lengths)
+    test_path = data / "held_out_test.jsonl"
+    require(hashlib.sha256(test_path.read_bytes()).hexdigest() == audit["TEST_SHA"], "test file digest")
+    test = lines(test_path)
+    noisy = lines(data / "noisy_train.jsonl")
+    original = lines(data / "baseline_train.jsonl")
+    filtered = lines(data / "verified_train.jsonl")
+    require(len(noisy) == len(original) == 17761 and len(filtered) == 14209, "training sizes")
+    require(all(a["text"] == b["text"] for a, b in zip(noisy, original)), "training text alignment")
+    require([a for a, b in zip(noisy, original) if a == b] == filtered, "unflipped training subset")
+    for phrase in (f"{1-len(filtered)/len(noisy):.0%} of training labels",
+                   f"{len(noisy):,} sentences", f"{len(filtered):,} remaining", f"{len(test):,} sentences"):
+        require(phrase in fields["Methods"], f"missing methods claim {phrase!r}")
+    summary = audit["read"](data / "final_results.json")
+    require(summary["n_test"] == len(test) and summary["primary_outcome"] == "f1", "study outcome")
+    pairs = read_pairs(test, lines(data / "eval_predictions.jsonl"))
+    check_results(fields["Results"], *pairs, summary)
+    print("PASS. Checked the specified numeric claims and word counts only.")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (OSError, KeyError, TypeError, ValueError) as exc:
+        sys.exit(f"Check failed: {exc}")

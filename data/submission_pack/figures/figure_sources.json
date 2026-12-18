@@ -1,0 +1,75 @@
+{
+  "matplotlib": "3.11.0",
+  "source_sha256": {
+    "data/upgrade_v2/kaggle_phase_b/independent_audit.json": "01afe1a7c202cea6f7a89c5ede21a4e86b726b7c8be74ef1463108e1f0c6d0d1",
+    "data/upgrade_v2/kaggle_phase_b/metrics.json": "02011cc6e487d58ef272b11951571556353d7941ea12f8e732ff72befb8cbfd4",
+    "data/upgrade_v2/biomedbert_four/independent_audit.json": "d187c61a03617cbfae5cfe46eb6d4cd97f1cfa02524d625fe664166cab93a296",
+    "data/upgrade_v2/biomedbert_four/metrics.json": "fc573a1b024dca060e14ba0591e41c14338ad5968400823c10ca3802b91ee96e",
+    "data/upgrade_v2/external_phee_github/independent_audit.json": "1ea38003e09ac40e7b7d3d8fcb102f90cebcf5040ba01870a83a8df76a899806",
+    "data/upgrade_v2/external_phee_github/metrics.json": "1381f055c8eca91924b552c3b7f002636c26dfa7ebaa5d8376bee9e3a16e9d51",
+    "data/upgrade_v2/external_phee_github/dataset_manifest.json": "9b57d074095d1b7a3d29e15d0a0589f8754d4c0e7d57df66c3ce26e0246a57ee",
+    "data/upgrade_v2/recalibration_audit/independent_audit.json": "b34b682230fe3193acf3b9b57b289ecb6042425c1500c617df3f719a58bbd93d",
+    "data/upgrade_v2/recalibration_audit/all_methods.csv": "2f0c9a2ac54e7455d0263aa1920d6fbad8b3e3a68653bffdacc571e38a7f0903",
+    "data/upgrade_v2/recalibration_audit/em_estimates.csv": "ad8092e6361e2636d576da28d72ba5e47f2c451311d0d8dd7b5baafada67e71f",
+    "data/upgrade_v2/logits_four/random_control.jsonl": "a5a8404fcc097d04ec216bbc6f8218b5323d241f4cb06b908b9ddd6e0c7ed712",
+    "data/upgrade_v2/logits_four/noisy.jsonl": "fd19a16d2ad8d91203a9f10f08ca8299c77c6f333d45ab5ead5b6ff6c642c0b9",
+    "data/upgrade_v2/kaggle_phase_b/asymmetric_fn_cleanlab.jsonl": "a9022082063432d0dec906b5526206bd5fd256a1cbb227ecc36f8026b9e53436",
+    "data/upgrade_v2/logits_four/clean.jsonl": "b0f4a06c3caf04d6803824c8b707b490633e8b05e8613b5a0f0a25fac68401b0",
+    "data/upgrade_v2/logits_four/verified.jsonl": "a13d70696c35840907fee6d6fc2bf4686378d7725b5eaee342c6338342183a83",
+    "data/upgrade_v2/kaggle_phase_b/cleanlab_verified.jsonl": "55bd86c86b01f0da3019fc52794bab666196c51a94c6ed332c8129218adcf202"
+  },
+  "figures": {
+    "fig1_ade_pr_calibration": {
+      "source": "PR from data/upgrade_v2/{logits_four,kaggle_phase_b}/*.jsonl. AUPRC and reliability from data/upgrade_v2/kaggle_phase_b/metrics.json. BiomedBERT marker from data/upgrade_v2/biomedbert_four/metrics.json, conditions.verified.greedy.",
+      "pixels": [
+        4440,
+        2520
+      ],
+      "dpi": 300,
+      "text_boxes_checked": 49,
+      "hashes": {
+        "fig1_ade_pr_calibration.png": "e6d98299ddb41ac5842bbfda7c55b404f94a2463651410d19d53a0417a6d7645",
+        "fig1_ade_pr_calibration.svg": "a20c28d810b86d05033883681dec9c82cd9985f306130689bfed5cda1a0a32c2"
+      }
+    },
+    "fig2_recall_collapse_vs_ranking": {
+      "source": "Greedy F1 and AUROC from data/upgrade_v2/kaggle_phase_b/metrics.json. Cross-fitted F1 from data/upgrade_v2/recalibration_audit/all_methods.csv, ADE cf_f1. AUROC is reported on the 0 to 1 scale.",
+      "pixels": [
+        4440,
+        2040
+      ],
+      "dpi": 300,
+      "text_boxes_checked": 49,
+      "hashes": {
+        "fig2_recall_collapse_vs_ranking.png": "0d3b4647cb532405d8ebe527d49e472178be7522c2dec8765efaf184862a8d32",
+        "fig2_recall_collapse_vs_ranking.svg": "c7461d0eac9e2cc7b7e0d1693a5de15a9074913b0151587d66c381bd175a44a5"
+      }
+    },
+    "fig3_phee_shift_and_recalibration": {
+      "source": "Selection from data/upgrade_v2/external_phee_github/dataset_manifest.json. Greedy metrics from data/upgrade_v2/external_phee_github/metrics.json. EM results and convergence from data/upgrade_v2/recalibration_audit/all_methods.csv and em_estimates.csv.",
+      "pixels": [
+        4800,
+        2220
+      ],
+      "dpi": 300,
+      "text_boxes_checked": 75,
+      "hashes": {
+        "fig3_phee_shift_and_recalibration.png": "248d2fdd6614e8d8abbd90085e0cc2cabd88b4c79a82b9feaca9564bac74dd48",
+        "fig3_phee_shift_and_recalibration.svg": "2584205f03c4c1251b552e58f34d53554da0bf7e902361464bcea6109b181f68"
+      }
+    },
+    "fig4_clinical_alert_burden": {
+      "source": "ADE out-of-fold predictions targeting recall 0.90 from data/upgrade_v2/kaggle_phase_b/metrics.json, conditions.*.oof.0.90. PHEE greedy false positives from data/upgrade_v2/external_phee_github/metrics.json, conditions.*.subgroups.indication_trap. Counts represent sentences, not patient outcomes.",
+      "pixels": [
+        4560,
+        2100
+      ],
+      "dpi": 300,
+      "text_boxes_checked": 64,
+      "hashes": {
+        "fig4_clinical_alert_burden.png": "68ee4c21acaaaf8e9ac4c5d9e25d306890c38c9f77d770b4d04aac188d5d79fe",
+        "fig4_clinical_alert_burden.svg": "b95577c8893fe66ebc6a400aeef16bcf59e58b15c063836bc174c1f95c6d2611"
+      }
+    }
+  }
+}

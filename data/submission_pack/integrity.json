@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-18T13:56:22.544252+05:30",
+  "protected_files_checked": 181,
+  "protected_hash_and_mtime_mismatches": [],
+  "historical_sha256_checked": 163,
+  "historical_unchanged_in_place": 160,
+  "original_digests_available_including_backups": 163,
+  "intentional_updates": {
+    "ABSTRACT_DRAFT.md": {
+      "old_sha256": "f661ab04a674331418c7d16c28ffd8f1a18ff22f42b23f63c68335383803d54c",
+      "new_sha256": "b3677ee0ef0db58dfcacbdc0d0820a0e061c6e38a91a92be83d32a3f6bd074a3",
+      "backup": "ABSTRACT_DRAFT_v1_backup.md"
+    },
+    "EXPERIMENT_PROTOCOL.md": {
+      "old_sha256": "fafbf92cf9a2ba9ae337cca2c2a25e03d32f9aca962f1850d7b760fbb5d088c3",
+      "new_sha256": "3e916d2c570f7cdf6b22bf6c939e57c3d683d2a28a808ef56dd1528eedc3b581",
+      "backup": "qa/EXPERIMENT_PROTOCOL_v1_backup.md"
+    },
+    "src/check_abstract.py": {
+      "old_sha256": "85c66803b85c0607b0e40bd146c490ae5397a1950d7bfe2e8c866adc04dd126f",
+      "new_sha256": "953cf47faba53ab93107d313f5c48acb89ab85775cc131018c2b361ac2ea63e2",
+      "backup": "qa/check_abstract_v1_backup.txt"
+    }
+  },
+  "original_protocol_bytes_preserved": 14548
+}

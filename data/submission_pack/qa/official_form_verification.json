@@ -1,0 +1,71 @@
+{
+  "started": "2026-12-18T18:41:52.817124+05:30",
+  "verified_at": "2026-12-18T18:41:58.950357+05:30",
+  "status": "passed",
+  "source_sha256": {
+    "ABSTRACT_DRAFT.md": "b3677ee0ef0db58dfcacbdc0d0820a0e061c6e38a91a92be83d32a3f6bd074a3",
+    "EXPERIMENT_PROTOCOL.md": "3e916d2c570f7cdf6b22bf6c939e57c3d683d2a28a808ef56dd1528eedc3b581"
+  },
+  "protected_files_checked_before_and_after": 181,
+  "changed_protected_files": [],
+  "words": {
+    "title": 17,
+    "body": {
+      "whitespace": {
+        "excluding_headings": 275,
+        "including_headings": 280
+      },
+      "word_style": {
+        "excluding_headings": 283,
+        "including_headings": 288
+      },
+      "hyphens_split_stress_test": {
+        "excluding_headings": 290,
+        "including_headings": 295
+      }
+    }
+  },
+  "form_paragraphs": 24,
+  "verbatim_fields": [
+    "Track",
+    "Title",
+    "Author",
+    "Affiliation",
+    "Background",
+    "Objectives",
+    "Methods",
+    "Results",
+    "Conclusion",
+    "Keywords"
+  ],
+  "underlined_presenter": true,
+  "automatic_hyphenation": false,
+  "selection": "Oral",
+  "mobile_is_placeholder": false,
+  "mobile": "provided_via_env",
+  "proof_url": "https://github.com/adityakrmishra/aiims-thrive-2027",
+  "proof_link_target_verified": true,
+  "proof_outside_body": true,
+  "paper": "A4",
+  "margins_inches": 0.75,
+  "font": "Times New Roman 11 pt",
+  "portal_body_verbatim": true,
+  "outputs": {
+    "THRIVE_2027_OFFICIAL_ABSTRACT_SUBMISSION.docx": {
+      "sha256": "ea302487d49a8eb60a1b29c4c9a6be0492d3f249cab18d7f39ee1d40e8c312df",
+      "bytes": 39155
+    },
+    "PORTAL_COPY_PASTE.txt": {
+      "sha256": "f704d0bda36dbd237d025bc4371a96ba145534b11bdf922f0abc97f72e23ee23",
+      "bytes": 2388
+    }
+  },
+  "local_render_review": {
+    "checked": "2026-12-18T18:45:49+05:30",
+    "renderer": "Offline document layout engine",
+    "pages": 1,
+    "proof_single_line": true,
+    "contact_in_private_copy": true,
+    "docx_sha256": "ea302487d49a8eb60a1b29c4c9a6be0492d3f249cab18d7f39ee1d40e8c312df"
+  }
+}
