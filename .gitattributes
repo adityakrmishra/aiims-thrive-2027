@@ -1,0 +1,5 @@
+# Keep every byte of the archived input, prediction and audit files across platforms.
+* -text
+*.png binary
+*.docx binary
+*.zip binary

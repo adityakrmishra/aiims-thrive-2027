@@ -1,0 +1,45 @@
+# Private settings, credentials and local environments
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*token*
+*credentials*
+kaggle.json
+.kaggle/
+.ssh/
+.netrc
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+.idea/
+.vscode/
+~$*
+.DS_Store
+Thumbs.db
+data/upgrade_v2/deps/
+data/upgrade_v2/phase_b.lock
+data/submission_pack/qa/figures/matplotlib/
+
+# Model weights and archive copies, including small ones
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.tar
+*.tar.gz
+*.tgz
+data/checkpoints/*.zip
+data/upgrade_v2/checkpoints_phase_b/*.zip
+
+# Private author contact information, local proof previews and portable bundle
+data/submission_pack/THRIVE_2027_OFFICIAL_ABSTRACT_SUBMISSION.*
+data/submission_pack/qa/official-form-*.png
+data/submission_pack/THRIVE_2027_SUBMISSION_PACK.zip
