@@ -1,0 +1,54 @@
+[{"stream_name":"stdout","time":1.316187099,"data":"Validated private inputs causal {'sentences.jsonl': 'a22c9cbaf3493240f1149548ce402fbe24a0b61e7256348b315d7862900994f1'}\n"}
+,{"stream_name":"stdout","time":2.120874844,"data":"Found existing installation: torchao 0.10.0\n"}
+,{"stream_name":"stdout","time":2.210100019,"data":"Uninstalling torchao-0.10.0:\n"}
+,{"stream_name":"stdout","time":2.559124801,"data":"  Successfully uninstalled torchao-0.10.0\n"}
+,{"stream_name":"stderr","time":44.012179116,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":109.768120896,"data":"[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d\n"}
+,{"stream_name":"stderr","time":117.895437897,"data":"\rLoading weights:   0%|          | 0/617 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/617 [00:01\u003c13:12,  1.29s/it]\rLoading weights:  38%|███▊      | 234/617 [00:01\u003c00:01, 232.88it/s]\rLoading weights:  59%|█████▉    | 367/617 [00:01\u003c00:00, 273.31it/s]\rLoading weights:  78%|███████▊  | 480/617 [00:01\u003c00:00, 370.34it/s]\rLoading weights:  95%|█████████▌| 588/617 [00:01\u003c00:00, 470.47it/s]\rLoading weights: 100%|██████████| 617/617 [00:02\u003c00:00, 306.55it/s]\n"}
+,{"stream_name":"stdout","time":118.087974193,"data":"Loaded Qwen/Qwen3.5-2B 15852e8c16360a2fea060d615a32b45270f8a8fc Tesla T4\n"}
+,{"stream_name":"stderr","time":121.4279863,"data":"[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":129.693033368,"data":"Causal rows 48 valid 48 elapsed 8.3\n"}
+,{"stream_name":"stdout","time":166.633378999,"data":"Causal rows 528 valid 516 elapsed 45.24\n"}
+,{"stream_name":"stdout","time":206.5801838,"data":"Causal rows 1008 valid 975 elapsed 85.18\n"}
+,{"stream_name":"stdout","time":249.898805506,"data":"Causal rows 1488 valid 1443 elapsed 128.5\n"}
+,{"stream_name":"stdout","time":293.01086699,"data":"Causal rows 1968 valid 1909 elapsed 171.62\n"}
+,{"stream_name":"stdout","time":336.342603903,"data":"Causal rows 2448 valid 2371 elapsed 214.95\n"}
+,{"stream_name":"stdout","time":379.521018691,"data":"Causal rows 2928 valid 2835 elapsed 258.13\n"}
+,{"stream_name":"stdout","time":423.080590875,"data":"Causal rows 3408 valid 3295 elapsed 301.68\n"}
+,{"stream_name":"stdout","time":466.85544053,"data":"Causal rows 3888 valid 3753 elapsed 345.46\n"}
+,{"stream_name":"stdout","time":510.347017527,"data":"Causal rows 4368 valid 4212 elapsed 388.95\n"}
+,{"stream_name":"stdout","time":554.506390962,"data":"Causal rows 4848 valid 4669 elapsed 433.11\n"}
+,{"stream_name":"stdout","time":598.649005713,"data":"Causal rows 5328 valid 5122 elapsed 477.25\n"}
+,{"stream_name":"stdout","time":642.587978348,"data":"Causal rows 5808 valid 5579 elapsed 521.19\n"}
+,{"stream_name":"stdout","time":686.749806914,"data":"Causal rows 6288 valid 6041 elapsed 565.35\n"}
+,{"stream_name":"stdout","time":731.173602641,"data":"Causal rows 6768 valid 6506 elapsed 609.78\n"}
+,{"stream_name":"stdout","time":775.817092021,"data":"Causal rows 7248 valid 6961 elapsed 654.42\n"}
+,{"stream_name":"stdout","time":820.464030414,"data":"Causal rows 7728 valid 7409 elapsed 699.07\n"}
+,{"stream_name":"stdout","time":865.453718634,"data":"Causal rows 8208 valid 7870 elapsed 744.06\n"}
+,{"stream_name":"stdout","time":910.38430244,"data":"Causal rows 8688 valid 8319 elapsed 788.99\n"}
+,{"stream_name":"stdout","time":955.655534095,"data":"Causal rows 9168 valid 8770 elapsed 834.26\n"}
+,{"stream_name":"stdout","time":1000.771921652,"data":"Causal rows 9648 valid 9219 elapsed 879.38\n"}
+,{"stream_name":"stdout","time":1045.981901092,"data":"Causal rows 10128 valid 9663 elapsed 924.59\n"}
+,{"stream_name":"stdout","time":1091.413346084,"data":"Causal rows 10608 valid 10107 elapsed 970.02\n"}
+,{"stream_name":"stdout","time":1136.889033808,"data":"Causal rows 11088 valid 10548 elapsed 1015.49\n"}
+,{"stream_name":"stdout","time":1182.543680035,"data":"Causal rows 11568 valid 10995 elapsed 1061.15\n"}
+,{"stream_name":"stdout","time":1228.550653673,"data":"Causal rows 12048 valid 11445 elapsed 1107.16\n"}
+,{"stream_name":"stdout","time":1274.642689464,"data":"Causal rows 12528 valid 11900 elapsed 1153.25\n"}
+,{"stream_name":"stdout","time":1321.145344217,"data":"Causal rows 13008 valid 12351 elapsed 1199.75\n"}
+,{"stream_name":"stdout","time":1367.863010648,"data":"Causal rows 13488 valid 12791 elapsed 1246.47\n"}
+,{"stream_name":"stdout","time":1414.68458598,"data":"Causal rows 13968 valid 13230 elapsed 1293.29\n"}
+,{"stream_name":"stdout","time":1461.659583106,"data":"Causal rows 14448 valid 13664 elapsed 1340.26\n"}
+,{"stream_name":"stdout","time":1509.113060161,"data":"Causal rows 14928 valid 14111 elapsed 1387.72\n"}
+,{"stream_name":"stdout","time":1556.503175167,"data":"Causal rows 15408 valid 14539 elapsed 1435.11\n"}
+,{"stream_name":"stdout","time":1604.86534184,"data":"Causal rows 15888 valid 14964 elapsed 1483.47\n"}
+,{"stream_name":"stdout","time":1654.50576762,"data":"Causal rows 16368 valid 15386 elapsed 1533.11\n"}
+,{"stream_name":"stdout","time":1704.442351919,"data":"Causal rows 16848 valid 15804 elapsed 1583.05\n"}
+,{"stream_name":"stdout","time":1756.814501237,"data":"Causal rows 17328 valid 16230 elapsed 1635.42\n"}
+,{"stream_name":"stdout","time":1807.621994484,"data":"Causal rows 17761 valid 16599 elapsed 1686.23\n"}
+,{"stream_name":"stderr","time":1814.86115063,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1814.861207174,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1815.077993477,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1815.07802447,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1815.848093624,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1816.799577906,"data":"[NbConvertApp] Writing 304876 bytes to __results__.html\n"}
+]

@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "n": 3135,
+  "n_bootstrap": 10000,
+  "checked_numeric_values": 3859,
+  "max_absolute_error": 2.3592239273284576e-16,
+  "absolute_tolerance": 1e-12,
+  "input_sha256": {
+    "metrics.json": "4561dba995c119c46a510f0d2961fc4445b2b4455c8959e55ba099a8b28ec207",
+    "verified.jsonl": "a13d70696c35840907fee6d6fc2bf4686378d7725b5eaee342c6338342183a83",
+    "clean.jsonl": "b0f4a06c3caf04d6803824c8b707b490633e8b05e8613b5a0f0a25fac68401b0",
+    "random_control.jsonl": "a5a8404fcc097d04ec216bbc6f8218b5323d241f4cb06b908b9ddd6e0c7ed712",
+    "noisy.jsonl": "fd19a16d2ad8d91203a9f10f08ca8299c77c6f333d45ab5ead5b6ff6c642c0b9"
+  },
+  "methods": [
+    "Raw paired observations, Mann-Whitney comparisons and precision at each positive rank",
+    "Explicit calibration intervals and sums of signed residuals within each bin",
+    "Independent scikit-learn classification scores and precision-recall curve cutoffs",
+    "Rebuilt stratified folds and pooled held-out predictions",
+    "Independent row resampling with seed 42 and inclusive quantiles"
+  ],
+  "v4_checks": {
+    "clean": {
+      "token_ids": {
+        "Yes": 9175,
+        "No": 2665,
+        " Yes": 7179,
+        " No": 2233
+      },
+      "mass_min": 0.9973557896540995,
+      "mass_mean": 0.9993475169860054,
+      "mass_max": 0.9999942158924069,
+      "first_other": 0,
+      "greedy_mismatches": [],
+      "raw_mismatches": [],
+      "matched": 3135
+    },
+    "noisy": {
+      "token_ids": {
+        "Yes": 9175,
+        "No": 2665,
+        " Yes": 7179,
+        " No": 2233
+      },
+      "mass_min": 0.9910402936136005,
+      "mass_mean": 0.9949707132908363,
+      "mass_max": 0.9976430529727399,
+      "first_other": 0,
+      "greedy_mismatches": [],
+      "raw_mismatches": [],
+      "matched": 3135
+    },
+    "random_control": {
+      "token_ids": {
+        "Yes": 9175,
+        "No": 2665,
+        " Yes": 7179,
+        " No": 2233
+      },
+      "mass_min": 0.9910210581710923,
+      "mass_mean": 0.9949250948914332,
+      "mass_max": 0.9975768000313343,
+      "first_other": 0,
+      "greedy_mismatches": [],
+      "raw_mismatches": [],
+      "matched": 3135
+    },
+    "verified": {
+      "token_ids": {
+        "Yes": 9175,
+        "No": 2665,
+        " Yes": 7179,
+        " No": 2233
+      },
+      "mass_min": 0.9972349374693383,
+      "mass_mean": 0.9992763884363264,
+      "mass_max": 0.999991187431661,
+      "first_other": 0,
+      "greedy_mismatches": [],
+      "raw_mismatches": [],
+      "matched": 3135
+    }
+  },
+  "verified_at": "2026-12-17T12:13:25.140335+05:30",
+  "metrics_sha256": "4561dba995c119c46a510f0d2961fc4445b2b4455c8959e55ba099a8b28ec207"
+}

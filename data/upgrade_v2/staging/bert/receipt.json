@@ -1,0 +1,11 @@
+{
+  "ref": "adityakymarmishra/thrive-ade-bert-v2/1",
+  "files": {
+    "clean.jsonl": "b172904158ab3f9fda8e5a38e37f4b4e747c5a0788201ad4ce9a08956cc25043",
+    "manifest.json": "f3a4777423792ac9d5fc1e3b59c1db3b1a604306217e4956b8eab6891ad5ff8e",
+    "noisy.jsonl": "7e19485d7700c879d4712f563bed5aac69b4121b70943e863ab29daeacba5414",
+    "random_control.jsonl": "36df398bbfe0d232761205cae31a7e2d70d09740dc0892f2e8744b44ccb6e4fe",
+    "thrive-ade-bert-v2.log": "086216418950d13fe54da73b7dda0d3c983f9d0cdbbadeed901e44f408a99490",
+    "verified.jsonl": "63b6ecac5aa0984e18a4b18e7d5fefd9f79ea1f789786ce9ffc3faa0d464dfda"
+  }
+}

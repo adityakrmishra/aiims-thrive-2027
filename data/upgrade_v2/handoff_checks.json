@@ -1,0 +1,84 @@
+{
+  "checked": "2026-12-17T12:43:30.479563+05:30",
+  "protected_files_unchanged": 20,
+  "jobs": {
+    "logits": {
+      "ref": "adityakymarmishra/thrive-ade-logits-v2/1",
+      "finished": "2026-12-17T06:41:32.133860+00:00",
+      "gpu": "Tesla T4",
+      "directory": "logits_four",
+      "files": {
+        "clean.jsonl": "b0f4a06c3caf04d6803824c8b707b490633e8b05e8613b5a0f0a25fac68401b0",
+        "manifest.json": "b5a2c3fd1bdf38e78d237d485afd6c3e015dd746d0612f01758bfb9491b3f56f",
+        "noisy.jsonl": "fd19a16d2ad8d91203a9f10f08ca8299c77c6f333d45ab5ead5b6ff6c642c0b9",
+        "random_control.jsonl": "a5a8404fcc097d04ec216bbc6f8218b5323d241f4cb06b908b9ddd6e0c7ed712",
+        "thrive-ade-logits-v2.log": "921ba2e384f4a811b8c64acfd2c3b15ec5ea744553e82bee486c65aa38b755fd",
+        "verified.jsonl": "a13d70696c35840907fee6d6fc2bf4686378d7725b5eaee342c6338342183a83"
+      }
+    },
+    "bert": {
+      "ref": "adityakymarmishra/thrive-ade-bert-v2/1",
+      "finished": "2026-12-17T06:39:49.229714+00:00",
+      "gpu": "Tesla T4",
+      "directory": "biomedbert_four",
+      "files": {
+        "clean.jsonl": "b172904158ab3f9fda8e5a38e37f4b4e747c5a0788201ad4ce9a08956cc25043",
+        "manifest.json": "f3a4777423792ac9d5fc1e3b59c1db3b1a604306217e4956b8eab6891ad5ff8e",
+        "noisy.jsonl": "7e19485d7700c879d4712f563bed5aac69b4121b70943e863ab29daeacba5414",
+        "random_control.jsonl": "36df398bbfe0d232761205cae31a7e2d70d09740dc0892f2e8744b44ccb6e4fe",
+        "thrive-ade-bert-v2.log": "086216418950d13fe54da73b7dda0d3c983f9d0cdbbadeed901e44f408a99490",
+        "verified.jsonl": "63b6ecac5aa0984e18a4b18e7d5fefd9f79ea1f789786ce9ffc3faa0d464dfda"
+      }
+    },
+    "causal": {
+      "ref": "adityakymarmishra/thrive-ade-causal-v2/1",
+      "finished": "2026-12-17T07:11:09.204089+00:00",
+      "gpu": "Tesla T4",
+      "directory": "causal",
+      "files": {
+        "manifest.json": "cdb985527629e3abd8a93010c8f8fc738d4b74ae7d79bae64ac33b020cf2e882",
+        "thrive-ade-causal-v2.log": "848a8fb2e11b512acc2f93197985a2217e34937206edbadd56fac3cc204dd871",
+        "verdicts.jsonl": "897c112e1154ff5249a7e2bd51a7f2080e56975b5576796dcf819f9d1e7a91d5"
+      }
+    },
+    "oof_noise": {
+      "ref": "adityakymarmishra/thrive-ade-oof-noise-v2/1",
+      "finished": "2026-12-17T06:51:38.563541+00:00",
+      "gpu": "Tesla T4",
+      "directory": "oof_noise",
+      "files": {
+        "manifest.json": "e03972d2b7198307274582351cb4583f235a5f0b779d45ba93300dd94c952332",
+        "oof.jsonl": "f3388953eeb6e0e06ab115432c6a2b4b992077433ee0ba8f0a84f7b3491e08f6",
+        "thrive-ade-oof-noise-v2.log": "9bc4c8908cd2e1a014dfcd7fd5a92604835fe27cc61e1664bf5facb7b5eb011d"
+      }
+    },
+    "oof_asym": {
+      "ref": "adityakymarmishra/thrive-ade-oof-asym-v2/1",
+      "finished": "2026-12-17T07:01:18.349699+00:00",
+      "gpu": "Tesla T4",
+      "directory": "oof_asym",
+      "files": {
+        "manifest.json": "b8e0455d940077be34272c90649a2b09c4aab6cf056314057bacf2830a8cbd30",
+        "oof.jsonl": "200586b3203f537a99375378deb4202ca17bfe6145a4140595064cf453b575f9",
+        "thrive-ade-oof-asym-v2.log": "89494fd9903fd37acffdd321e2e3a8e4657f94efe7be7898d09b76f052638ba1"
+      }
+    }
+  },
+  "greedy_ties_decoded_no": 60,
+  "original_greedy_metrics": "matched",
+  "bert_settings_across_jobs": "matched",
+  "threshold_tables_replayed": 48,
+  "external_phee": "BLOCKED",
+  "sha256": {
+    "PHASE_A_AND_ZERO_ORACLE_FILTER_BRIEF.md": "246bdb3169b5e3c17f929469bc32d26449eb4cfc87356cd4a5bc770b1a4587dc",
+    "operating_points.csv": "cecebd99fdafc3b759523c62bc59255731f9b7e6d5b1738b5a64e47fda8ada7a",
+    "external_phee/schema_manifest.json": "05ccea9fd79f0fc1e6f756b8f6df20fe962b309ca6653c83abd7022a1b195453",
+    "causal/response_audit.json": "25a19acd00c2ef3834a609d42185f40b071850bf9c5d7636fb6cc0da97c3b815",
+    "phase_b_datasets/filter_audit.json": "d6a3e971d9b33698e436db7973adde7f709f84d807d9f187b1d7b9dbd04284ee",
+    "phase_b_datasets/independent_audit.json": "7cceea5c404997724683a9940e4f9e99e3b02941d7b29aa4ec7c4116f4a83b22",
+    "biomedbert_four/metrics.json": "fc573a1b024dca060e14ba0591e41c14338ad5968400823c10ca3802b91ee96e",
+    "biomedbert_four/independent_audit.json": "d187c61a03617cbfae5cfe46eb6d4cd97f1cfa02524d625fe664166cab93a296",
+    "logits_four/metrics.json": "4561dba995c119c46a510f0d2961fc4445b2b4455c8959e55ba099a8b28ec207",
+    "logits_four/independent_audit.json": "3ff7e22a28505e8982c804323c2ea5e3be21b968b29837467c7ae5d415d56ec1"
+  }
+}

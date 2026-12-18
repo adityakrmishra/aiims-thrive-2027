@@ -1,0 +1,13 @@
+{
+  "ref": "adityakymarmishra/thrive-ade-logits-v2/1",
+  "verified": "2026-12-17T12:14:18.157290+05:30",
+  "private": true,
+  "expected_sources": [
+    "adityakymarmishra/thrive-ade-baseline",
+    "adityakymarmishra/thrive-ade-clean",
+    "adityakymarmishra/thrive-ade-random-control",
+    "adityakymarmishra/thrive-ade-verified"
+  ],
+  "matching_source": "33d130c2fa637edeee6aa574b0de64b95b60f35bbb01cf6aa5b219398d77e528",
+  "machine_shape": "NvidiaTeslaT4"
+}

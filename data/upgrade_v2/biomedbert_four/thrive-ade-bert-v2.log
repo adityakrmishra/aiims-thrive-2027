@@ -1,0 +1,118 @@
+[{"stream_name":"stdout","time":1.9413018260000001,"data":"Validated private inputs bert {'clean.jsonl': 'f3aa046f997ce74cd34e08c47e365a40083ec9e0fea99bde7339e3861a75f06c', 'noisy.jsonl': '750728d98947475f2a43f6920eb83ba4953aac4676df299e69d31685588c8c2d', 'random_control.jsonl': 'dbdada2a96864193b96eb4ff308c9c50c4ace6e8f8e58d7abce73f0a82d0b143', 'verified.jsonl': 'a1ba063915725e15e498ca9f6d79e3358b6353ce5f9af21a896c05b69859beaa', 'test.jsonl': 'a974e2868d9f1077b6b5e30f90b64a03a4bcab41c313977e18b81fb02335f1ae'}\n"}
+,{"stream_name":"stdout","time":2.694126817,"data":"Found existing installation: torchao 0.10.0\n"}
+,{"stream_name":"stdout","time":2.766973793,"data":"Uninstalling torchao-0.10.0:\n"}
+,{"stream_name":"stdout","time":3.068990788,"data":"  Successfully uninstalled torchao-0.10.0\n"}
+,{"stream_name":"stderr","time":40.758250154,"data":"\rFetching 4 files:   0%|          | 0/4 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":46.041395033,"data":"\rFetching 4 files: 100%|██████████| 4/4 [00:05\u003c00:00,  1.32s/it]\rFetching 4 files: 100%|██████████| 4/4 [00:05\u003c00:00,  1.32s/it]\n"}
+,{"stream_name":"stderr","time":51.236721211,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 16754.32it/s]\n"}
+,{"stream_name":"stderr","time":51.251285485,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/temp/bert-hf/hub/models--microsoft--BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/snapshots/e1354b7a3a09615f6aba48dfad4b7a613eef7062\n"}
+,{"stream_name":"stderr","time":51.251313568,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":51.251317256,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":51.25132021,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":51.251323171,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":51.251326099,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":51.251328815,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":51.251331528,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":51.251334337,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":51.25133704,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":51.25135623,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":51.251361214,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":51.251365639,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":51.251370464,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":51.251375134,"data":"\n"}
+,{"stream_name":"stderr","time":51.251379125,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":51.251383184,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":51.251387713,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":51.59796129,"data":"Starting clean 17761 examples\n"}
+,{"stream_name":"stdout","time":71.819984889,"data":"clean 1 200 batches\n"}
+,{"stream_name":"stdout","time":91.532597727,"data":"clean 1 400 batches\n"}
+,{"stream_name":"stdout","time":106.956047752,"data":"clean {'epoch': 1, 'batches': 556, 'examples': 17761, 'mean_loss': 0.20615342417639068, 'amp_scale': 1024.0, 'elapsed_seconds': 55.35692878799989}\n"}
+,{"stream_name":"stdout","time":126.489995533,"data":"clean 2 200 batches\n"}
+,{"stream_name":"stdout","time":146.308082862,"data":"clean 2 400 batches\n"}
+,{"stream_name":"stdout","time":161.387003956,"data":"clean {'epoch': 2, 'batches': 556, 'examples': 17761, 'mean_loss': 0.11240481938349825, 'amp_scale': 1024.0, 'elapsed_seconds': 54.43090779399995}\n"}
+,{"stream_name":"stderr","time":166.736322863,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 10464.99it/s]\n"}
+,{"stream_name":"stderr","time":166.742021482,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/temp/bert-hf/hub/models--microsoft--BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/snapshots/e1354b7a3a09615f6aba48dfad4b7a613eef7062\n"}
+,{"stream_name":"stderr","time":166.742048169,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":166.742053609,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":166.742058319,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":166.742062763,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":166.742067443,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":166.742071878,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":166.742076296,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":166.742080965,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":166.742085643,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":166.742090007,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":166.742094296,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":166.742098744,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":166.742103079,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":166.742113846,"data":"\n"}
+,{"stream_name":"stderr","time":166.742118294,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":166.742122559,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":166.742127425,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":166.872149431,"data":"Starting noisy 17761 examples\n"}
+,{"stream_name":"stdout","time":186.285754123,"data":"noisy 1 200 batches\n"}
+,{"stream_name":"stdout","time":206.142228381,"data":"noisy 1 400 batches\n"}
+,{"stream_name":"stdout","time":221.984025616,"data":"noisy {'epoch': 1, 'batches': 556, 'examples': 17761, 'mean_loss': 0.5646216495235347, 'amp_scale': 1024.0, 'elapsed_seconds': 55.110738094}\n"}
+,{"stream_name":"stdout","time":241.965823866,"data":"noisy 2 200 batches\n"}
+,{"stream_name":"stdout","time":261.639820524,"data":"noisy 2 400 batches\n"}
+,{"stream_name":"stdout","time":276.728833605,"data":"noisy {'epoch': 2, 'batches': 556, 'examples': 17761, 'mean_loss': 0.524756005081358, 'amp_scale': 1024.0, 'elapsed_seconds': 54.7448582290001}\n"}
+,{"stream_name":"stderr","time":281.709117867,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 11617.92it/s]\n"}
+,{"stream_name":"stderr","time":281.714817346,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/temp/bert-hf/hub/models--microsoft--BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/snapshots/e1354b7a3a09615f6aba48dfad4b7a613eef7062\n"}
+,{"stream_name":"stderr","time":281.714845964,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":281.714851185,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":281.714855439,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":281.714859678,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":281.714865592,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":281.714872776,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":281.714875664,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":281.714878426,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":281.714881138,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":281.714883944,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":281.714886809,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":281.714889609,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":281.714892407,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":281.714895149,"data":"\n"}
+,{"stream_name":"stderr","time":281.714897802,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":281.714900447,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":281.714903281,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":281.83833541,"data":"Starting random_control 14209 examples\n"}
+,{"stream_name":"stdout","time":302.009842347,"data":"random_control 1 200 batches\n"}
+,{"stream_name":"stdout","time":321.129701251,"data":"random_control 1 400 batches\n"}
+,{"stream_name":"stdout","time":325.523533276,"data":"random_control {'epoch': 1, 'batches': 445, 'examples': 14209, 'mean_loss': 0.5688255600543669, 'amp_scale': 1024.0, 'elapsed_seconds': 43.68402144399988}\n"}
+,{"stream_name":"stdout","time":345.320710108,"data":"random_control 2 200 batches\n"}
+,{"stream_name":"stdout","time":365.071273479,"data":"random_control 2 400 batches\n"}
+,{"stream_name":"stdout","time":369.402963763,"data":"random_control {'epoch': 2, 'batches': 445, 'examples': 14209, 'mean_loss': 0.5238312796357062, 'amp_scale': 1024.0, 'elapsed_seconds': 43.87932315900002}\n"}
+,{"stream_name":"stderr","time":374.407194758,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 13229.98it/s]\n"}
+,{"stream_name":"stderr","time":374.41328565,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/temp/bert-hf/hub/models--microsoft--BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/snapshots/e1354b7a3a09615f6aba48dfad4b7a613eef7062\n"}
+,{"stream_name":"stderr","time":374.413321763,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":374.413335922,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":374.41334007,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":374.413343932,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":374.413347595,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":374.413351655,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":374.413354995,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":374.413358287,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":374.41336195,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":374.41336532,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":374.413368582,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":374.413371844,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":374.413375079,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":374.413382452,"data":"\n"}
+,{"stream_name":"stderr","time":374.413384908,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":374.413387082,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":374.413389493,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":374.538841647,"data":"Starting verified 14209 examples\n"}
+,{"stream_name":"stdout","time":394.528996704,"data":"verified 1 200 batches\n"}
+,{"stream_name":"stdout","time":413.890064248,"data":"verified 1 400 batches\n"}
+,{"stream_name":"stdout","time":418.259269873,"data":"verified {'epoch': 1, 'batches': 445, 'examples': 14209, 'mean_loss': 0.20618448117170454, 'amp_scale': 1024.0, 'elapsed_seconds': 43.719242226000006}\n"}
+,{"stream_name":"stdout","time":437.897091964,"data":"verified 2 200 batches\n"}
+,{"stream_name":"stdout","time":457.595666735,"data":"verified 2 400 batches\n"}
+,{"stream_name":"stdout","time":462.001179989,"data":"verified {'epoch': 2, 'batches': 445, 'examples': 14209, 'mean_loss': 0.11962825332975578, 'amp_scale': 1024.0, 'elapsed_seconds': 43.74183078199985}\n"}
+,{"stream_name":"stdout","time":465.211243366,"data":"Completed bert {'clean.jsonl': 'b172904158ab3f9fda8e5a38e37f4b4e747c5a0788201ad4ce9a08956cc25043', 'noisy.jsonl': '7e19485d7700c879d4712f563bed5aac69b4121b70943e863ab29daeacba5414', 'random_control.jsonl': '36df398bbfe0d232761205cae31a7e2d70d09740dc0892f2e8744b44ccb6e4fe', 'verified.jsonl': '63b6ecac5aa0984e18a4b18e7d5fefd9f79ea1f789786ce9ffc3faa0d464dfda'}\n"}
+,{"stream_name":"stderr","time":470.573881427,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":470.573931144,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":470.789437563,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":470.789478479,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":471.592600207,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":472.571785132,"data":"[NbConvertApp] Writing 357568 bytes to __results__.html\n"}
+]

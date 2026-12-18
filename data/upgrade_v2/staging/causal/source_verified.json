@@ -1,0 +1,10 @@
+{
+  "ref": "adityakymarmishra/thrive-ade-causal-v2/1",
+  "verified": "2026-12-17T12:14:22.102235+05:30",
+  "private": true,
+  "expected_sources": [
+    "adityakymarmishra/thrive-ade-causal-v2-input"
+  ],
+  "matching_source": "359aa9d11a04d374f57ca26bab18cf98fee50c5bda119ddae3ba211bf5c3e130",
+  "machine_shape": "NvidiaTeslaT4"
+}

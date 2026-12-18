@@ -1,0 +1,180 @@
+{
+  "started": "2026-12-17T06:32:05.964339+00:00",
+  "job": "bert",
+  "model": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+  "revision": "e1354b7a3a09615f6aba48dfad4b7a613eef7062",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.13.0",
+    "huggingface-hub": "1.33.0",
+    "tokenizers": "0.22.2",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3"
+  },
+  "seed": 42,
+  "epochs": 2,
+  "optimizer": "AdamW",
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "scheduler": "constant",
+  "max_grad_norm": 1.0,
+  "batch_size": 32,
+  "fp16_amp": true,
+  "max_length": 512,
+  "truncation": false,
+  "deterministic_algorithms": true,
+  "inputs": {
+    "test.jsonl": {
+      "sha256": "a974e2868d9f1077b6b5e30f90b64a03a4bcab41c313977e18b81fb02335f1ae",
+      "rows": 3135,
+      "positives": 641,
+      "max_tokens": 99
+    },
+    "clean.jsonl": {
+      "sha256": "f3aa046f997ce74cd34e08c47e365a40083ec9e0fea99bde7339e3861a75f06c",
+      "rows": 17761,
+      "positives": 3630,
+      "max_tokens": 219
+    },
+    "noisy.jsonl": {
+      "sha256": "750728d98947475f2a43f6920eb83ba4953aac4676df299e69d31685588c8c2d",
+      "rows": 17761,
+      "positives": 5768,
+      "max_tokens": 219
+    },
+    "random_control.jsonl": {
+      "sha256": "dbdada2a96864193b96eb4ff308c9c50c4ace6e8f8e58d7abce73f0a82d0b143",
+      "rows": 14209,
+      "positives": 4686,
+      "max_tokens": 219
+    },
+    "verified.jsonl": {
+      "sha256": "a1ba063915725e15e498ca9f6d79e3358b6353ce5f9af21a896c05b69859beaa",
+      "rows": 14209,
+      "positives": 2923,
+      "max_tokens": 219
+    }
+  },
+  "outputs": {
+    "clean.jsonl": "b172904158ab3f9fda8e5a38e37f4b4e747c5a0788201ad4ce9a08956cc25043",
+    "noisy.jsonl": "7e19485d7700c879d4712f563bed5aac69b4121b70943e863ab29daeacba5414",
+    "random_control.jsonl": "36df398bbfe0d232761205cae31a7e2d70d09740dc0892f2e8744b44ccb6e4fe",
+    "verified.jsonl": "63b6ecac5aa0984e18a4b18e7d5fefd9f79ea1f789786ce9ffc3faa0d464dfda"
+  },
+  "runs": [
+    {
+      "name": "clean",
+      "train_rows": 17761,
+      "train_positives": 3630,
+      "epochs": [
+        {
+          "epoch": 1,
+          "batches": 556,
+          "examples": 17761,
+          "mean_loss": 0.20615342417639068,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 55.35692878799989
+        },
+        {
+          "epoch": 2,
+          "batches": 556,
+          "examples": 17761,
+          "mean_loss": 0.11240481938349825,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 54.43090779399995
+        }
+      ],
+      "initial_head_sha256": "91d74b0afacd59b371ccf46a635b85f2a0e68187b75f6093d811963cd3fb4d7b",
+      "final_head_sha256": "a9f7fc5015a03019af839f1701255c429d9954d41190b669d7b9a774f670bd9e"
+    },
+    {
+      "name": "noisy",
+      "train_rows": 17761,
+      "train_positives": 5768,
+      "epochs": [
+        {
+          "epoch": 1,
+          "batches": 556,
+          "examples": 17761,
+          "mean_loss": 0.5646216495235347,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 55.110738094
+        },
+        {
+          "epoch": 2,
+          "batches": 556,
+          "examples": 17761,
+          "mean_loss": 0.524756005081358,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 54.7448582290001
+        }
+      ],
+      "initial_head_sha256": "91d74b0afacd59b371ccf46a635b85f2a0e68187b75f6093d811963cd3fb4d7b",
+      "final_head_sha256": "6e8b473962875013d251c5665129b695e76459e706326f21d86004a8158aa046"
+    },
+    {
+      "name": "random_control",
+      "train_rows": 14209,
+      "train_positives": 4686,
+      "epochs": [
+        {
+          "epoch": 1,
+          "batches": 445,
+          "examples": 14209,
+          "mean_loss": 0.5688255600543669,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 43.68402144399988
+        },
+        {
+          "epoch": 2,
+          "batches": 445,
+          "examples": 14209,
+          "mean_loss": 0.5238312796357062,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 43.87932315900002
+        }
+      ],
+      "initial_head_sha256": "91d74b0afacd59b371ccf46a635b85f2a0e68187b75f6093d811963cd3fb4d7b",
+      "final_head_sha256": "23ebe2d559ffcb27347359581305c70d9955b7d8f397fa6372ac9eb84db65db6"
+    },
+    {
+      "name": "verified",
+      "train_rows": 14209,
+      "train_positives": 2923,
+      "epochs": [
+        {
+          "epoch": 1,
+          "batches": 445,
+          "examples": 14209,
+          "mean_loss": 0.20618448117170454,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 43.719242226000006
+        },
+        {
+          "epoch": 2,
+          "batches": 445,
+          "examples": 14209,
+          "mean_loss": 0.11962825332975578,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 43.74183078199985
+        }
+      ],
+      "initial_head_sha256": "91d74b0afacd59b371ccf46a635b85f2a0e68187b75f6093d811963cd3fb4d7b",
+      "final_head_sha256": "9aa95062d0258b70fe6cb477ccf9f3d2772267f8aaa038221574d2240b7bdaec"
+    }
+  ],
+  "checkpoint": {
+    "config.json": "56bab767c02bc792897638feb8addc06d483d9c73769a5f554bbabea1f5507a1",
+    "tokenizer_config.json": "53b6f42b8b8daddbdc6d3532c324187a92b46c1602bd6e8d4ad5a413b4fc90e1",
+    "vocab.txt": "79489a52be45e6fa033521e8ce8e4f62aedc0a742ee2aa6fc04667e5b0b1454d",
+    "pytorch_model.bin": "ad7bbb66376cfd6b2db3447192b034efe016337cbef135c35c411fd61b13c193"
+  },
+  "tokenizer": "BertTokenizer",
+  "finished": "2026-12-17T06:39:49.229714+00:00"
+}

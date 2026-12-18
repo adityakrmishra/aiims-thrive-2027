@@ -1,0 +1,28 @@
+{
+  "repo": "sarus-tech/phee",
+  "status": "BLOCKED",
+  "source": "https://huggingface.co/datasets/sarus-tech/phee",
+  "hub_http": 401,
+  "dataset_server_info_http": 401,
+  "dataset_server_parquet_http": 401,
+  "readme_http": 401,
+  "hf_client": "RepositoryNotFoundError (401), no local cache or existing authentication",
+  "indexed_viewer_only": {
+    "top_level": {
+      "id": "string",
+      "context": "string",
+      "is_mult_event": "bool",
+      "annotations": "list"
+    },
+    "event_path": "annotations[].events[].event_type",
+    "example_event_type": "Adverse_event",
+    "split_count_shown": 3
+  },
+  "verified_live_schema": null,
+  "verified_splits": null,
+  "verified_negative_class": null,
+  "verified_negation_and_speculation": null,
+  "overlap_count": null,
+  "metrics": null,
+  "decision": "No labels generated. No substitute repository used."
+}

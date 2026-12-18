@@ -1,0 +1,11 @@
+{
+  "ref": "adityakymarmishra/thrive-ade-logits-v2/1",
+  "files": {
+    "clean.jsonl": "b0f4a06c3caf04d6803824c8b707b490633e8b05e8613b5a0f0a25fac68401b0",
+    "manifest.json": "b5a2c3fd1bdf38e78d237d485afd6c3e015dd746d0612f01758bfb9491b3f56f",
+    "noisy.jsonl": "fd19a16d2ad8d91203a9f10f08ca8299c77c6f333d45ab5ead5b6ff6c642c0b9",
+    "random_control.jsonl": "a5a8404fcc097d04ec216bbc6f8218b5323d241f4cb06b908b9ddd6e0c7ed712",
+    "thrive-ade-logits-v2.log": "921ba2e384f4a811b8c64acfd2c3b15ec5ea744553e82bee486c65aa38b755fd",
+    "verified.jsonl": "a13d70696c35840907fee6d6fc2bf4686378d7725b5eaee342c6338342183a83"
+  }
+}

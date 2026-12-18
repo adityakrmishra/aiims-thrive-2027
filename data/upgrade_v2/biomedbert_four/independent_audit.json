@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "n": 3135,
+  "n_bootstrap": 0,
+  "checked_numeric_values": 3840,
+  "max_absolute_error": 1.1102230246251565e-16,
+  "absolute_tolerance": 1e-12,
+  "input_sha256": {
+    "metrics.json": "fc573a1b024dca060e14ba0591e41c14338ad5968400823c10ca3802b91ee96e",
+    "verified.jsonl": "63b6ecac5aa0984e18a4b18e7d5fefd9f79ea1f789786ce9ffc3faa0d464dfda",
+    "clean.jsonl": "b172904158ab3f9fda8e5a38e37f4b4e747c5a0788201ad4ce9a08956cc25043",
+    "random_control.jsonl": "36df398bbfe0d232761205cae31a7e2d70d09740dc0892f2e8744b44ccb6e4fe",
+    "noisy.jsonl": "7e19485d7700c879d4712f563bed5aac69b4121b70943e863ab29daeacba5414"
+  },
+  "methods": [
+    "Raw paired observations, Mann-Whitney comparisons and precision at each positive rank",
+    "Explicit calibration intervals and sums of signed residuals within each bin",
+    "Independent scikit-learn classification scores and precision-recall curve cutoffs",
+    "Rebuilt stratified folds and pooled held-out predictions"
+  ],
+  "v4_checks": {},
+  "verified_at": "2026-12-17T12:11:06.129099+05:30",
+  "metrics_sha256": "fc573a1b024dca060e14ba0591e41c14338ad5968400823c10ca3802b91ee96e"
+}

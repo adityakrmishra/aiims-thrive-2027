@@ -1,0 +1,37 @@
+{
+  "model": "Qwen/Qwen3.5-2B",
+  "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "started": "2026-12-17T06:41:02.830136+00:00",
+  "prompt": "Evaluate only the medical sentence below. Return exactly four comma-separated fields in this order: drug,effect,link,verdict. No headers, spaces or explanation.\ndrug: 1 if a specific drug or therapy is named, else 0.\neffect: 1 if an adverse clinical event or harm is reported, else 0.\nlink: 1 only if the sentence explicitly links that harm to that exposure as an adverse reaction. Exclude treatment indications, benefits, negated reactions, speculation and hypothetical risks. Otherwise 0.\nverdict: ADE only if all three fields are 1, otherwise NON_ADE.\nAllowed format examples: 1,1,1,ADE or 1,0,0,NON_ADE or 1,1,0,NON_ADE.\nSentence: ",
+  "settings": {
+    "do_sample": false,
+    "max_new_tokens": 12,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "use_cache": true,
+    "pad_token_id": 248044,
+    "eos_token_id": 248046
+  },
+  "thinking": false,
+  "trainable": false,
+  "fp16": true,
+  "gpu": "Tesla T4",
+  "batch": 48,
+  "inputs": {
+    "sentences.jsonl": "a22c9cbaf3493240f1149548ce402fbe24a0b61e7256348b315d7862900994f1"
+  },
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.13.0",
+    "accelerate": "1.15.0"
+  },
+  "n": 17761,
+  "invalid": 1162,
+  "policy": "Invalid or inconsistent output abstains. Keep row.",
+  "inference_seconds": 1686.295722605,
+  "total_seconds": 1806.373945534,
+  "finished": "2026-12-17T07:11:09.204089+00:00"
+}

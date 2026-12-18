@@ -1,0 +1,201 @@
+{
+  "started": "2026-12-17T06:43:04.728015+00:00",
+  "job": "oof_noise",
+  "model": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+  "revision": "e1354b7a3a09615f6aba48dfad4b7a613eef7062",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.13.0",
+    "huggingface-hub": "1.33.0",
+    "tokenizers": "0.22.2",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "cleanlab": "2.9.0"
+  },
+  "seed": 42,
+  "epochs": 2,
+  "optimizer": "AdamW",
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "scheduler": "constant",
+  "max_grad_norm": 1.0,
+  "batch_size": 32,
+  "fp16_amp": true,
+  "max_length": 512,
+  "truncation": false,
+  "deterministic_algorithms": true,
+  "inputs": {
+    "train.jsonl": {
+      "sha256": "750728d98947475f2a43f6920eb83ba4953aac4676df299e69d31685588c8c2d",
+      "rows": 17761,
+      "positives": 5768,
+      "max_tokens": 219
+    }
+  },
+  "outputs": {
+    "oof.jsonl": "f3388953eeb6e0e06ab115432c6a2b4b992077433ee0ba8f0a84f7b3491e08f6"
+  },
+  "runs": [
+    {
+      "name": "fold_0",
+      "train_rows": 14209,
+      "train_positives": 4615,
+      "epochs": [
+        {
+          "epoch": 1,
+          "batches": 445,
+          "examples": 14209,
+          "mean_loss": 0.5668493422962559,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 43.61682612800007
+        },
+        {
+          "epoch": 2,
+          "batches": 445,
+          "examples": 14209,
+          "mean_loss": 0.5218565395392005,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 42.14740814200002
+        }
+      ],
+      "initial_head_sha256": "91d74b0afacd59b371ccf46a635b85f2a0e68187b75f6093d811963cd3fb4d7b",
+      "final_head_sha256": "2828d1dda7240dfaeed01112d38844d75fc9173ba3c5787647c272bf1ff8cb22",
+      "held_out_rows": 3552,
+      "held_out_positives": 1153
+    },
+    {
+      "name": "fold_1",
+      "train_rows": 14208,
+      "train_positives": 4614,
+      "epochs": [
+        {
+          "epoch": 1,
+          "batches": 444,
+          "examples": 14208,
+          "mean_loss": 0.5671567487287091,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 42.391705147999915
+        },
+        {
+          "epoch": 2,
+          "batches": 444,
+          "examples": 14208,
+          "mean_loss": 0.5218395886120496,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 42.46734548099994
+        }
+      ],
+      "initial_head_sha256": "91d74b0afacd59b371ccf46a635b85f2a0e68187b75f6093d811963cd3fb4d7b",
+      "final_head_sha256": "7b8181914b67c994cb40d573e2d46e5f27d3b78b242e7c0cf6e9b8d7f74f8f72",
+      "held_out_rows": 3553,
+      "held_out_positives": 1154
+    },
+    {
+      "name": "fold_2",
+      "train_rows": 14209,
+      "train_positives": 4614,
+      "epochs": [
+        {
+          "epoch": 1,
+          "batches": 445,
+          "examples": 14209,
+          "mean_loss": 0.5670794795002287,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 42.31957890599995
+        },
+        {
+          "epoch": 2,
+          "batches": 445,
+          "examples": 14209,
+          "mean_loss": 0.5261233733351222,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 42.59987583299994
+        }
+      ],
+      "initial_head_sha256": "91d74b0afacd59b371ccf46a635b85f2a0e68187b75f6093d811963cd3fb4d7b",
+      "final_head_sha256": "bcf67da6e16f8bef2b645e7fe3c9b8cc66bdde8d6934592f4ff4426c0fb32aef",
+      "held_out_rows": 3552,
+      "held_out_positives": 1154
+    },
+    {
+      "name": "fold_3",
+      "train_rows": 14209,
+      "train_positives": 4615,
+      "epochs": [
+        {
+          "epoch": 1,
+          "batches": 445,
+          "examples": 14209,
+          "mean_loss": 0.5694966933369695,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 42.463866068000016
+        },
+        {
+          "epoch": 2,
+          "batches": 445,
+          "examples": 14209,
+          "mean_loss": 0.5230859539948273,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 42.43256225999994
+        }
+      ],
+      "initial_head_sha256": "91d74b0afacd59b371ccf46a635b85f2a0e68187b75f6093d811963cd3fb4d7b",
+      "final_head_sha256": "40a8328075a53320d660ef867a3fda111f6f8629c1fc98e0124b1cc54d5e5897",
+      "held_out_rows": 3552,
+      "held_out_positives": 1153
+    },
+    {
+      "name": "fold_4",
+      "train_rows": 14209,
+      "train_positives": 4614,
+      "epochs": [
+        {
+          "epoch": 1,
+          "batches": 445,
+          "examples": 14209,
+          "mean_loss": 0.5683380004530579,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 42.351761979
+        },
+        {
+          "epoch": 2,
+          "batches": 445,
+          "examples": 14209,
+          "mean_loss": 0.5256972913294391,
+          "amp_scale": 1024.0,
+          "elapsed_seconds": 42.13699490700003
+        }
+      ],
+      "initial_head_sha256": "91d74b0afacd59b371ccf46a635b85f2a0e68187b75f6093d811963cd3fb4d7b",
+      "final_head_sha256": "0d5838e473306138775f000c34a77c7f0f8c4451d2ff0a63f0505706525c0718",
+      "held_out_rows": 3552,
+      "held_out_positives": 1154
+    }
+  ],
+  "checkpoint": {
+    "config.json": "56bab767c02bc792897638feb8addc06d483d9c73769a5f554bbabea1f5507a1",
+    "tokenizer_config.json": "53b6f42b8b8daddbdc6d3532c324187a92b46c1602bd6e8d4ad5a413b4fc90e1",
+    "vocab.txt": "79489a52be45e6fa033521e8ce8e4f62aedc0a742ee2aa6fc04667e5b0b1454d",
+    "pytorch_model.bin": "ad7bbb66376cfd6b2db3447192b034efe016337cbef135c35c411fd61b13c193"
+  },
+  "tokenizer": "BertTokenizer",
+  "cv": {
+    "method": "StratifiedGroupKFold",
+    "n_splits": 5,
+    "grouping": "sha256 of unpadded input_ids as little-endian uint32",
+    "group_id_permutation_seed": 42,
+    "unique_groups": 17760
+  },
+  "cleanlab": {
+    "signature": "(labels: Union[list, numpy.ndarray, pandas.core.series.Series, pandas.core.frame.DataFrame], pred_probs: numpy.ndarray, *, return_indices_ranked_by: Optional[str] = None, rank_by_kwargs: Optional[Dict[str, Any]] = None, filter_by: str = 'prune_by_noise_rate', frac_noise: float = 1.0, num_to_remove_per_class: Optional[List[int]] = None, min_examples_per_class=1, confident_joint: Optional[numpy.ndarray] = None, n_jobs: Optional[int] = None, verbose: bool = False, multi_label: bool = False) -> numpy.ndarray",
+    "n_jobs": 1,
+    "flagged": 3935
+  },
+  "finished": "2026-12-17T06:51:38.563541+00:00"
+}

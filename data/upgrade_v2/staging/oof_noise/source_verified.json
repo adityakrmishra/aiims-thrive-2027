@@ -1,0 +1,10 @@
+{
+  "ref": "adityakymarmishra/thrive-ade-oof-noise-v2/1",
+  "verified": "2026-12-17T12:14:24.567861+05:30",
+  "private": true,
+  "expected_sources": [
+    "adityakymarmishra/thrive-ade-oof-noise-v2-input"
+  ],
+  "matching_source": "33e76daa121a2a3924d4af293ef9f724449e58ecbbde6e904d80c607e629e5bb",
+  "machine_shape": "NvidiaTeslaT4"
+}

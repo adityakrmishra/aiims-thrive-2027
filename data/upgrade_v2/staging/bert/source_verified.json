@@ -1,0 +1,10 @@
+{
+  "ref": "adityakymarmishra/thrive-ade-bert-v2/1",
+  "verified": "2026-12-17T12:14:20.588122+05:30",
+  "private": true,
+  "expected_sources": [
+    "adityakymarmishra/thrive-ade-bert-v2-input"
+  ],
+  "matching_source": "03eef536b3a6e02520ca69300928b022c6f4ea0133f456130223226856bd4c75",
+  "machine_shape": "NvidiaTeslaT4"
+}

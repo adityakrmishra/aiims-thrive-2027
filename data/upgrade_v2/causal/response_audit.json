@@ -1,0 +1,14 @@
+{
+  "total": 17761,
+  "invalid": 1162,
+  "invalid_rate": 0.06542424413039806,
+  "syntax_failures": 0,
+  "syntax_failure_rate": 0.0,
+  "logical_inconsistencies": 1162,
+  "invalid_raw_counts": {
+    "0,1,1,NON_ADE": 962,
+    "0,1,1,ADE": 199,
+    "1,1,1,NON_ADE": 1
+  },
+  "input_sha256": "897c112e1154ff5249a7e2bd51a7f2080e56975b5576796dcf819f9d1e7a91d5"
+}

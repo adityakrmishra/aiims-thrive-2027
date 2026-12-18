@@ -1,0 +1,10 @@
+{
+  "ref": "adityakymarmishra/thrive-ade-oof-asym-v2/1",
+  "verified": "2026-12-17T12:23:06.574343+05:30",
+  "private": true,
+  "expected_sources": [
+    "adityakymarmishra/thrive-ade-oof-asym-v2-input"
+  ],
+  "matching_source": "c0e6c1238c18aa5677ef01d971c2dc203ce71b3d0e7759c7f484c3326b66cb6e",
+  "machine_shape": "NvidiaTeslaT4"
+}

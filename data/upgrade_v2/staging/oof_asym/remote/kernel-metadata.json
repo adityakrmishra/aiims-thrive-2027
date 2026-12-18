@@ -1,0 +1,21 @@
+{
+  "id": "adityakymarmishra/thrive-ade-oof-asym-v2",
+  "id_no": 152762926,
+  "title": "Thrive Ade Oof Asym V2",
+  "code_file": "thrive-ade-oof-asym-v2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "adityakymarmishra/thrive-ade-oof-asym-v2-input"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4"
+}
