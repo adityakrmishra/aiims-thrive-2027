@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-12-14T00:33:15.301112+05:30",
+  "files": [
+    {
+      "path": "C:\\Users\\adity\\Pictures\\Thrive2027\\ade-verified-pipeline\\data\\baseline_train_pc.jsonl",
+      "bytes": 5521300,
+      "sha256": "1f53b6b05020194293afd23197926d1f37efbae3bc2ce10fbc7b8f8455a2ff05",
+      "counts": {
+        "Yes": 5768,
+        "No": 11993
+      }
+    },
+    {
+      "path": "C:\\Users\\adity\\Pictures\\Thrive2027\\ade-verified-pipeline\\data\\noisy_train.jsonl",
+      "bytes": 2709294,
+      "sha256": "750728d98947475f2a43f6920eb83ba4953aac4676df299e69d31685588c8c2d",
+      "counts": {
+        "1": 5768,
+        "0": 11993
+      }
+    },
+    {
+      "path": "C:\\Users\\adity\\Pictures\\Thrive2027\\ade-verified-pipeline\\data\\baseline_train.jsonl",
+      "bytes": 2709294,
+      "sha256": "f3aa046f997ce74cd34e08c47e365a40083ec9e0fea99bde7339e3861a75f06c",
+      "counts": {
+        "0": 14131,
+        "1": 3630
+      }
+    }
+  ],
+  "template": "Does the following sentence from a medical case report describe a drug-related adverse event? Answer with exactly one word: Yes or No.\n\nSentence: {text}",
+  "compared": 17761,
+  "matches_noisy": 17761,
+  "matches_clean": 14209,
+  "noisy_mismatches": 0,
+  "clean_mismatches": 3552,
+  "differences_equal_flipped_indices": true,
+  "examples": [
+    {
+      "line_1_based": 1,
+      "clean": 0,
+      "noisy": 1,
+      "pc_completion": "Yes",
+      "pc_prompt_suffix": "64 caused a dramatic improvement in the patient's condition."
+    },
+    {
+      "line_1_based": 36,
+      "clean": 1,
+      "noisy": 0,
+      "pc_completion": "No",
+      "pc_prompt_suffix": " progressive erythema, edema, and pain in his right forearm."
+    }
+  ]
+}
