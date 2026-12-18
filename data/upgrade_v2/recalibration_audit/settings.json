@@ -1,0 +1,12 @@
+{
+  "numpy": "2.5.5",
+  "sklearn": "1.10.0",
+  "folds": 5,
+  "seed": 42,
+  "fold_rule": "StratifiedKFold, shuffled. Shared across all models within a dataset. Zero-indexed.",
+  "thresholds": "Inclusive. Highest score satisfying recall, ceil(k*n_pos). Maximal F1 then highest cutoff.",
+  "transfer": "Median of five training-fold cutoffs. Reuse raw numeric cutoffs on raw and adjusted PHEE. Separate refit_bayes transfers adjusted ADE cutoffs to adjusted PHEE.",
+  "calibration": "10 equal-width bins, left inclusive, 1 in last. Greedy and threshold-only rows use p_yes.",
+  "precision": "Zero if there are no positive predictions. FPR uses all negative rows.",
+  "shift": "Known target prevalence is oracle information. EM uses p_yes and training prevalence only. Clip inputs [1e-6, 1-1e-6], update until absolute change < 1e-7, max 200."
+}

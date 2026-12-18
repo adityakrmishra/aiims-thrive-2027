@@ -1,0 +1,12 @@
+test_crossfit_excludes_held_out_fold (__main__.RecalibrationTests.test_crossfit_excludes_held_out_fold) ... ok
+test_ece_boundaries_and_empty_predictions (__main__.RecalibrationTests.test_ece_boundaries_and_empty_predictions) ... ok
+test_em_clips_and_caps (__main__.RecalibrationTests.test_em_clips_and_caps) ... ok
+test_em_has_no_label_input_or_file_io (__main__.RecalibrationTests.test_em_has_no_label_input_or_file_io) ... ok
+test_identity (__main__.RecalibrationTests.test_identity) ... ok
+test_invariant_ranks_including_ties (__main__.RecalibrationTests.test_invariant_ranks_including_ties) ... ok
+test_threshold_ties (__main__.RecalibrationTests.test_threshold_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.051s
+
+OK

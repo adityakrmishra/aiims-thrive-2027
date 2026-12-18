@@ -1,0 +1,99 @@
+{
+  "status": "passed",
+  "audited_at": "2026-12-18T08:17:50.625743+05:30",
+  "n_predictions": 30152,
+  "method_rows": 176,
+  "csv_rows": {
+    "all_methods.csv": 176,
+    "transfer.csv": 48,
+    "matched_sensitivity.csv": 48,
+    "em_estimates.csv": 16
+  },
+  "numeric_checks": 250671,
+  "max_absolute_error": 3.4416913763379853e-15,
+  "absolute_tolerance": 1e-12,
+  "sources": {
+    "clean": {
+      "n": 17761,
+      "positives": 3630,
+      "pi_train": 0.2043803839873881
+    },
+    "noisy": {
+      "n": 17761,
+      "positives": 5768,
+      "pi_train": 0.3247564889364338
+    },
+    "random_control": {
+      "n": 14209,
+      "positives": 4686,
+      "pi_train": 0.3297909775494405
+    },
+    "verified": {
+      "n": 14209,
+      "positives": 2923,
+      "pi_train": 0.20571468787388275
+    },
+    "prior_matched_noisy": {
+      "n": 14209,
+      "positives": 2923,
+      "pi_train": 0.20571468787388275
+    },
+    "cleanlab_verified": {
+      "n": 13826,
+      "positives": 2934,
+      "pi_train": 0.21220888181686678
+    },
+    "asymmetric_fn_noisy": {
+      "n": 17761,
+      "positives": 2824,
+      "pi_train": 0.15900005630313607
+    },
+    "asymmetric_fn_cleanlab": {
+      "n": 16073,
+      "positives": 2278,
+      "pi_train": 0.1417283643377092
+    }
+  },
+  "sha256": {
+    "data/clean_train_pc.jsonl": "c222e2072ebfb482dce00340606a0d87f6b42d91abffb285602524b75ec53e49",
+    "data/baseline_train_pc.jsonl": "1f53b6b05020194293afd23197926d1f37efbae3bc2ce10fbc7b8f8455a2ff05",
+    "data/random_control_train_pc.jsonl": "bb3cb4d7604524c705804fdcf794a6dd823a7b9c0d7bf2782bbf6d517bf0bf84",
+    "data/verified_train_pc.jsonl": "db96d506df2291579508bab8eee5a9c4f564f5f064811fb21ca506bf180f5358",
+    "data/upgrade_v2/phase_b_datasets/prior_matched_noisy.jsonl": "fce8729b81cdec67dd25e83e10793587c0a95f6be489b894bc62db3ff4864f21",
+    "data/upgrade_v2/phase_b_datasets/cleanlab_verified.jsonl": "0f7ab1f771845a2e5faa07e3ba190d80ab2889e0b72bfa4906372823f5818ff7",
+    "data/upgrade_v2/phase_b_datasets/asymmetric_fn_noisy.jsonl": "a78183631be6679c2cdf8a2bad54717a93774023592a2b95ec64d965ede662ca",
+    "data/upgrade_v2/phase_b_datasets/asymmetric_fn_cleanlab.jsonl": "bcce5f294c0470e80312f951d749427ddbae5fb13bdaac3c67a70e53701cadcf",
+    "data/upgrade_v2/recalibration_audit/results.json": "9103b26d22b23af2743fdd5be4432f49aa77599e20f2fb94479a8947885fa8fa",
+    "data/upgrade_v2/recalibration_audit/transfer_thresholds.json": "4a54a27efe8d8bbc03d38a5953a552597607c61e74248b5550c16d4d70422617",
+    "data/upgrade_v2/recalibration_audit/predictions.csv": "975f4fc2eb7f4e75fb0e33ecd097e372dd828d64772cf2f4515153145a7078e9",
+    "data/held_out_test.jsonl": "a974e2868d9f1077b6b5e30f90b64a03a4bcab41c313977e18b81fb02335f1ae",
+    "data/upgrade_v2/logits_four/clean.jsonl": "b0f4a06c3caf04d6803824c8b707b490633e8b05e8613b5a0f0a25fac68401b0",
+    "data/upgrade_v2/logits_four/noisy.jsonl": "fd19a16d2ad8d91203a9f10f08ca8299c77c6f333d45ab5ead5b6ff6c642c0b9",
+    "data/upgrade_v2/logits_four/random_control.jsonl": "a5a8404fcc097d04ec216bbc6f8218b5323d241f4cb06b908b9ddd6e0c7ed712",
+    "data/upgrade_v2/logits_four/verified.jsonl": "a13d70696c35840907fee6d6fc2bf4686378d7725b5eaee342c6338342183a83",
+    "data/upgrade_v2/kaggle_phase_b/prior_matched_noisy.jsonl": "e2cb1743546abcc18cf51df518f1b2ce15ac26e48f805c537368855f43e2503e",
+    "data/upgrade_v2/kaggle_phase_b/cleanlab_verified.jsonl": "55bd86c86b01f0da3019fc52794bab666196c51a94c6ed332c8129218adcf202",
+    "data/upgrade_v2/kaggle_phase_b/asymmetric_fn_noisy.jsonl": "ec8ea0206e19b544bf2852341d0162e9552c905ccdc06619efd8395ebbd6c758",
+    "data/upgrade_v2/kaggle_phase_b/asymmetric_fn_cleanlab.jsonl": "a9022082063432d0dec906b5526206bd5fd256a1cbb227ecc36f8026b9e53436",
+    "data/upgrade_v2/external_phee_github/evaluation.jsonl": "e2120d83d24c86a41a12381cc47136166779e3b50dfb1c043efcf9614913437a",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/clean.jsonl": "10b8bbe905bdfce20f7fec041d7dea15bbd74584d7df212e3871f135a59241a5",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/noisy.jsonl": "a0df421064adb46d017322f3aa80476a1f132c47992bd98356afc6c01e8b670a",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/random_control.jsonl": "75c3be2988f36e92822e429268ae36822700d9f1b9e77e2d210565844f05dcb0",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/verified.jsonl": "039b810ac6a3c7da728ffdc8491abb50187dc9d21faf974b8d7468f4ae523649",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/prior_matched_noisy.jsonl": "54c0a36cd9b71d49dfa8c0cd3f5404277df160710b3eaa15a4ea2e8609581a65",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/cleanlab_verified.jsonl": "02716a8a8b831b13a5bb4410d9f39519993d440ce26bc87ef46a4f4738bd5a09",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/asymmetric_fn_noisy.jsonl": "f16d6863d39ac043e50faccbc49d06eb6b222334ed93f97248e5917aefbea5db",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/asymmetric_fn_cleanlab.jsonl": "994cc00d213d4899742e7cf900beb8d7ab927c1d971f86c3cdca3b3284c30e00",
+    "data/upgrade_v2/recalibration_audit/all_methods.csv": "2f0c9a2ac54e7455d0263aa1920d6fbad8b3e3a68653bffdacc571e38a7f0903",
+    "data/upgrade_v2/recalibration_audit/transfer.csv": "74c6aab8af5ef6e78d3203415d0ccaefe4a848996eb317dc8b060c870f5a2776",
+    "data/upgrade_v2/recalibration_audit/matched_sensitivity.csv": "43c57837d880d6c796a3fd1ae6f2606ae732399d0fc4671418a5c9cbb909dcd9",
+    "data/upgrade_v2/recalibration_audit/em_estimates.csv": "ad8092e6361e2636d576da28d72ba5e47f2c451311d0d8dd7b5baafada67e71f"
+  },
+  "checks": [
+    "Counted original training completions and read both gold datasets directly.",
+    "Reread raw text predictions and checked score reconstruction from logits.",
+    "Verified all fold assignments, predictions, method rows, CSV exports and transferred cutoffs.",
+    "Searched all observed score levels using inclusive class counts and exact F1 comparisons.",
+    "Rebuilt prior-adjusted scores via likelihood ratios, EM trajectories via compensated sums, AUROC via pairwise wins, AP via precision at each positive, and Brier/ECE via residuals."
+  ]
+}

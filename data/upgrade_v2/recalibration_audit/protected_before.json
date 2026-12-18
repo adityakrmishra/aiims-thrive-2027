@@ -1,0 +1,654 @@
+{
+  "ABSTRACT_DRAFT.md": [
+    "f661ab04a674331418c7d16c28ffd8f1a18ff22f42b23f63c68335383803d54c",
+    1797199474670581400
+  ],
+  "data/baseline_train.jsonl": [
+    "f3aa046f997ce74cd34e08c47e365a40083ec9e0fea99bde7339e3861a75f06c",
+    1797169479895000400
+  ],
+  "data/baseline_train_pc.jsonl": [
+    "1f53b6b05020194293afd23197926d1f37efbae3bc2ce10fbc7b8f8455a2ff05",
+    1797185454012873600
+  ],
+  "data/clean_train_pc.jsonl": [
+    "c222e2072ebfb482dce00340606a0d87f6b42d91abffb285602524b75ec53e49",
+    1797241841289891800
+  ],
+  "data/drug_ade_relations.jsonl": [
+    "a39f692dfff65dbdcb69db2a4f6394443141d282489d182cc3a52794ea7289d4",
+    1797169484544149900
+  ],
+  "data/eval_predictions.jsonl": [
+    "d21e1a31397123e38ab561838ca993692c98da36de304491f230184712c67cad",
+    1797189612365702300
+  ],
+  "data/final_results.json": [
+    "46df9b0401f69526c1206c9369cf4611701e1c158005a0f1c78d857ace47462c",
+    1797189612348508500
+  ],
+  "data/held_out_test.jsonl": [
+    "a974e2868d9f1077b6b5e30f90b64a03a4bcab41c313977e18b81fb02335f1ae",
+    1797169479918447400
+  ],
+  "data/kaggle_evaluation/baseline_raw.json": [
+    "ed62c2def28fb86ecc87fe34f6ea5ca8ce9280ff406e9b0ca388d90e7c7fce25",
+    1797169633000000000
+  ],
+  "data/kaggle_evaluation/eval_predictions.jsonl": [
+    "d21e1a31397123e38ab561838ca993692c98da36de304491f230184712c67cad",
+    1797169633000000000
+  ],
+  "data/kaggle_evaluation/final_results.json": [
+    "46df9b0401f69526c1206c9369cf4611701e1c158005a0f1c78d857ace47462c",
+    1797169633000000000
+  ],
+  "data/kaggle_evaluation/local_audit.json": [
+    "17d8f89de77d018a7caa5e1a42d42089ae9e32ee45b9e4a8e77800e7ea7e457a",
+    1797189577188121600
+  ],
+  "data/kaggle_evaluation/run_manifest.json": [
+    "104e57485f0215e351a4ad1553b55256ef7a94e645a929358b2edb497cbb2ec0",
+    1797169633000000000
+  ],
+  "data/kaggle_evaluation/thrive-ade-evaluation.log": [
+    "cb6f574b5db233729611773377325c47b00304580a33993e067a5f6f973fd67b",
+    1797189522191689700
+  ],
+  "data/kaggle_evaluation/verified_raw.json": [
+    "12676f70cfea8d7a95d33106a270936ab9dcbf09c62ef7b2d919261868db9d45",
+    1797169633000000000
+  ],
+  "data/kaggle_four/baseline_raw.json": [
+    "ed62c2def28fb86ecc87fe34f6ea5ca8ce9280ff406e9b0ca388d90e7c7fce25",
+    1797453765000000000
+  ],
+  "data/kaggle_four/clean_raw.json": [
+    "77a1e83c02a5eb8a3d0efe34d0af939176b7714fccfe4e0a27fcdf7aeeeb4576",
+    1797453765000000000
+  ],
+  "data/kaggle_four/eval_predictions.jsonl": [
+    "6269c85bcbb2d3d1b501787f8a3d228318e038a14a11edf97ce5f1759765fa29",
+    1797453765000000000
+  ],
+  "data/kaggle_four/final_results.json": [
+    "dc7f4528b34685c537087fbf70ad135a3fff6b2a9cca26be299774fba576dbaa",
+    1797453765000000000
+  ],
+  "data/kaggle_four/local_audit.json": [
+    "eb779a4ff706ea641b94970b5223c66f2805033152ec00bb038f17d438591192",
+    1797473628724471200
+  ],
+  "data/kaggle_four/random_control_raw.json": [
+    "273fd8c9c64c59734cf7d04ebc7786494106f8cb878c363f0838694f78f98811",
+    1797453765000000000
+  ],
+  "data/kaggle_four/RESULTS_BRIEF.md": [
+    "e80a7cc5786f8b1b266d3995446e926fc83aeead10ddf89f54d1be028ac85250",
+    1797473682678194900
+  ],
+  "data/kaggle_four/run_manifest.json": [
+    "6f577ac56975d43c84ed6e4562db95a7e0dd49eb21f39d6ec4fb35cffaa68c24",
+    1797453765000000000
+  ],
+  "data/kaggle_four/thrive-ade-four.log": [
+    "01f8f8639f2057a9c36f596e129c94cf3fee86d22f9bf73137cca5fd16f5dfc8",
+    1797473602708232000
+  ],
+  "data/kaggle_four/verified_raw.json": [
+    "12676f70cfea8d7a95d33106a270936ab9dcbf09c62ef7b2d919261868db9d45",
+    1797453765000000000
+  ],
+  "data/kaggle_smoke/run_manifest.json": [
+    "2913daee4f8255d8b010ff0a555142f2d1fe087cdb23a45be9e603beefcb6dd5",
+    1797166986000000000
+  ],
+  "data/kaggle_smoke/thrive-ade-smoke.log": [
+    "355a21684b94fc3092e99889dfe752db79f2867af3b35242c348216db6c6f4e9",
+    1797186797312080800
+  ],
+  "data/noise_injection_audit.jsonl": [
+    "0d2e459ff8234dc9ae08b806fe8466acc5acbe44e9a32359891041d0e11155f0",
+    1797180383086222700
+  ],
+  "data/noisy_train.jsonl": [
+    "750728d98947475f2a43f6920eb83ba4953aac4676df299e69d31685588c8c2d",
+    1797180382359682500
+  ],
+  "data/random_control_train.jsonl": [
+    "dbdada2a96864193b96eb4ff308c9c50c4ace6e8f8e58d7abce73f0a82d0b143",
+    1797240719043898600
+  ],
+  "data/random_control_train_pc.jsonl": [
+    "bb3cb4d7604524c705804fdcf794a6dd823a7b9c0d7bf2782bbf6d517bf0bf84",
+    1797243017059143700
+  ],
+  "data/trained_models.json": [
+    "6039bba2046a2a5ecbca8e5a0f4b01effbc402dac589815cc152c867b6f88a9c",
+    1797244161347270100
+  ],
+  "data/upgrade_v2/biomedbert_four/clean.jsonl": [
+    "b172904158ab3f9fda8e5a38e37f4b4e747c5a0788201ad4ce9a08956cc25043",
+    1797469799000000000
+  ],
+  "data/upgrade_v2/biomedbert_four/independent_audit.json": [
+    "d187c61a03617cbfae5cfe46eb6d4cd97f1cfa02524d625fe664166cab93a296",
+    1797489666131789300
+  ],
+  "data/upgrade_v2/biomedbert_four/manifest.json": [
+    "f3a4777423792ac9d5fc1e3b59c1db3b1a604306217e4956b8eab6891ad5ff8e",
+    1797469799000000000
+  ],
+  "data/upgrade_v2/biomedbert_four/metrics.json": [
+    "fc573a1b024dca060e14ba0591e41c14338ad5968400823c10ca3802b91ee96e",
+    1797489664746124900
+  ],
+  "data/upgrade_v2/biomedbert_four/noisy.jsonl": [
+    "7e19485d7700c879d4712f563bed5aac69b4121b70943e863ab29daeacba5414",
+    1797469799000000000
+  ],
+  "data/upgrade_v2/biomedbert_four/random_control.jsonl": [
+    "36df398bbfe0d232761205cae31a7e2d70d09740dc0892f2e8744b44ccb6e4fe",
+    1797469799000000000
+  ],
+  "data/upgrade_v2/biomedbert_four/thrive-ade-bert-v2.log": [
+    "086216418950d13fe54da73b7dda0d3c983f9d0cdbbadeed901e44f408a99490",
+    1797489652265510200
+  ],
+  "data/upgrade_v2/biomedbert_four/verified.jsonl": [
+    "63b6ecac5aa0984e18a4b18e7d5fefd9f79ea1f789786ce9ffc3faa0d464dfda",
+    1797469799000000000
+  ],
+  "data/upgrade_v2/external_phee_github/annotation_layers.json": [
+    "70ad94fac19225792853f2f5651ef3ad1abb3f49f828ba42ecc2e069e64cbc55",
+    1797560098682609300
+  ],
+  "data/upgrade_v2/external_phee_github/biomedbert_inventory.json": [
+    "65cd2223c0c659c5b043e09ae4b742049a040a8b6a88294b3a80cf97c9258372",
+    1797559114224104300
+  ],
+  "data/upgrade_v2/external_phee_github/comparisons.json": [
+    "53f643b8fd63da7c65187826bdc01eb11fc4f00c1dfaf893d28a3db3ac24d4e7",
+    1797560582823792300
+  ],
+  "data/upgrade_v2/external_phee_github/dataset_manifest.json": [
+    "9b57d074095d1b7a3d29e15d0a0589f8754d4c0e7d57df66c3ce26e0246a57ee",
+    1797559391485623600
+  ],
+  "data/upgrade_v2/external_phee_github/evaluation.jsonl": [
+    "e2120d83d24c86a41a12381cc47136166779e3b50dfb1c043efcf9614913437a",
+    1797559391284800700
+  ],
+  "data/upgrade_v2/external_phee_github/EXTERNAL_PHEE_VALIDATION_BRIEF.md": [
+    "970fc0dc00ea1522a5a4273dca2d70fdc5c69d062eca1f4d6901412814b4958a",
+    1797560781619428100
+  ],
+  "data/upgrade_v2/external_phee_github/independent_audit.json": [
+    "1ea38003e09ac40e7b7d3d8fcb102f90cebcf5040ba01870a83a8df76a899806",
+    1797560656429650600
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/asymmetric_fn_cleanlab.jsonl": [
+    "3e41204a8b5ac7e1354bc32fdb92dbd5a593f5341a6d1df0bc716d040d8a29f7",
+    1797560452522635800
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/asymmetric_fn_noisy.jsonl": [
+    "c3f86ef50439a714dc3fea8a5012bcd76337474990e27ccb013a4ca6a894c708",
+    1797560452384984400
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/clean.jsonl": [
+    "befb7289359cdb7399d75a8d2b1c3e56662103704a28f5d80f87329ecb69ed89",
+    1797560451401404000
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/cleanlab_verified.jsonl": [
+    "4410849c519485007f5a2321b5d0eaee1419a6034e765c460eba254aafab15a0",
+    1797560452218529800
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/download_receipt.json": [
+    "333c599741c691cc283a89f551918ee53ad628bbd916bc7cb301fff64a94a87a",
+    1797560452690278800
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/manifest.json": [
+    "d901936182602df0f883254062392f0db0929060f5db6c97669618186cb39240",
+    1797560452572195600
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/noisy.jsonl": [
+    "f74accf8e1c783bcc6fadbe4a0fd38dd49c0a621a55ce65fd00cf4da52973bf1",
+    1797560451576446100
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/prior_matched_noisy.jsonl": [
+    "4a81548c399914a878bf35c63ee9c2f668d539c29715aad393b9051719794515",
+    1797560452071099200
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/random_control.jsonl": [
+    "d8c341189381a9a57c04f69a7d259fe2ee193be9dae02555f538e020d9a2f037",
+    1797560451761053200
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/raw/asymmetric_fn_cleanlab.jsonl": [
+    "994cc00d213d4899742e7cf900beb8d7ab927c1d971f86c3cdca3b3284c30e00",
+    1797540438000000000
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/raw/asymmetric_fn_noisy.jsonl": [
+    "f16d6863d39ac043e50faccbc49d06eb6b222334ed93f97248e5917aefbea5db",
+    1797540438000000000
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/raw/clean.jsonl": [
+    "10b8bbe905bdfce20f7fec041d7dea15bbd74584d7df212e3871f135a59241a5",
+    1797540438000000000
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/raw/cleanlab_verified.jsonl": [
+    "02716a8a8b831b13a5bb4410d9f39519993d440ce26bc87ef46a4f4738bd5a09",
+    1797540438000000000
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/raw/manifest.json": [
+    "6a5c0a2f9669ce663e3df1c6d4e11c42d5b638ffad3a23716caca19ba975fddf",
+    1797540438000000000
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/raw/noisy.jsonl": [
+    "a0df421064adb46d017322f3aa80476a1f132c47992bd98356afc6c01e8b670a",
+    1797540438000000000
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/raw/prior_matched_noisy.jsonl": [
+    "54c0a36cd9b71d49dfa8c0cd3f5404277df160710b3eaa15a4ea2e8609581a65",
+    1797540438000000000
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/raw/random_control.jsonl": [
+    "75c3be2988f36e92822e429268ae36822700d9f1b9e77e2d210565844f05dcb0",
+    1797540438000000000
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/raw/thrive-phee-0b2ec991af14.log": [
+    "e61fa6383b555746df32ff807a329c2c745c66cc6e86275cf97b41269453785d",
+    1797560451056521900
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/raw/verified.jsonl": [
+    "039b810ac6a3c7da728ffdc8491abb50187dc9d21faf974b8d7468f4ae523649",
+    1797540438000000000
+  ],
+  "data/upgrade_v2/external_phee_github/kaggle/verified.jsonl": [
+    "59ed8b6492f4eb21baa839fc79d83aff63c31de9f9f51529b23da6fc2dd0a6d3",
+    1797560451890932000
+  ],
+  "data/upgrade_v2/external_phee_github/metrics.json": [
+    "1381f055c8eca91924b552c3b7f002636c26dfa7ebaa5d8376bee9e3a16e9d51",
+    1797560582792041500
+  ],
+  "data/upgrade_v2/external_phee_github/near_overlap.json": [
+    "b7e37deffa70fe4b435212077888a75763bd31dcaceeda6490f3769fb596a4e8",
+    1797560231027012700
+  ],
+  "data/upgrade_v2/external_phee_github/official/clean.zip": [
+    "c806d84afb9f37c7f96dab346f4f8089533f67d8eafdc2493ce7763a78199375",
+    1797512415885692700
+  ],
+  "data/upgrade_v2/external_phee_github/official/dev.json": [
+    "e1e24c0dfbe6f624e590a26d294f3082d0142ffc28b9da56761f1dd45e96aa53",
+    1797512375389734000
+  ],
+  "data/upgrade_v2/external_phee_github/official/LICENSE": [
+    "0496a9a5addf622bb0b909f116a5279554f4982c4ff2f3c04cc2dfb5b7e28302",
+    1797512378645954200
+  ],
+  "data/upgrade_v2/external_phee_github/official/README.md": [
+    "df4989a2fef63dd48df40466fe75e447b4cabcd1031db5022079e8c4bf3c14bd",
+    1797512379438180400
+  ],
+  "data/upgrade_v2/external_phee_github/official/test.json": [
+    "ca7e24a88f62e8201583e14f206cd4df5c543acc627abd195bea4df8acd9afdf",
+    1797512377709928800
+  ],
+  "data/upgrade_v2/external_phee_github/official/train.json": [
+    "a2d6cbdae3d95cb3a7e13439164c002041061f6f9823608af483c82d17a31f2b",
+    1797512373504771800
+  ],
+  "data/upgrade_v2/external_phee_github/overall.csv": [
+    "fd8ccdf08a09d29b0eb3afb28c1f0703dad75e17c06ef6b588f17adb1df2748d",
+    1797560781602857600
+  ],
+  "data/upgrade_v2/external_phee_github/paired.csv": [
+    "b2df703e154f609779510643adfb3b6952e672c47bc6e6b734213a2b609116da",
+    1797560781611123900
+  ],
+  "data/upgrade_v2/external_phee_github/prefix_intervals.json": [
+    "93eb5b77353eb9268d7bc537b1022e24bcd089496937c52ef11c2687e64db9ef",
+    1797560756063863100
+  ],
+  "data/upgrade_v2/external_phee_github/PROGRESS.md": [
+    "6ad9ee230623808f29ab2fd9b9213b06da5e5c633f79d0f22b0f3638e29ad8e8",
+    1797560868019214400
+  ],
+  "data/upgrade_v2/external_phee_github/protected.json": [
+    "1ded9c43255e892d40871c0af4833e2fc6b7643715fd907e39c9bfa8e8bcdcc8",
+    1797512305494414600
+  ],
+  "data/upgrade_v2/external_phee_github/selection_audit.jsonl": [
+    "b7c519052bd2b3e2e9161a7c2ae75c9419b6d45ad3be44598b3bf19def380e4e",
+    1797559391335486100
+  ],
+  "data/upgrade_v2/external_phee_github/sensitivity.json": [
+    "71e828507a87e172e62a7f636d23fbf4865c67627a90cce6e42b3fc225d40fd3",
+    1797560671010608800
+  ],
+  "data/upgrade_v2/external_phee_github/source_tree.json": [
+    "086ab646b6b8fbdfbdcad19689c04706d907acb443bd848ca35195789006d4cd",
+    1797512328612294800
+  ],
+  "data/upgrade_v2/external_phee_github/staging/dataset/dataset-metadata.json": [
+    "cd037ea48506184c1f6a1c124e63da80b34a9f3412c89a33d1d3bf819318cc74",
+    1797559569430548400
+  ],
+  "data/upgrade_v2/external_phee_github/staging/dataset/pheesentences.jsonl": [
+    "f4ca6be26dd4a7b99fd5b3e476cb5bcb32d5b72e979469ea97494af19d75f4cd",
+    1797559569444351000
+  ],
+  "data/upgrade_v2/external_phee_github/staging/kernel/kernel-metadata.json": [
+    "aed1136c4715376e2899587b401a9a59c3414ad0823a6bce88b452702b0148a2",
+    1797559569437814300
+  ],
+  "data/upgrade_v2/external_phee_github/staging/kernel/run.py": [
+    "0b2ec991af14f7cbc71f6ab34be604577c4c73beaaeacb98b208a4f26a0c8ed2",
+    1797559569447361800
+  ],
+  "data/upgrade_v2/external_phee_github/staging/plan.json": [
+    "b666f4f5c9e294f7f7da7b5e7cec8436e02bc9a1f52c453a8978c9329f5efe90",
+    1797559569442357000
+  ],
+  "data/upgrade_v2/external_phee_github/staging/push_started.json": [
+    "8a78b23c49edadd9774332214ab91ca1e4997278bda6cdf046df427770a2037e",
+    1797559786946929600
+  ],
+  "data/upgrade_v2/external_phee_github/staging/remote/kernel-metadata.json": [
+    "2f9d8868306f912fb75d78ac395a4fb1e861f218c8d58d81823d54c88cd133ba",
+    1797559806276689600
+  ],
+  "data/upgrade_v2/external_phee_github/staging/remote/thrive-phee-0b2ec991af14.py": [
+    "bba1ebd48a2159523747b7d3df7ae956b97d609dab0ed3094cfb892aa4509f66",
+    1797559806269497200
+  ],
+  "data/upgrade_v2/external_phee_github/staging/upload_started.json": [
+    "108ddc547b68db84882630b5bbc76fa3ca43ab4c6faba51f7f462d42a1acd754",
+    1797559651058270800
+  ],
+  "data/upgrade_v2/external_phee_github/staging/version.json": [
+    "a50fb4e82c9dae820e0e4e96cfa45c90a59b005a80a1b0ea40271fa330370f92",
+    1797559790325148900
+  ],
+  "data/upgrade_v2/external_phee_github/subgroups.csv": [
+    "d78738d65b3a35d264ae3ed89d990921311cc6318d477ec1d388bd9c50a7d62a",
+    1797560781619428100
+  ],
+  "data/upgrade_v2/handoff_checks.json": [
+    "b4134a48ebc0055fed80a0ee41fdb073acc0e0096cc65439d7207644ee8e55f2",
+    1797491610958569800
+  ],
+  "data/upgrade_v2/immutable_reference.json": [
+    "ed955b32cd2f93e29ebc54d5d405efdb35546cf103c56587244530d7e210ebcc",
+    1797489533392218700
+  ],
+  "data/upgrade_v2/kaggle_phase_b/ade_metrics.csv": [
+    "8b44c558d6c870752f3594633c5d2efb80d6e69ac902e97e7b5cefa995e22c6c",
+    1797511781392369400
+  ],
+  "data/upgrade_v2/kaggle_phase_b/asymmetric_fn_cleanlab.jsonl": [
+    "a9022082063432d0dec906b5526206bd5fd256a1cbb227ecc36f8026b9e53436",
+    1797491806000000000
+  ],
+  "data/upgrade_v2/kaggle_phase_b/asymmetric_fn_noisy.jsonl": [
+    "ec8ea0206e19b544bf2852341d0162e9552c905ccdc06619efd8395ebbd6c758",
+    1797491806000000000
+  ],
+  "data/upgrade_v2/kaggle_phase_b/brief_checks.json": [
+    "3f81dcc61cf6cd2ea48d7630e4f32022e4ec4d490af5324ef4d5b32d78f5fcf8",
+    1797511781902756700
+  ],
+  "data/upgrade_v2/kaggle_phase_b/cleanlab_verified.jsonl": [
+    "55bd86c86b01f0da3019fc52794bab666196c51a94c6ed332c8129218adcf202",
+    1797491806000000000
+  ],
+  "data/upgrade_v2/kaggle_phase_b/comparisons.json": [
+    "3e9df3d0d3183d35c783534e413d444add02f092153cc96d469a5257ef6330b6",
+    1797511681271610100
+  ],
+  "data/upgrade_v2/kaggle_phase_b/download_receipt.json": [
+    "4aa5644802301437a172a12b2c9acc32b8d15f45ef4db56e70fc1229ad0830fd",
+    1797511636501163100
+  ],
+  "data/upgrade_v2/kaggle_phase_b/greedy_diagnostic.json": [
+    "dee538c761ff49b4c8c5ca6076ec7e6957544822ca9be0a35ba4b32d68c89d25",
+    1797511781386345100
+  ],
+  "data/upgrade_v2/kaggle_phase_b/independent_audit.json": [
+    "01afe1a7c202cea6f7a89c5ede21a4e86b726b7c8be74ef1463108e1f0c6d0d1",
+    1797511715175373300
+  ],
+  "data/upgrade_v2/kaggle_phase_b/manifest.json": [
+    "89b6be02ac07fe4e3a62fe598bd12e385de8339216a6529067204bb4759a89ff",
+    1797491805000000000
+  ],
+  "data/upgrade_v2/kaggle_phase_b/metrics.json": [
+    "02011cc6e487d58ef272b11951571556353d7941ea12f8e732ff72befb8cbfd4",
+    1797511681246949600
+  ],
+  "data/upgrade_v2/kaggle_phase_b/paired_contrasts.csv": [
+    "a797c2000344edbabe503f7f2a34190fb058ba5a0d447d8884503a706c617901",
+    1797511781812632300
+  ],
+  "data/upgrade_v2/kaggle_phase_b/PHASE_B_COMPLETE_RESULTS_BRIEF.md": [
+    "23e66e59077570cf27f068a4a37fb140628ba4f2945b465b0a42abdbcc04f4a7",
+    1797511781828223100
+  ],
+  "data/upgrade_v2/kaggle_phase_b/prior_matched_noisy.jsonl": [
+    "e2cb1743546abcc18cf51df518f1b2ce15ac26e48f805c537368855f43e2503e",
+    1797491806000000000
+  ],
+  "data/upgrade_v2/kaggle_phase_b/thresholds.csv": [
+    "58947bdeefe390e0417541b0db200226bd2d1509a26fd9350606bc1ef976cb65",
+    1797511781393607400
+  ],
+  "data/upgrade_v2/kaggle_phase_b/thrive-ade-phase-b-2873740890.log": [
+    "0aff391b7601beb89ab6bae342c64037d0984891c254a26d3cf88880ebe05c4e",
+    1797511636128328700
+  ],
+  "data/upgrade_v2/logits_four/clean.jsonl": [
+    "b0f4a06c3caf04d6803824c8b707b490633e8b05e8613b5a0f0a25fac68401b0",
+    1797469908000000000
+  ],
+  "data/upgrade_v2/logits_four/independent_audit.json": [
+    "3ff7e22a28505e8982c804323c2ea5e3be21b968b29837467c7ae5d415d56ec1",
+    1797489805141965600
+  ],
+  "data/upgrade_v2/logits_four/manifest.json": [
+    "b5a2c3fd1bdf38e78d237d485afd6c3e015dd746d0612f01758bfb9491b3f56f",
+    1797469908000000000
+  ],
+  "data/upgrade_v2/logits_four/metrics.json": [
+    "4561dba995c119c46a510f0d2961fc4445b2b4455c8959e55ba099a8b28ec207",
+    1797489784447637400
+  ],
+  "data/upgrade_v2/logits_four/noisy.jsonl": [
+    "fd19a16d2ad8d91203a9f10f08ca8299c77c6f333d45ab5ead5b6ff6c642c0b9",
+    1797469908000000000
+  ],
+  "data/upgrade_v2/logits_four/random_control.jsonl": [
+    "a5a8404fcc097d04ec216bbc6f8218b5323d241f4cb06b908b9ddd6e0c7ed712",
+    1797469908000000000
+  ],
+  "data/upgrade_v2/logits_four/thrive-ade-logits-v2.log": [
+    "921ba2e384f4a811b8c64acfd2c3b15ec5ea744553e82bee486c65aa38b755fd",
+    1797489764353915200
+  ],
+  "data/upgrade_v2/logits_four/verified.jsonl": [
+    "a13d70696c35840907fee6d6fc2bf4686378d7725b5eaee342c6338342183a83",
+    1797469908000000000
+  ],
+  "data/upgrade_v2/operating_points.csv": [
+    "cecebd99fdafc3b759523c62bc59255731f9b7e6d5b1738b5a64e47fda8ada7a",
+    1797491607758098600
+  ],
+  "data/upgrade_v2/PHASE_A_AND_ZERO_ORACLE_FILTER_BRIEF.md": [
+    "246bdb3169b5e3c17f929469bc32d26449eb4cfc87356cd4a5bc770b1a4587dc",
+    1797491610926932800
+  ],
+  "data/upgrade_v2/phase_b.lock": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    1797507322485333200
+  ],
+  "data/upgrade_v2/phase_b_checkpoint_audit.json": [
+    "23c2cdb2e5948463c7bc6b05881aa4d2a616c756475e88d3e5909677680960b4",
+    1797510639013481300
+  ],
+  "data/upgrade_v2/phase_b_datasets/asymmetric_fn_causal.jsonl": [
+    "44b5d8863e6c91523db54e9f4079cb6bbc1cafdca3108f71de97c3220f4bc2b4",
+    1797491532179624100
+  ],
+  "data/upgrade_v2/phase_b_datasets/asymmetric_fn_cleanlab.jsonl": [
+    "bcce5f294c0470e80312f951d749427ddbae5fb13bdaac3c67a70e53701cadcf",
+    1797491529529364300
+  ],
+  "data/upgrade_v2/phase_b_datasets/asymmetric_fn_noise_injection_audit.jsonl": [
+    "cea8cb0f4cf5574ba1c88f55d74eac9bd8736b8229efcdc1d850101911e2ac14",
+    1797491523855604400
+  ],
+  "data/upgrade_v2/phase_b_datasets/asymmetric_fn_noisy.jsonl": [
+    "a78183631be6679c2cdf8a2bad54717a93774023592a2b95ec64d965ede662ca",
+    1797491526834472800
+  ],
+  "data/upgrade_v2/phase_b_datasets/asymmetric_input.jsonl": [
+    "c8036d0aacfd8d09b5fc184ba709158a0ad685d61886c2811c37a2991f24c70b",
+    1797491523677091100
+  ],
+  "data/upgrade_v2/phase_b_datasets/causal_evidence_verified.jsonl": [
+    "9b6a322ec7ab241358af1fb08fdc538468fa11cb76a6d33b0cf6192da6ba9dcd",
+    1797491530801793900
+  ],
+  "data/upgrade_v2/phase_b_datasets/cleanlab_verified.jsonl": [
+    "0f7ab1f771845a2e5faa07e3ba190d80ab2889e0b72bfa4906372823f5818ff7",
+    1797491528127995400
+  ],
+  "data/upgrade_v2/phase_b_datasets/filter_audit.json": [
+    "d6a3e971d9b33698e436db7973adde7f709f84d807d9f187b1d7b9dbd04284ee",
+    1797491532283389700
+  ],
+  "data/upgrade_v2/phase_b_datasets/independent_audit.json": [
+    "7cceea5c404997724683a9940e4f9e99e3b02941d7b29aa4ec7c4116f4a83b22",
+    1797491547211855800
+  ],
+  "data/upgrade_v2/phase_b_datasets/prior_matched_noisy.jsonl": [
+    "fce8729b81cdec67dd25e83e10793587c0a95f6be489b894bc62db3ff4864f21",
+    1797491525352963200
+  ],
+  "data/upgrade_v2/phase_b_datasets/selection_audit.jsonl": [
+    "1b91b167a01009eedd73d582eb31c53def370f22b2d3e38eea3845d76ec271c7",
+    1797491524068428400
+  ],
+  "data/upgrade_v2/phase_b_phee_access.json": [
+    "824f7796798969252ae869d31a5f97a8b61209ca63171f58ca11e67e22c903ae",
+    1797507736113905100
+  ],
+  "data/upgrade_v2/PROGRESS.md": [
+    "f2a40aae23348a9b2d37bc3a325d3d694c7ae9b9984b3092adea4517c6b88549",
+    1797511798785994700
+  ],
+  "data/upgrade_v2/trained_models_phase_b.json": [
+    "293fe9e9a75216df1fc840aa4a8da46ffd85e6f14a8c2f7789f5c28e5bdf02ec",
+    1797510624950932500
+  ],
+  "data/verified_train.jsonl": [
+    "a1ba063915725e15e498ca9f6d79e3358b6353ce5f9af21a896c05b69859beaa",
+    1797180383006043600
+  ],
+  "data/verified_train_pc.jsonl": [
+    "db96d506df2291579508bab8eee5a9c4f564f5f064811fb21ca506bf180f5358",
+    1797186106317424900
+  ],
+  "EXPERIMENT_PROTOCOL.md": [
+    "fafbf92cf9a2ba9ae337cca2c2a25e03d32f9aca962f1850d7b760fbb5d088c3",
+    1797187259717340700
+  ],
+  "src/01_load_and_split.py": [
+    "7d446c4697eff50d9d622ef2c8ff1687d7189b469c93ec87b1532c7319b096fc",
+    1797168909760177100
+  ],
+  "src/02_build_verified_subset.py": [
+    "0df91ec63f324c6802dd36c3cced26920c2853a05a376a870a0c452914ad0871",
+    1797180343676926700
+  ],
+  "src/03_finetune.py": [
+    "b0cabe1250787e3484a382604cba70da699956561474523af194b28ee9dfbc7c",
+    1797240795272653300
+  ],
+  "src/04_evaluate_kaggle.py": [
+    "89bd8fe993631f3daa57d31b7c814cfb64b1014daa86e7c428097fc75a32821f",
+    1797472426504115300
+  ],
+  "src/05_audit_results.py": [
+    "30859013f293474d843e29782e1d5ca55dd009978477a682a94ffa6fe32ca7d6",
+    1797472559913670200
+  ],
+  "src/05_build_random_control.py": [
+    "91d2909f4df6c3164630499bf2174f13b9796b8e6ba77a6fce179ad0da9655fc",
+    1797240622209953200
+  ],
+  "src/check_abstract.py": [
+    "85c66803b85c0607b0e40bd146c490ae5397a1950d7bfe2e8c866adc04dd126f",
+    1797241164584387100
+  ],
+  "src/kaggle_bootstrap.py": [
+    "990789aa74398d3ca731f8965ba0ca2e165dbf2a2cfda49b9df2b42be9cb5967",
+    1797244346967825000
+  ],
+  "src/kaggle_stage.py": [
+    "a0256e684b3812b955479e640e4f79763e804e0ab14f01360f306328d4a6920b",
+    1797472746525122200
+  ],
+  "src/upgrade_v2/external_phee/annotation_layers.py": [
+    "5d02689da50600913abfba80ceed373687d7de50434edfc301e3591f32ddff70",
+    1797560094981401900
+  ],
+  "src/upgrade_v2/external_phee/audit_external.py": [
+    "84e07dc60f017c6e6ea94adc8dc7c38594fb5ef653e350da3d827ef93af74749",
+    1797559358617672800
+  ],
+  "src/upgrade_v2/external_phee/brief.py": [
+    "7b5ccc8cd3f67abebba4a9c3ddeb9fbf10a61aa6803d8d3d69662953f1457935",
+    1797560767604371800
+  ],
+  "src/upgrade_v2/external_phee/build_dataset.py": [
+    "42b8b4400e4f452b9aab1cca4fdf207072c2d059438045c2cfe5c5a11037ef89",
+    1797559387832139800
+  ],
+  "src/upgrade_v2/external_phee/near_overlap.py": [
+    "eb61a9036cbdb600148c386ec52f3b93bbe642231c79a37f1f864ca1a24e10ba",
+    1797560203008741400
+  ],
+  "src/upgrade_v2/external_phee/prefix_intervals.py": [
+    "fcce915acb5bc441cb1d89d17359e6811ee37499ba521aaa79a94e4418f16c06",
+    1797560245819875400
+  ],
+  "src/upgrade_v2/external_phee/runner.py": [
+    "ab2c3caff37e85b1b99b837fc2cc16ec33136409abd9e57ff6405cc43784c4eb",
+    1797512391814731300
+  ],
+  "src/upgrade_v2/external_phee/score_external.py": [
+    "c71c3d127f9d203df0cc3c4fd772ec7f2577b34a15862688376c4db16e12ece4",
+    1797512518261554000
+  ],
+  "src/upgrade_v2/external_phee/sensitivity.py": [
+    "e223bd7859a6041f5085721d6a6d9f386d83e22fa42c6c6a76957bcb42b13d6c",
+    1797560045241337900
+  ],
+  "src/upgrade_v2/external_phee/stage_external.py": [
+    "fed2401dd835ce5b3e6286e2a993928d0602e3c79c7e25870bd336957bdded8f",
+    1797512529765307900
+  ],
+  "src/upgrade_v2/external_phee/tests/test_external_phee.py": [
+    "ab307c92af0199abe10bb2adfcd88a7884e1bafe86b7e4686597ab2300b602d1",
+    1797559621311860900
+  ],
+  "src/utils.py": [
+    "8c3e89965008c7975ee846fd7c1b08b4d8090e1c9056014251b3e2b1997666b2",
+    1797168909764188900
+  ],
+  "src/verify_checkpoints.py": [
+    "bf2e1f6d2eac1a3725d820c481e64fbaaaf206c1af1f48a7b88e2b5d46d22da7",
+    1797242010655106600
+  ]
+}

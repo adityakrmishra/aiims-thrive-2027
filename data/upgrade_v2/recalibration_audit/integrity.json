@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-12-18T13:03:51.225107+05:30",
+  "status": "passed",
+  "protected_before_sha256": "818db0423edc4a23d43e4381e8ae72795bfe446b5cc0d8aa3d4b0d6313c7095b",
+  "protected_files_checked": 163,
+  "previous_files_checked": 53,
+  "protected_mismatches": [],
+  "csv_rows": {
+    "all_methods.csv": 176,
+    "em_estimates.csv": 16,
+    "matched_sensitivity.csv": 48,
+    "predictions.csv": 30152,
+    "transfer.csv": 48
+  },
+  "links_checked": 48,
+  "unit_tests_passed": 7,
+  "sha256": {
+    "data/upgrade_v2/recalibration_audit/all_methods.csv": "2f0c9a2ac54e7455d0263aa1920d6fbad8b3e3a68653bffdacc571e38a7f0903",
+    "data/upgrade_v2/recalibration_audit/em_estimates.csv": "ad8092e6361e2636d576da28d72ba5e47f2c451311d0d8dd7b5baafada67e71f",
+    "data/upgrade_v2/recalibration_audit/independent_audit.json": "b34b682230fe3193acf3b9b57b289ecb6042425c1500c617df3f719a58bbd93d",
+    "data/upgrade_v2/recalibration_audit/inputs.json": "e051406e941fb83c07fa6ceb7a444138c4f6c46c71aa331aa6c5068d80574465",
+    "data/upgrade_v2/recalibration_audit/matched_sensitivity.csv": "43c57837d880d6c796a3fd1ae6f2606ae732399d0fc4671418a5c9cbb909dcd9",
+    "data/upgrade_v2/recalibration_audit/operating_points.md": "c9197a8c2116101dd4f11ca69e8e644080a9b9f7e161d568ab1b567f45a4fd65",
+    "data/upgrade_v2/recalibration_audit/phee_evidence.json": "25db3270c38b7d4de91a0a373c36249db3f7b5e88ca9f003c45417f258f5ef96",
+    "data/upgrade_v2/recalibration_audit/phee_evidence.md": "e0a889132e60e391de2fdb018da42cb297403736bcff450475a1a7e13663340a",
+    "data/upgrade_v2/recalibration_audit/predictions.csv": "975f4fc2eb7f4e75fb0e33ecd097e372dd828d64772cf2f4515153145a7078e9",
+    "data/upgrade_v2/recalibration_audit/protected_before.json": "818db0423edc4a23d43e4381e8ae72795bfe446b5cc0d8aa3d4b0d6313c7095b",
+    "data/upgrade_v2/recalibration_audit/RECALIBRATION_AND_FINAL_SYNTHESIS_BRIEF.md": "5aa23ece32b2b7db40243a90b54f4cbf625ae1bc41fd6b61d46d58764285b3a5",
+    "data/upgrade_v2/recalibration_audit/results.json": "9103b26d22b23af2743fdd5be4432f49aa77599e20f2fb94479a8947885fa8fa",
+    "data/upgrade_v2/recalibration_audit/settings.json": "728a2019ede64f54a5a5107ecf43d889c8dd4b2b8ae4b3309098bb7a2ae36642",
+    "data/upgrade_v2/recalibration_audit/tests.txt": "b3ddec4663f3be23530272155b82d987802a675e0f81bee9e611ce9e234e3969",
+    "data/upgrade_v2/recalibration_audit/transfer.csv": "74c6aab8af5ef6e78d3203415d0ccaefe4a848996eb317dc8b060c870f5a2776",
+    "data/upgrade_v2/recalibration_audit/transfer_thresholds.json": "4a54a27efe8d8bbc03d38a5953a552597607c61e74248b5550c16d4d70422617",
+    "src/upgrade_v2/recalibration/analyze.py": "cbfafb151f13cf04674dd1b7984466c63eb107a94da940651c6d2f4d3a765903",
+    "src/upgrade_v2/recalibration/brief.py": "9433d91c3bdc55b5468c752dbc8e150b521c107007de38d40288d11a7943cbc1",
+    "src/upgrade_v2/recalibration/estimation.py": "3e2e55757ad7716bb55756efa0f8e82cc7e11f9b7602948d25ed0657485dc232",
+    "src/upgrade_v2/recalibration/extract_phee.py": "fdc2a14405b1d8de28204d8feaca8491acadb7fd33f56f76aeb695d2647844b0",
+    "src/upgrade_v2/recalibration/final_check.py": "a10d91f4ad91f1d33e933db05435d4a85d630b9a40479a91b6d9445117e2889a",
+    "src/upgrade_v2/recalibration/inputs.py": "cbc72a757835a9d58eade4d156b1c007e6df15a1d01c36c8093dcd110fd130f0",
+    "src/upgrade_v2/recalibration/tests/test_recalibration.py": "15902a5f2dfb6bf0c3c70e68cdad20c021bcd0cee38de53dbec8d19afc45a14d",
+    "src/upgrade_v2/recalibration/verify.py": "8ec967d8b5ce7910adad2ffb583ba7b63b02d9f9d090716727f6923a90ce506a"
+  }
+}

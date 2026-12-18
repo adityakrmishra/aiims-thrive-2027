@@ -1,0 +1,254 @@
+{
+  "training": {
+    "clean": {
+      "n": 17761,
+      "positives": 3630,
+      "negatives": 14131,
+      "pi_train": 0.2043803839873881,
+      "source": "data/baseline_train.jsonl",
+      "submitted_file": "data/clean_train_pc.jsonl",
+      "submitted_sha256": "c222e2072ebfb482dce00340606a0d87f6b42d91abffb285602524b75ec53e49",
+      "archive_sha256_from_metadata": "07a8f5d660969ec2cee41554034d8421868b56f6dd628007a39c9ebc1d63bede"
+    },
+    "noisy": {
+      "n": 17761,
+      "positives": 5768,
+      "negatives": 11993,
+      "pi_train": 0.3247564889364338,
+      "source": "data/noisy_train.jsonl",
+      "submitted_file": "data/baseline_train_pc.jsonl",
+      "submitted_sha256": "1f53b6b05020194293afd23197926d1f37efbae3bc2ce10fbc7b8f8455a2ff05",
+      "archive_sha256_from_metadata": "8ddb2e409861c74411d4e8626b52f7812810bae7b847f81fdccf1083102fad37"
+    },
+    "random_control": {
+      "n": 14209,
+      "positives": 4686,
+      "negatives": 9523,
+      "pi_train": 0.3297909775494405,
+      "source": "data/random_control_train.jsonl",
+      "submitted_file": "data/random_control_train_pc.jsonl",
+      "submitted_sha256": "bb3cb4d7604524c705804fdcf794a6dd823a7b9c0d7bf2782bbf6d517bf0bf84",
+      "archive_sha256_from_metadata": "c59daa11f81b1d3b1abc637464f4f28d4789b5811ee99c6c00a68596e5ad3ffb"
+    },
+    "verified": {
+      "n": 14209,
+      "positives": 2923,
+      "negatives": 11286,
+      "pi_train": 0.20571468787388275,
+      "source": "data/verified_train.jsonl",
+      "submitted_file": "data/verified_train_pc.jsonl",
+      "submitted_sha256": "db96d506df2291579508bab8eee5a9c4f564f5f064811fb21ca506bf180f5358",
+      "archive_sha256_from_metadata": "686b8546e701cdee41e7d5c4162e00899b1b0da84bab2a74557ff5935bda8208"
+    },
+    "prior_matched_noisy": {
+      "n": 14209,
+      "positives": 2923,
+      "negatives": 11286,
+      "pi_train": 0.20571468787388275,
+      "source": "data/upgrade_v2/phase_b_datasets/prior_matched_noisy.jsonl",
+      "submitted_file": "data/upgrade_v2/phase_b_datasets/prior_matched_noisy.jsonl",
+      "submitted_sha256": "fce8729b81cdec67dd25e83e10793587c0a95f6be489b894bc62db3ff4864f21",
+      "archive_sha256_from_metadata": "aaaab35b84fd0309d0d752274069c37a2a9cbc00e1763c728ac4d6b5416c13e8"
+    },
+    "cleanlab_verified": {
+      "n": 13826,
+      "positives": 2934,
+      "negatives": 10892,
+      "pi_train": 0.21220888181686678,
+      "source": "data/upgrade_v2/phase_b_datasets/cleanlab_verified.jsonl",
+      "submitted_file": "data/upgrade_v2/phase_b_datasets/cleanlab_verified.jsonl",
+      "submitted_sha256": "0f7ab1f771845a2e5faa07e3ba190d80ab2889e0b72bfa4906372823f5818ff7",
+      "archive_sha256_from_metadata": "ba3fdcdd11da9030914d33b56349755ba2db475c86ef0c26377177bee9692611"
+    },
+    "asymmetric_fn_noisy": {
+      "n": 17761,
+      "positives": 2824,
+      "negatives": 14937,
+      "pi_train": 0.15900005630313607,
+      "source": "data/upgrade_v2/phase_b_datasets/asymmetric_fn_noisy.jsonl",
+      "submitted_file": "data/upgrade_v2/phase_b_datasets/asymmetric_fn_noisy.jsonl",
+      "submitted_sha256": "a78183631be6679c2cdf8a2bad54717a93774023592a2b95ec64d965ede662ca",
+      "archive_sha256_from_metadata": "f9a7a1b216c892833526471215348a4b34504548ecee0cb4929c28e928b3623b"
+    },
+    "asymmetric_fn_cleanlab": {
+      "n": 16073,
+      "positives": 2278,
+      "negatives": 13795,
+      "pi_train": 0.1417283643377092,
+      "source": "data/upgrade_v2/phase_b_datasets/asymmetric_fn_cleanlab.jsonl",
+      "submitted_file": "data/upgrade_v2/phase_b_datasets/asymmetric_fn_cleanlab.jsonl",
+      "submitted_sha256": "bcce5f294c0470e80312f951d749427ddbae5fb13bdaac3c67a70e53701cadcf",
+      "archive_sha256_from_metadata": "a09fc770a9616fa56900f06e4e8f1dcf79ef56f9ec8a4cc52dde556fb6b78d50"
+    }
+  },
+  "evaluations": {
+    "ADE": {
+      "n": 3135,
+      "positives": 641,
+      "pi_target": 0.20446570972886763,
+      "predictions": {
+        "clean": {
+          "file": "data/upgrade_v2/logits_four/clean.jsonl",
+          "n": 3135,
+          "greedy_yes": 547,
+          "ties_decoded_no": 6
+        },
+        "noisy": {
+          "file": "data/upgrade_v2/logits_four/noisy.jsonl",
+          "n": 3135,
+          "greedy_yes": 807,
+          "ties_decoded_no": 24
+        },
+        "random_control": {
+          "file": "data/upgrade_v2/logits_four/random_control.jsonl",
+          "n": 3135,
+          "greedy_yes": 930,
+          "ties_decoded_no": 24
+        },
+        "verified": {
+          "file": "data/upgrade_v2/logits_four/verified.jsonl",
+          "n": 3135,
+          "greedy_yes": 554,
+          "ties_decoded_no": 6
+        },
+        "prior_matched_noisy": {
+          "file": "data/upgrade_v2/kaggle_phase_b/prior_matched_noisy.jsonl",
+          "n": 3135,
+          "greedy_yes": 8,
+          "ties_decoded_no": 1
+        },
+        "cleanlab_verified": {
+          "file": "data/upgrade_v2/kaggle_phase_b/cleanlab_verified.jsonl",
+          "n": 3135,
+          "greedy_yes": 688,
+          "ties_decoded_no": 8
+        },
+        "asymmetric_fn_noisy": {
+          "file": "data/upgrade_v2/kaggle_phase_b/asymmetric_fn_noisy.jsonl",
+          "n": 3135,
+          "greedy_yes": 8,
+          "ties_decoded_no": 1
+        },
+        "asymmetric_fn_cleanlab": {
+          "file": "data/upgrade_v2/kaggle_phase_b/asymmetric_fn_cleanlab.jsonl",
+          "n": 3135,
+          "greedy_yes": 210,
+          "ties_decoded_no": 1
+        }
+      }
+    },
+    "PHEE": {
+      "n": 634,
+      "positives": 444,
+      "pi_target": 0.7003154574132492,
+      "predictions": {
+        "clean": {
+          "file": "data/upgrade_v2/external_phee_github/kaggle/raw/clean.jsonl",
+          "n": 634,
+          "greedy_yes": 236,
+          "ties_decoded_no": 2
+        },
+        "noisy": {
+          "file": "data/upgrade_v2/external_phee_github/kaggle/raw/noisy.jsonl",
+          "n": 634,
+          "greedy_yes": 327,
+          "ties_decoded_no": 2
+        },
+        "random_control": {
+          "file": "data/upgrade_v2/external_phee_github/kaggle/raw/random_control.jsonl",
+          "n": 634,
+          "greedy_yes": 355,
+          "ties_decoded_no": 2
+        },
+        "verified": {
+          "file": "data/upgrade_v2/external_phee_github/kaggle/raw/verified.jsonl",
+          "n": 634,
+          "greedy_yes": 240,
+          "ties_decoded_no": 2
+        },
+        "prior_matched_noisy": {
+          "file": "data/upgrade_v2/external_phee_github/kaggle/raw/prior_matched_noisy.jsonl",
+          "n": 634,
+          "greedy_yes": 7,
+          "ties_decoded_no": 0
+        },
+        "cleanlab_verified": {
+          "file": "data/upgrade_v2/external_phee_github/kaggle/raw/cleanlab_verified.jsonl",
+          "n": 634,
+          "greedy_yes": 292,
+          "ties_decoded_no": 2
+        },
+        "asymmetric_fn_noisy": {
+          "file": "data/upgrade_v2/external_phee_github/kaggle/raw/asymmetric_fn_noisy.jsonl",
+          "n": 634,
+          "greedy_yes": 6,
+          "ties_decoded_no": 0
+        },
+        "asymmetric_fn_cleanlab": {
+          "file": "data/upgrade_v2/external_phee_github/kaggle/raw/asymmetric_fn_cleanlab.jsonl",
+          "n": 634,
+          "greedy_yes": 102,
+          "ties_decoded_no": 2
+        }
+      }
+    }
+  },
+  "input_sha256": {
+    "data/upgrade_v2/external_phee_github/protected.json": "1ded9c43255e892d40871c0af4833e2fc6b7643715fd907e39c9bfa8e8bcdcc8",
+    "data/upgrade_v2/logits_four/independent_audit.json": "3ff7e22a28505e8982c804323c2ea5e3be21b968b29837467c7ae5d415d56ec1",
+    "data/upgrade_v2/kaggle_phase_b/independent_audit.json": "01afe1a7c202cea6f7a89c5ede21a4e86b726b7c8be74ef1463108e1f0c6d0d1",
+    "data/upgrade_v2/external_phee_github/independent_audit.json": "1ea38003e09ac40e7b7d3d8fcb102f90cebcf5040ba01870a83a8df76a899806",
+    "data/upgrade_v2/logits_four/manifest.json": "b5a2c3fd1bdf38e78d237d485afd6c3e015dd746d0612f01758bfb9491b3f56f",
+    "data/upgrade_v2/kaggle_phase_b/manifest.json": "89b6be02ac07fe4e3a62fe598bd12e385de8339216a6529067204bb4759a89ff",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/manifest.json": "6a5c0a2f9669ce663e3df1c6d4e11c42d5b638ffad3a23716caca19ba975fddf",
+    "data/upgrade_v2/phase_b_datasets/filter_audit.json": "d6a3e971d9b33698e436db7973adde7f709f84d807d9f187b1d7b9dbd04284ee",
+    "data/upgrade_v2/trained_models_phase_b.json": "293fe9e9a75216df1fc840aa4a8da46ffd85e6f14a8c2f7789f5c28e5bdf02ec",
+    "data/trained_models.json": "6039bba2046a2a5ecbca8e5a0f4b01effbc402dac589815cc152c867b6f88a9c",
+    "data/baseline_train.jsonl": "f3aa046f997ce74cd34e08c47e365a40083ec9e0fea99bde7339e3861a75f06c",
+    "data/clean_train_pc.jsonl": "c222e2072ebfb482dce00340606a0d87f6b42d91abffb285602524b75ec53e49",
+    "data/noisy_train.jsonl": "750728d98947475f2a43f6920eb83ba4953aac4676df299e69d31685588c8c2d",
+    "data/baseline_train_pc.jsonl": "1f53b6b05020194293afd23197926d1f37efbae3bc2ce10fbc7b8f8455a2ff05",
+    "data/random_control_train.jsonl": "dbdada2a96864193b96eb4ff308c9c50c4ace6e8f8e58d7abce73f0a82d0b143",
+    "data/random_control_train_pc.jsonl": "bb3cb4d7604524c705804fdcf794a6dd823a7b9c0d7bf2782bbf6d517bf0bf84",
+    "data/verified_train.jsonl": "a1ba063915725e15e498ca9f6d79e3358b6353ce5f9af21a896c05b69859beaa",
+    "data/verified_train_pc.jsonl": "db96d506df2291579508bab8eee5a9c4f564f5f064811fb21ca506bf180f5358",
+    "data/upgrade_v2/phase_b_datasets/prior_matched_noisy.jsonl": "fce8729b81cdec67dd25e83e10793587c0a95f6be489b894bc62db3ff4864f21",
+    "data/upgrade_v2/phase_b_datasets/cleanlab_verified.jsonl": "0f7ab1f771845a2e5faa07e3ba190d80ab2889e0b72bfa4906372823f5818ff7",
+    "data/upgrade_v2/phase_b_datasets/asymmetric_fn_noisy.jsonl": "a78183631be6679c2cdf8a2bad54717a93774023592a2b95ec64d965ede662ca",
+    "data/upgrade_v2/phase_b_datasets/asymmetric_fn_cleanlab.jsonl": "bcce5f294c0470e80312f951d749427ddbae5fb13bdaac3c67a70e53701cadcf",
+    "data/held_out_test.jsonl": "a974e2868d9f1077b6b5e30f90b64a03a4bcab41c313977e18b81fb02335f1ae",
+    "data/upgrade_v2/external_phee_github/dataset_manifest.json": "9b57d074095d1b7a3d29e15d0a0589f8754d4c0e7d57df66c3ce26e0246a57ee",
+    "data/upgrade_v2/external_phee_github/evaluation.jsonl": "e2120d83d24c86a41a12381cc47136166779e3b50dfb1c043efcf9614913437a",
+    "data/upgrade_v2/logits_four/clean.jsonl": "b0f4a06c3caf04d6803824c8b707b490633e8b05e8613b5a0f0a25fac68401b0",
+    "data/upgrade_v2/logits_four/noisy.jsonl": "fd19a16d2ad8d91203a9f10f08ca8299c77c6f333d45ab5ead5b6ff6c642c0b9",
+    "data/upgrade_v2/logits_four/random_control.jsonl": "a5a8404fcc097d04ec216bbc6f8218b5323d241f4cb06b908b9ddd6e0c7ed712",
+    "data/upgrade_v2/logits_four/verified.jsonl": "a13d70696c35840907fee6d6fc2bf4686378d7725b5eaee342c6338342183a83",
+    "data/upgrade_v2/kaggle_phase_b/prior_matched_noisy.jsonl": "e2cb1743546abcc18cf51df518f1b2ce15ac26e48f805c537368855f43e2503e",
+    "data/upgrade_v2/kaggle_phase_b/cleanlab_verified.jsonl": "55bd86c86b01f0da3019fc52794bab666196c51a94c6ed332c8129218adcf202",
+    "data/upgrade_v2/kaggle_phase_b/asymmetric_fn_noisy.jsonl": "ec8ea0206e19b544bf2852341d0162e9552c905ccdc06619efd8395ebbd6c758",
+    "data/upgrade_v2/kaggle_phase_b/asymmetric_fn_cleanlab.jsonl": "a9022082063432d0dec906b5526206bd5fd256a1cbb227ecc36f8026b9e53436",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/clean.jsonl": "10b8bbe905bdfce20f7fec041d7dea15bbd74584d7df212e3871f135a59241a5",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/noisy.jsonl": "a0df421064adb46d017322f3aa80476a1f132c47992bd98356afc6c01e8b670a",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/random_control.jsonl": "75c3be2988f36e92822e429268ae36822700d9f1b9e77e2d210565844f05dcb0",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/verified.jsonl": "039b810ac6a3c7da728ffdc8491abb50187dc9d21faf974b8d7468f4ae523649",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/prior_matched_noisy.jsonl": "54c0a36cd9b71d49dfa8c0cd3f5404277df160710b3eaa15a4ea2e8609581a65",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/cleanlab_verified.jsonl": "02716a8a8b831b13a5bb4410d9f39519993d440ce26bc87ef46a4f4738bd5a09",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/asymmetric_fn_noisy.jsonl": "f16d6863d39ac043e50faccbc49d06eb6b222334ed93f97248e5917aefbea5db",
+    "data/upgrade_v2/external_phee_github/kaggle/raw/asymmetric_fn_cleanlab.jsonl": "994cc00d213d4899742e7cf900beb8d7ab927c1d971f86c3cdca3b3284c30e00"
+  },
+  "loaded_adapter_sha256": {
+    "clean": "c5bdd955f0cc5e86bd4dd23cd0969d98cf061eb1c81ce43517429d9ae97cb081",
+    "noisy": "31ccf5db36f5b5961f86467015eb0aa7b0351395727fbc72e05e4150abc42269",
+    "random_control": "02eab2efacda8c4aebe25addfc91b3142ff19531ebe2abf6221cd78ca24ef080",
+    "verified": "f7c8243d2a7b1e9ee74d6cfc288a30c03043a8026e5f4e846b708873d0e8b6ba",
+    "prior_matched_noisy": "526bddb0d7835192471bdc5ff074f0dc716b43c1f50655c7cf4a61aa6a984003",
+    "cleanlab_verified": "e53ee8e32fe8b198613948cc5ed6ed6fb07f6a1cad45cdfbea6b353e2846e241",
+    "asymmetric_fn_noisy": "413174d931c3152882907c0ca1fa483084c5d49c98ab06be307a4f967de20b27",
+    "asymmetric_fn_cleanlab": "fc2914d3b26fe9b3a2259d51b5c735d5914296e6d8ce9675bd024613f0085e12"
+  },
+  "notes": [
+    "Training prevalence is the positive fraction in each submitted file, before any internal platform split. It is not an estimate from target labels.",
+    "Verified Phase A source hashes and every saved prompt/completion against the source labels. Phase B files match the digests in the training ledger.",
+    "Checked all prediction hashes, answer tokens, probability and mass reconstructions, matching adapter fingerprints and order. PHEE raw rows are blinded, joined by sequential ID after reconstructing the blind input hash."
+  ]
+}
