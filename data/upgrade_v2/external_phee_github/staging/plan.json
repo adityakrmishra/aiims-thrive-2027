@@ -1,0 +1,236 @@
+{
+  "test_sha256": "e2120d83d24c86a41a12381cc47136166779e3b50dfb1c043efcf9614913437a",
+  "dataset_manifest_sha256": "9b57d074095d1b7a3d29e15d0a0589f8754d4c0e7d57df66c3ce26e0246a57ee",
+  "kernel_sha256": "0b2ec991af14f7cbc71f6ab34be604577c4c73beaaeacb98b208a4f26a0c8ed2",
+  "conditions": [
+    "clean",
+    "noisy",
+    "random_control",
+    "verified",
+    "prior_matched_noisy",
+    "cleanlab_verified",
+    "asymmetric_fn_noisy",
+    "asymmetric_fn_cleanlab"
+  ],
+  "archives": {
+    "clean": "07a8f5d660969ec2cee41554034d8421868b56f6dd628007a39c9ebc1d63bede",
+    "noisy": "8ddb2e409861c74411d4e8626b52f7812810bae7b847f81fdccf1083102fad37",
+    "random_control": "c59daa11f81b1d3b1abc637464f4f28d4789b5811ee99c6c00a68596e5ad3ffb",
+    "verified": "686b8546e701cdee41e7d5c4162e00899b1b0da84bab2a74557ff5935bda8208",
+    "prior_matched_noisy": "aaaab35b84fd0309d0d752274069c37a2a9cbc00e1763c728ac4d6b5416c13e8",
+    "cleanlab_verified": "ba3fdcdd11da9030914d33b56349755ba2db475c86ef0c26377177bee9692611",
+    "asymmetric_fn_noisy": "f9a7a1b216c892833526471215348a4b34504548ecee0cb4929c28e928b3623b",
+    "asymmetric_fn_cleanlab": "a09fc770a9616fa56900f06e4e8f1dcf79ef56f9ec8a4cc52dde556fb6b78d50"
+  },
+  "inputs": {
+    "clean": {
+      "adapter_config.json": "df864aabb1eab4b3ec4e766f23e6ea8a4db6479b08ba05f14e90be377e08184d",
+      "adapter_model.safetensors": "c620bf943c396a02d42ad988e090c1aadfb1c3fca49739037a4c55687db8acaa",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    },
+    "noisy": {
+      "adapter_config.json": "2c142aa2e1c5455008d477c3edb7e97f55e34a309113f7db2b88896e9b553f0f",
+      "adapter_model.safetensors": "55eede37a7d2b839f3b38314ffd62365ed4372db035c3b7092b38ba2591753cf",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    },
+    "random_control": {
+      "adapter_config.json": "499e08830c9f112a8070d930806b45a6729db2849aa7ec72cdad1e3e2d69ecde",
+      "adapter_model.safetensors": "f6e6fc84677e9dc331efe677b6b102769c50e4b4106e13ecdf4b4c030b40c0a4",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    },
+    "verified": {
+      "adapter_config.json": "ddd861c094b7a93b8d6c69b978f38415d665dd4a2521f9df28aced2c51279771",
+      "adapter_model.safetensors": "3851f53ec24ec1140d90f84936e0ba9e8245d1c44f390daf2a65b30198cf43b0",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    },
+    "prior_matched_noisy": {
+      "adapter_config.json": "47a2f7336dec4015d3f9bc965b63a55a51522483bd70cc80418e8b52980fce58",
+      "adapter_model.safetensors": "dd68a387c09c72ddad8049676f4b3cf85a370b06005f91439f278264fc9f8c25",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    },
+    "cleanlab_verified": {
+      "adapter_config.json": "9e0c6ed486d3f6eb856d642b8cee25f4a1f27e066ba90a403b5730ee059d1acc",
+      "adapter_model.safetensors": "8a89ff4a8f33486ae09064d90a4a888bcdef9f11d58a38032e3d3eb66e956210",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    },
+    "asymmetric_fn_noisy": {
+      "adapter_config.json": "03bd6ec3587bc5e73a178bde211c6c16d0e2176d95859a4d505135b1bd6ee47f",
+      "adapter_model.safetensors": "f056bff46c7c8f7eb4c308d29c78c00376844d1174e56468efe76a23fbf54c1b",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    },
+    "asymmetric_fn_cleanlab": {
+      "adapter_config.json": "f30aa00a513ff5b149d2998b00a17c493162a26bb99991abb7e4180752ab09e2",
+      "adapter_model.safetensors": "cb4cf263ace5aa8b246836ff6d7f91289534e29558960f6d1aaac8465f88a0dd",
+      "config.json": "7446e4638c45e85ad260366e5dac7842a5168aa057068c474cff61e0c6bbae63",
+      "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "tokenizer_config.json": "00c0a0c2700bb5f6b600311294743cfe0a0f76afbe14458241340da426e935e2",
+      "chat_template.jinja": "d78de6bee4c952ca3145eb161921560a6ede7b59a34e7e4be815f3c5386b4364",
+      "special_tokens_map.json": "b29440bc6626015f7fa12f476d4dc197bb55ae3a17b1b736d436166746708c10"
+    }
+  },
+  "weights": {
+    "clean": "c5bdd955f0cc5e86bd4dd23cd0969d98cf061eb1c81ce43517429d9ae97cb081",
+    "noisy": "31ccf5db36f5b5961f86467015eb0aa7b0351395727fbc72e05e4150abc42269",
+    "random_control": "02eab2efacda8c4aebe25addfc91b3142ff19531ebe2abf6221cd78ca24ef080",
+    "verified": "f7c8243d2a7b1e9ee74d6cfc288a30c03043a8026e5f4e846b708873d0e8b6ba",
+    "prior_matched_noisy": "526bddb0d7835192471bdc5ff074f0dc716b43c1f50655c7cf4a61aa6a984003",
+    "cleanlab_verified": "e53ee8e32fe8b198613948cc5ed6ed6fb07f6a1cad45cdfbea6b353e2846e241",
+    "asymmetric_fn_noisy": "413174d931c3152882907c0ca1fa483084c5d49c98ab06be307a4f967de20b27",
+    "asymmetric_fn_cleanlab": "fc2914d3b26fe9b3a2259d51b5c735d5914296e6d8ce9675bd024613f0085e12"
+  },
+  "mounts": {
+    "clean": {
+      "slug": "thrive-ade-clean",
+      "files": {
+        "adapter_config.json": "adapter_config.json",
+        "adapter_model.safetensors": "adapter_model.safetensors",
+        "config.json": "config.json",
+        "tokenizer.json": "tokenizer.json",
+        "tokenizer_config.json": "tokenizer_config.json",
+        "chat_template.jinja": "chat_template.jinja",
+        "special_tokens_map.json": "special_tokens_map.json"
+      }
+    },
+    "noisy": {
+      "slug": "thrive-ade-baseline",
+      "files": {
+        "adapter_config.json": "adapter_config.json",
+        "adapter_model.safetensors": "adapter_model.safetensors",
+        "config.json": "config.json",
+        "tokenizer.json": "tokenizer.json",
+        "tokenizer_config.json": "tokenizer_config.json",
+        "chat_template.jinja": "chat_template.jinja",
+        "special_tokens_map.json": "special_tokens_map.json"
+      }
+    },
+    "random_control": {
+      "slug": "thrive-ade-random-control",
+      "files": {
+        "adapter_config.json": "adapter_config.json",
+        "adapter_model.safetensors": "adapter_model.safetensors",
+        "config.json": "config.json",
+        "tokenizer.json": "tokenizer.json",
+        "tokenizer_config.json": "tokenizer_config.json",
+        "chat_template.jinja": "chat_template.jinja",
+        "special_tokens_map.json": "special_tokens_map.json"
+      }
+    },
+    "verified": {
+      "slug": "thrive-ade-verified",
+      "files": {
+        "adapter_config.json": "adapter_config.json",
+        "adapter_model.safetensors": "adapter_model.safetensors",
+        "config.json": "config.json",
+        "tokenizer.json": "tokenizer.json",
+        "tokenizer_config.json": "tokenizer_config.json",
+        "chat_template.jinja": "chat_template.jinja",
+        "special_tokens_map.json": "special_tokens_map.json"
+      }
+    },
+    "prior_matched_noisy": {
+      "slug": "thrive-ade-phase-b-2873740890-input",
+      "files": {
+        "adapter_config.json": "prior_matched_noisy--adapter_config.json",
+        "adapter_model.safetensors": "prior_matched_noisy--adapter_model.safetensors",
+        "config.json": "config.json",
+        "tokenizer.json": "tokenizer.json",
+        "tokenizer_config.json": "tokenizer_config.json",
+        "chat_template.jinja": "chat_template.jinja",
+        "special_tokens_map.json": "special_tokens_map.json"
+      }
+    },
+    "cleanlab_verified": {
+      "slug": "thrive-ade-phase-b-2873740890-input",
+      "files": {
+        "adapter_config.json": "cleanlab_verified--adapter_config.json",
+        "adapter_model.safetensors": "cleanlab_verified--adapter_model.safetensors",
+        "config.json": "config.json",
+        "tokenizer.json": "tokenizer.json",
+        "tokenizer_config.json": "tokenizer_config.json",
+        "chat_template.jinja": "chat_template.jinja",
+        "special_tokens_map.json": "special_tokens_map.json"
+      }
+    },
+    "asymmetric_fn_noisy": {
+      "slug": "thrive-ade-phase-b-2873740890-input",
+      "files": {
+        "adapter_config.json": "asymmetric_fn_noisy--adapter_config.json",
+        "adapter_model.safetensors": "asymmetric_fn_noisy--adapter_model.safetensors",
+        "config.json": "config.json",
+        "tokenizer.json": "tokenizer.json",
+        "tokenizer_config.json": "tokenizer_config.json",
+        "chat_template.jinja": "chat_template.jinja",
+        "special_tokens_map.json": "special_tokens_map.json"
+      }
+    },
+    "asymmetric_fn_cleanlab": {
+      "slug": "thrive-ade-phase-b-2873740890-input",
+      "files": {
+        "adapter_config.json": "asymmetric_fn_cleanlab--adapter_config.json",
+        "adapter_model.safetensors": "asymmetric_fn_cleanlab--adapter_model.safetensors",
+        "config.json": "config.json",
+        "tokenizer.json": "tokenizer.json",
+        "tokenizer_config.json": "tokenizer_config.json",
+        "chat_template.jinja": "chat_template.jinja",
+        "special_tokens_map.json": "special_tokens_map.json"
+      }
+    }
+  },
+  "sources": [
+    "adityakymarmishra/thrive-ade-clean",
+    "adityakymarmishra/thrive-ade-baseline",
+    "adityakymarmishra/thrive-ade-random-control",
+    "adityakymarmishra/thrive-ade-verified",
+    "adityakymarmishra/thrive-ade-phase-b-2873740890-input"
+  ],
+  "parity": {
+    "model": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "generation": {
+      "do_sample": false,
+      "temperature": 0.0,
+      "max_new_tokens": 8
+    },
+    "prompt_template": "Does the following sentence from a medical case report describe a drug-related adverse event? Answer with exactly one word: Yes or No.\n\nSentence: {text}",
+    "enable_thinking": false,
+    "batch_size": 16,
+    "dtype": "float16",
+    "prompt_mode": "chat",
+    "synthetic_only": false
+  },
+  "packages": {
+    "transformers": "5.13.0",
+    "peft": "0.19.1",
+    "accelerate": "1.15.0"
+  },
+  "n": 634,
+  "blind_sha256": "f4ca6be26dd4a7b99fd5b3e476cb5bcb32d5b72e979469ea97494af19d75f4cd"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "adityakymarmishra/thrive-phee-0b2ec991af14",
+  "title": "Thrive Phee 0B2Ec991Af14",
+  "code_file": "run.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "adityakymarmishra/thrive-phee-0b2ec991af14-input",
+    "adityakymarmishra/thrive-ade-clean",
+    "adityakymarmishra/thrive-ade-baseline",
+    "adityakymarmishra/thrive-ade-random-control",
+    "adityakymarmishra/thrive-ade-verified",
+    "adityakymarmishra/thrive-ade-phase-b-2873740890-input"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "verification": "All JSON attribute entity IDs per sentence equal the corresponding raw cue IDs. Explicit BRAT event attributes are checked separately. Sentence flags use any event.",
+  "ledger_sha256": "b7c519052bd2b3e2e9161a7c2ae75c9419b6d45ad3be44598b3bf19def380e4e",
+  "all": {
+    "n": 4827,
+    "distinct_prefixes": 1838,
+    "repeated_prefixes": 1412,
+    "max_per_prefix": 11,
+    "negated": {
+      "both": 50,
+      "cue_only": 26,
+      "attribute_only": 18,
+      "neither": 4733
+    },
+    "speculative": {
+      "both": 314,
+      "cue_only": 316,
+      "attribute_only": 10,
+      "neither": 4187
+    }
+  },
+  "retained": {
+    "n": 634,
+    "distinct_prefixes": 235,
+    "repeated_prefixes": 154,
+    "max_per_prefix": 9,
+    "negated": {
+      "both": 13,
+      "cue_only": 14,
+      "attribute_only": 3,
+      "neither": 604
+    },
+    "speculative": {
+      "both": 59,
+      "cue_only": 69,
+      "attribute_only": 0,
+      "neither": 506
+    }
+  }
+}

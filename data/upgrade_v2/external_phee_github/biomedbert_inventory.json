@@ -1,0 +1,26 @@
+{
+  "checked": "2026-12-18T07:28:34.194451+05:30",
+  "job": "adityakymarmishra/thrive-ade-bert-v2/1",
+  "remote_names": [
+    "clean.jsonl",
+    "manifest.json",
+    "noisy.jsonl",
+    "random_control.jsonl",
+    "verified.jsonl"
+  ],
+  "more_pages": false,
+  "local_names": [
+    "clean.jsonl",
+    "independent_audit.json",
+    "manifest.json",
+    "metrics.json",
+    "noisy.jsonl",
+    "random_control.jsonl",
+    "thrive-ade-bert-v2.log",
+    "verified.jsonl"
+  ],
+  "job_source": "src/upgrade_v2/bert_job.py",
+  "job_source_sha256": "429ce2a861086a70161666129138f1cf2972afbbb68dd6de2f547fd853d20450",
+  "saved_trained_weights": false,
+  "decision": "No retraining. The four ADE fine-tuned encoders cannot be evaluated on new inputs from stored predictions."
+}

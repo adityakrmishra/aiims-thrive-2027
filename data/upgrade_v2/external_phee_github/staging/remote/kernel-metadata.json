@@ -1,0 +1,26 @@
+{
+  "id": "adityakymarmishra/thrive-phee-0b2ec991af14",
+  "id_no": 152957411,
+  "title": "Thrive Phee 0B2Ec991Af14",
+  "code_file": "thrive-phee-0b2ec991af14.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "adityakymarmishra/thrive-ade-baseline",
+    "adityakymarmishra/thrive-ade-clean",
+    "adityakymarmishra/thrive-ade-phase-b-2873740890-input",
+    "adityakymarmishra/thrive-ade-random-control",
+    "adityakymarmishra/thrive-ade-verified",
+    "adityakymarmishra/thrive-phee-0b2ec991af14-input"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4"
+}

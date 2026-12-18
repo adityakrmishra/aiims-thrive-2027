@@ -1,0 +1,31 @@
+- **2026-12-17T18:28:25+05:30** External validation. Captured 53 protected files and reviewed original split logic. GitHub connector confirms ZhaoyueSun/PHEE, default branch master. No training or Adaption calls.
+- **2026-12-17T18:28:48+05:30** Read official GitHub tree at 41489b08675d0b63a1eb7cd4f2d1946952833eb1
+- **2026-12-17T18:29:39+05:30** Verified all three official JSON splits, LICENSE and README using their git blob SHA-1 digests.
+- **2026-12-17T18:30:15+05:30** Downloaded and matched 9654 original raw text and annotation files to GitHub's release tree, retaining only data/clean in clean.zip.
+- **2026-12-18T07:28:34+05:30** Earlier approval review failed at usage limit. After the reset, read-only original Kaggle BiomedBERT job listing returned four JSONL files and manifest.json only, no next page. Local files and job source corroborate no trained weights. Free GPU quota 21600 s total, pay to scale disabled. Reviewed all split keys, class counts and raw BRAT text matches.
+- **2026-12-18T07:33:11.506512+05:30** Matched official JSON to raw events and text. Froze 634 PHEE records at SHA-256 e2120d83d24c86a41a12381cc47136166779e3b50dfb1c043efcf9614913437a.
+- **2026-12-18T07:36:09.595679+05:30** External PHEE. All eight archive contents, digests and distinct FP16 fingerprints match prior runs. Prepared 634 blinded rows. Kernel SHA-256 0b2ec991af14f7cbc71f6ab34be604577c4c73beaaeacb98b208a4f26a0c8ed2. No submission.
+- **2026-12-18T07:37:19+05:30** Preflight 5/5 passed, including reconstruction and blinded dataset schema. Of 4,827 records, 4,180 overlap ADE under casefold/whitespace normalization. A further 13 mixed records excluded. All 634 final texts unique, 444 adverse and 190 potential therapeutic. JSON vs raw attributes disagree for 17 negation and 69 speculation flags in the final set. JSON is primary. No PHEE gold labels uploaded.
+- **2026-12-18T07:37:43.450792+05:30** External PHEE. Private dataset adityakymarmishra/thrive-phee-0b2ec991af14-input response Ok 
+- **2026-12-18T07:37:46.418240+05:30** External PHEE. Kaggle reports PHEE ready and all six inputs private
+- **2026-12-18T07:39:45.938580+05:30** External PHEE. Kaggle reports PHEE ready and all six inputs private
+- **2026-12-18T07:39:46.941643+05:30** External PHEE. Free T4 quota checked before submission {"timeUsed": "6864.215.0s", "timeReserved": "0s", "totalTimeAllowed": "21600s", "minimumTimeAllowed": "21600s", "isPayToScaleEnabled": false, "hasEverRun": true}
+- **2026-12-18T07:39:50.328682+05:30** External PHEE. Private Kaggle evaluation https://www.kaggle.com/code/adityakymarmishra/thrive-phee-0b2ec991af14 version 1, errors  []
+- **2026-12-18T07:40:06.321878+05:30** External PHEE. Checked remote script, mounts, T4 and privacy for adityakymarmishra/thrive-phee-0b2ec991af14/1
+- **2026-12-18T07:40:12.140574+05:30** External PHEE. adityakymarmishra/thrive-phee-0b2ec991af14/1 running 
+- **2026-12-18T07:41:16.790361+05:30** External PHEE. Read interrupted. Checking existing version only.
+- **2026-12-18T07:41:58.946664+05:30** External PHEE. Read interrupted. Checking existing version only.
+- **2026-12-18T07:42:31.952393+05:30** External PHEE. Read interrupted. Checking existing version only.
+- **2026-12-18T07:43:40+05:30** Status polling was interrupted. Reconnected to live logs on version 1 and observed clean 634/634 followed by noisy 336/634 with distinct loaded adapter fingerprints. No new submission.
+- **2026-12-18T07:45:18+05:30** Kaggle logs reached 634/634 for each Phase A adapter and started prior_matched_noisy. annotation_layers.py independently matched all 4,827 JSON attribute ID sets to cue spans and confirmed distinct BRAT event-attribute counts. Prepared offline sensitivity checks for BRAT and shared prefixes.
+- **2026-12-18T07:47:57.240870+05:30** External PHEE. Read interrupted. Checking existing version only.
+- **2026-12-18T07:48:28.754075+05:30** External PHEE. Read interrupted. Checking existing version only.
+- **2026-12-18T07:49:09.797883+05:30** External PHEE. Read interrupted. Checking existing version only.
+- **2026-12-18T07:49:39.812997+05:30** External PHEE. Read interrupted. Checking existing version only.
+- **2026-12-18T07:50:20.896685+05:30** External PHEE. adityakymarmishra/thrive-phee-0b2ec991af14/1 complete 
+- **2026-12-18T07:50:52.725980+05:30** External PHEE. Verified original downloads from adityakymarmishra/thrive-phee-0b2ec991af14/1 and aligned 634 local labels per model. Score audit pending.
+- **2026-12-18T07:51:07+05:30** Saw seven full decodes and the eighth start before the separate live log stream ended prematurely. Status monitor reconnected to the existing job and reported complete. Verified 8 high-similarity train pairs, all among the 18 shared-prefix rows. Prepared exploratory prefix-resampling code.
+- **2026-12-18T07:53:19.295079+05:30** External PHEE. Rechecked all eight checkpoint archives, private remote source and local output hashes for adityakymarmishra/thrive-phee-0b2ec991af14/1
+- **2026-12-18T07:53:23+05:30** Opened all eight raw prediction files. Confirmed 634 blinded ordered IDs per model, matching SHA-256 digests, eight distinct FP16 fingerprints and 8519680 bytes allocated after each unload. Read metrics.json and comparisons.json for 6 pairs.
+- **2026-12-18T07:55:21+05:30** 5/5 offline preflights passed again. Independent audit passed, 5072 predictions, 1054 numeric entries, maximum error 2.220446049250313e-16. Confirmed BRAT and 616-row checks. All 53 protected hashes and timestamps match.
+- **2026-12-18T07:57:48+05:30** Completed and cross-checked 10,000 paired prefix bootstrap draws with independent row expansion (max difference 4.44e-16). Opened the saved 11,640-byte EXTERNAL_PHEE_VALIDATION_BRIEF.md, verified 35 local references, 8 overall CSV rows, 6 paired rows and 32 subgroup rows. Rechecked 53 protected files unchanged. No Adaption calls, spending or training. No BiomedBERT weights available.

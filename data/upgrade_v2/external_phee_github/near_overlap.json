@@ -1,0 +1,73 @@
+{
+  "method": "Exploratory Jaccard >= 0.80 over unique casefolded alphanumeric words. All ADE train and held-out sentences screened. Lines are one-based. Word overlap does not prove semantic equivalence.",
+  "n": 634,
+  "unique_matched": 8,
+  "pairs": [
+    {
+      "id": 78,
+      "source_id": "17381671_2",
+      "ade_split": "train",
+      "ade_line": 1461,
+      "jaccard": 0.96,
+      "shared_prefix": true
+    },
+    {
+      "id": 90,
+      "source_id": "17381671_8",
+      "ade_split": "train",
+      "ade_line": 8424,
+      "jaccard": 0.9615384615384616,
+      "shared_prefix": true
+    },
+    {
+      "id": 157,
+      "source_id": "17381671_3",
+      "ade_split": "train",
+      "ade_line": 5532,
+      "jaccard": 0.9473684210526315,
+      "shared_prefix": true
+    },
+    {
+      "id": 244,
+      "source_id": "16923659_2",
+      "ade_split": "train",
+      "ade_line": 14947,
+      "jaccard": 0.9333333333333333,
+      "shared_prefix": true
+    },
+    {
+      "id": 360,
+      "source_id": "17959575_16",
+      "ade_split": "train",
+      "ade_line": 13721,
+      "jaccard": 0.9473684210526315,
+      "shared_prefix": true
+    },
+    {
+      "id": 506,
+      "source_id": "18675768_5",
+      "ade_split": "train",
+      "ade_line": 6088,
+      "jaccard": 0.9393939393939394,
+      "shared_prefix": true
+    },
+    {
+      "id": 621,
+      "source_id": "18675768_4",
+      "ade_split": "train",
+      "ade_line": 10017,
+      "jaccard": 0.9545454545454546,
+      "shared_prefix": true
+    },
+    {
+      "id": 622,
+      "source_id": "18675768_13",
+      "ade_split": "train",
+      "ade_line": 2282,
+      "jaccard": 0.96,
+      "shared_prefix": true
+    }
+  ],
+  "pairs_outside_shared_prefix": 0,
+  "dataset_sha256": "e2120d83d24c86a41a12381cc47136166779e3b50dfb1c043efcf9614913437a"
+}

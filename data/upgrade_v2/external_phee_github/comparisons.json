@@ -1,0 +1,140 @@
+{
+  "seed": 42,
+  "n_bootstrap": 10000,
+  "single_class_draws_replaced": 0,
+  "comparisons": {
+    "cleanlab_verified_vs_noisy": {
+      "mcnemar": {
+        "first_only_correct": 12,
+        "second_only_correct": 37,
+        "p_value": 0.0004697573180081349
+      },
+      "f1": {
+        "delta": -0.04266410082896288,
+        "ci_95_lower": -0.06469450686694238,
+        "ci_95_upper": -0.0217080601326878
+      },
+      "auroc": {
+        "delta": 0.006715267899478405,
+        "ci_95_lower": -0.0021209174719407334,
+        "ci_95_upper": 0.015900445975268632
+      },
+      "auprc": {
+        "delta": 0.0027965804213605505,
+        "ci_95_lower": -0.0014684271017396443,
+        "ci_95_upper": 0.007228327489757354
+      }
+    },
+    "cleanlab_verified_vs_random_control": {
+      "mcnemar": {
+        "first_only_correct": 9,
+        "second_only_correct": 58,
+        "p_value": 6.811497890247055e-10
+      },
+      "f1": {
+        "delta": -0.07911043695924247,
+        "ci_95_lower": -0.10355745775139935,
+        "ci_95_upper": -0.0558464488451982
+      },
+      "auroc": {
+        "delta": 0.003710289236604991,
+        "ci_95_lower": -0.0046407748811813695,
+        "ci_95_upper": 0.012445280487860378
+      },
+      "auprc": {
+        "delta": 0.0015131206760865545,
+        "ci_95_lower": -0.0026079048676258235,
+        "ci_95_upper": 0.005662640864293039
+      }
+    },
+    "cleanlab_verified_vs_prior_matched_noisy": {
+      "mcnemar": {
+        "first_only_correct": 278,
+        "second_only_correct": 7,
+        "p_value": 9.283498023204019e-73
+      },
+      "f1": {
+        "delta": 0.7434143931360263,
+        "ci_95_lower": 0.7047340166436303,
+        "ci_95_upper": 0.7810207758787516
+      },
+      "auroc": {
+        "delta": 0.0452287814129918,
+        "ci_95_lower": 0.02968862830942714,
+        "ci_95_upper": 0.06210115655490052
+      },
+      "auprc": {
+        "delta": 0.01944579815446923,
+        "ci_95_lower": 0.012206106061629965,
+        "ci_95_upper": 0.027413952314512664
+      }
+    },
+    "cleanlab_verified_vs_verified": {
+      "mcnemar": {
+        "first_only_correct": 49,
+        "second_only_correct": 3,
+        "p_value": 1.042677055806962e-11
+      },
+      "f1": {
+        "delta": 0.08439804220696678,
+        "ci_95_lower": 0.0607393970306323,
+        "ci_95_upper": 0.10939428963898354
+      },
+      "auroc": {
+        "delta": -0.00023707918444770826,
+        "ci_95_lower": -0.0018803203805929675,
+        "ci_95_upper": 0.0013922175571244638
+      },
+      "auprc": {
+        "delta": 0.00020845856153817177,
+        "ci_95_lower": -0.0008182365375651035,
+        "ci_95_upper": 0.0013973569510808386
+      }
+    },
+    "cleanlab_verified_vs_clean": {
+      "mcnemar": {
+        "first_only_correct": 53,
+        "second_only_correct": 3,
+        "p_value": 8.137102103233929e-13
+      },
+      "f1": {
+        "delta": 0.09210358056265988,
+        "ci_95_lower": 0.0673924703095751,
+        "ci_95_upper": 0.11855848791771664
+      },
+      "auroc": {
+        "delta": 0.0009305357989566332,
+        "ci_95_lower": -0.0006800922633273781,
+        "ci_95_upper": 0.002584578864928149
+      },
+      "auprc": {
+        "delta": 0.0009461175598453053,
+        "ci_95_lower": -0.00019298260485079986,
+        "ci_95_upper": 0.0024240889514582776
+      }
+    },
+    "asymmetric_fn_cleanlab_vs_asymmetric_fn_noisy": {
+      "mcnemar": {
+        "first_only_correct": 95,
+        "second_only_correct": 1,
+        "p_value": 2.4486242498060206e-27
+      },
+      "f1": {
+        "delta": 0.3432967032967033,
+        "ci_95_lower": 0.2922054724086676,
+        "ci_95_upper": 0.3941541386001032
+      },
+      "auroc": {
+        "delta": 0.010816737790421915,
+        "ci_95_lower": 0.005447951644881716,
+        "ci_95_upper": 0.01668944370844762
+      },
+      "auprc": {
+        "delta": 0.004817212574243612,
+        "ci_95_lower": 0.0022221209386653175,
+        "ci_95_upper": 0.007619933586410554
+      }
+    }
+  },
+  "method": "First minus second. Paired sentence bootstrap with replacement using seed 42. Linear 2.5th and 97.5th percentiles. Replace draws lacking either class. Exact two-sided McNemar tests on greedy correctness. No multiplicity adjustment."
+}

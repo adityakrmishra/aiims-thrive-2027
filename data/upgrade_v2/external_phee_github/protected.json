@@ -1,0 +1,214 @@
+{
+  "ABSTRACT_DRAFT.md": [
+    "f661ab04a674331418c7d16c28ffd8f1a18ff22f42b23f63c68335383803d54c",
+    1797199474670581400
+  ],
+  "EXPERIMENT_PROTOCOL.md": [
+    "fafbf92cf9a2ba9ae337cca2c2a25e03d32f9aca962f1850d7b760fbb5d088c3",
+    1797187259717340700
+  ],
+  "data/trained_models.json": [
+    "6039bba2046a2a5ecbca8e5a0f4b01effbc402dac589815cc152c867b6f88a9c",
+    1797244161347270100
+  ],
+  "data/upgrade_v2/trained_models_phase_b.json": [
+    "293fe9e9a75216df1fc840aa4a8da46ffd85e6f14a8c2f7789f5c28e5bdf02ec",
+    1797510624950932500
+  ],
+  "data/kaggle_evaluation/baseline_raw.json": [
+    "ed62c2def28fb86ecc87fe34f6ea5ca8ce9280ff406e9b0ca388d90e7c7fce25",
+    1797169633000000000
+  ],
+  "data/kaggle_evaluation/eval_predictions.jsonl": [
+    "d21e1a31397123e38ab561838ca993692c98da36de304491f230184712c67cad",
+    1797169633000000000
+  ],
+  "data/kaggle_evaluation/final_results.json": [
+    "46df9b0401f69526c1206c9369cf4611701e1c158005a0f1c78d857ace47462c",
+    1797169633000000000
+  ],
+  "data/kaggle_evaluation/local_audit.json": [
+    "17d8f89de77d018a7caa5e1a42d42089ae9e32ee45b9e4a8e77800e7ea7e457a",
+    1797189577188121600
+  ],
+  "data/kaggle_evaluation/run_manifest.json": [
+    "104e57485f0215e351a4ad1553b55256ef7a94e645a929358b2edb497cbb2ec0",
+    1797169633000000000
+  ],
+  "data/kaggle_evaluation/thrive-ade-evaluation.log": [
+    "cb6f574b5db233729611773377325c47b00304580a33993e067a5f6f973fd67b",
+    1797189522191689700
+  ],
+  "data/kaggle_evaluation/verified_raw.json": [
+    "12676f70cfea8d7a95d33106a270936ab9dcbf09c62ef7b2d919261868db9d45",
+    1797169633000000000
+  ],
+  "data/kaggle_four/baseline_raw.json": [
+    "ed62c2def28fb86ecc87fe34f6ea5ca8ce9280ff406e9b0ca388d90e7c7fce25",
+    1797453765000000000
+  ],
+  "data/kaggle_four/clean_raw.json": [
+    "77a1e83c02a5eb8a3d0efe34d0af939176b7714fccfe4e0a27fcdf7aeeeb4576",
+    1797453765000000000
+  ],
+  "data/kaggle_four/eval_predictions.jsonl": [
+    "6269c85bcbb2d3d1b501787f8a3d228318e038a14a11edf97ce5f1759765fa29",
+    1797453765000000000
+  ],
+  "data/kaggle_four/final_results.json": [
+    "dc7f4528b34685c537087fbf70ad135a3fff6b2a9cca26be299774fba576dbaa",
+    1797453765000000000
+  ],
+  "data/kaggle_four/local_audit.json": [
+    "eb779a4ff706ea641b94970b5223c66f2805033152ec00bb038f17d438591192",
+    1797473628724471200
+  ],
+  "data/kaggle_four/random_control_raw.json": [
+    "273fd8c9c64c59734cf7d04ebc7786494106f8cb878c363f0838694f78f98811",
+    1797453765000000000
+  ],
+  "data/kaggle_four/RESULTS_BRIEF.md": [
+    "e80a7cc5786f8b1b266d3995446e926fc83aeead10ddf89f54d1be028ac85250",
+    1797473682678194900
+  ],
+  "data/kaggle_four/run_manifest.json": [
+    "6f577ac56975d43c84ed6e4562db95a7e0dd49eb21f39d6ec4fb35cffaa68c24",
+    1797453765000000000
+  ],
+  "data/kaggle_four/thrive-ade-four.log": [
+    "01f8f8639f2057a9c36f596e129c94cf3fee86d22f9bf73137cca5fd16f5dfc8",
+    1797473602708232000
+  ],
+  "data/kaggle_four/verified_raw.json": [
+    "12676f70cfea8d7a95d33106a270936ab9dcbf09c62ef7b2d919261868db9d45",
+    1797453765000000000
+  ],
+  "data/upgrade_v2/logits_four/clean.jsonl": [
+    "b0f4a06c3caf04d6803824c8b707b490633e8b05e8613b5a0f0a25fac68401b0",
+    1797469908000000000
+  ],
+  "data/upgrade_v2/logits_four/independent_audit.json": [
+    "3ff7e22a28505e8982c804323c2ea5e3be21b968b29837467c7ae5d415d56ec1",
+    1797489805141965600
+  ],
+  "data/upgrade_v2/logits_four/manifest.json": [
+    "b5a2c3fd1bdf38e78d237d485afd6c3e015dd746d0612f01758bfb9491b3f56f",
+    1797469908000000000
+  ],
+  "data/upgrade_v2/logits_four/metrics.json": [
+    "4561dba995c119c46a510f0d2961fc4445b2b4455c8959e55ba099a8b28ec207",
+    1797489784447637400
+  ],
+  "data/upgrade_v2/logits_four/noisy.jsonl": [
+    "fd19a16d2ad8d91203a9f10f08ca8299c77c6f333d45ab5ead5b6ff6c642c0b9",
+    1797469908000000000
+  ],
+  "data/upgrade_v2/logits_four/random_control.jsonl": [
+    "a5a8404fcc097d04ec216bbc6f8218b5323d241f4cb06b908b9ddd6e0c7ed712",
+    1797469908000000000
+  ],
+  "data/upgrade_v2/logits_four/thrive-ade-logits-v2.log": [
+    "921ba2e384f4a811b8c64acfd2c3b15ec5ea744553e82bee486c65aa38b755fd",
+    1797489764353915200
+  ],
+  "data/upgrade_v2/logits_four/verified.jsonl": [
+    "a13d70696c35840907fee6d6fc2bf4686378d7725b5eaee342c6338342183a83",
+    1797469908000000000
+  ],
+  "data/upgrade_v2/kaggle_phase_b/ade_metrics.csv": [
+    "8b44c558d6c870752f3594633c5d2efb80d6e69ac902e97e7b5cefa995e22c6c",
+    1797511781392369400
+  ],
+  "data/upgrade_v2/kaggle_phase_b/asymmetric_fn_cleanlab.jsonl": [
+    "a9022082063432d0dec906b5526206bd5fd256a1cbb227ecc36f8026b9e53436",
+    1797491806000000000
+  ],
+  "data/upgrade_v2/kaggle_phase_b/asymmetric_fn_noisy.jsonl": [
+    "ec8ea0206e19b544bf2852341d0162e9552c905ccdc06619efd8395ebbd6c758",
+    1797491806000000000
+  ],
+  "data/upgrade_v2/kaggle_phase_b/brief_checks.json": [
+    "3f81dcc61cf6cd2ea48d7630e4f32022e4ec4d490af5324ef4d5b32d78f5fcf8",
+    1797511781902756700
+  ],
+  "data/upgrade_v2/kaggle_phase_b/cleanlab_verified.jsonl": [
+    "55bd86c86b01f0da3019fc52794bab666196c51a94c6ed332c8129218adcf202",
+    1797491806000000000
+  ],
+  "data/upgrade_v2/kaggle_phase_b/comparisons.json": [
+    "3e9df3d0d3183d35c783534e413d444add02f092153cc96d469a5257ef6330b6",
+    1797511681271610100
+  ],
+  "data/upgrade_v2/kaggle_phase_b/download_receipt.json": [
+    "4aa5644802301437a172a12b2c9acc32b8d15f45ef4db56e70fc1229ad0830fd",
+    1797511636501163100
+  ],
+  "data/upgrade_v2/kaggle_phase_b/greedy_diagnostic.json": [
+    "dee538c761ff49b4c8c5ca6076ec7e6957544822ca9be0a35ba4b32d68c89d25",
+    1797511781386345100
+  ],
+  "data/upgrade_v2/kaggle_phase_b/independent_audit.json": [
+    "01afe1a7c202cea6f7a89c5ede21a4e86b726b7c8be74ef1463108e1f0c6d0d1",
+    1797511715175373300
+  ],
+  "data/upgrade_v2/kaggle_phase_b/manifest.json": [
+    "89b6be02ac07fe4e3a62fe598bd12e385de8339216a6529067204bb4759a89ff",
+    1797491805000000000
+  ],
+  "data/upgrade_v2/kaggle_phase_b/metrics.json": [
+    "02011cc6e487d58ef272b11951571556353d7941ea12f8e732ff72befb8cbfd4",
+    1797511681246949600
+  ],
+  "data/upgrade_v2/kaggle_phase_b/paired_contrasts.csv": [
+    "a797c2000344edbabe503f7f2a34190fb058ba5a0d447d8884503a706c617901",
+    1797511781812632300
+  ],
+  "data/upgrade_v2/kaggle_phase_b/PHASE_B_COMPLETE_RESULTS_BRIEF.md": [
+    "23e66e59077570cf27f068a4a37fb140628ba4f2945b465b0a42abdbcc04f4a7",
+    1797511781828223100
+  ],
+  "data/upgrade_v2/kaggle_phase_b/prior_matched_noisy.jsonl": [
+    "e2cb1743546abcc18cf51df518f1b2ce15ac26e48f805c537368855f43e2503e",
+    1797491806000000000
+  ],
+  "data/upgrade_v2/kaggle_phase_b/thresholds.csv": [
+    "58947bdeefe390e0417541b0db200226bd2d1509a26fd9350606bc1ef976cb65",
+    1797511781393607400
+  ],
+  "data/upgrade_v2/kaggle_phase_b/thrive-ade-phase-b-2873740890.log": [
+    "0aff391b7601beb89ab6bae342c64037d0984891c254a26d3cf88880ebe05c4e",
+    1797511636128328700
+  ],
+  "data/upgrade_v2/biomedbert_four/clean.jsonl": [
+    "b172904158ab3f9fda8e5a38e37f4b4e747c5a0788201ad4ce9a08956cc25043",
+    1797469799000000000
+  ],
+  "data/upgrade_v2/biomedbert_four/independent_audit.json": [
+    "d187c61a03617cbfae5cfe46eb6d4cd97f1cfa02524d625fe664166cab93a296",
+    1797489666131789300
+  ],
+  "data/upgrade_v2/biomedbert_four/manifest.json": [
+    "f3a4777423792ac9d5fc1e3b59c1db3b1a604306217e4956b8eab6891ad5ff8e",
+    1797469799000000000
+  ],
+  "data/upgrade_v2/biomedbert_four/metrics.json": [
+    "fc573a1b024dca060e14ba0591e41c14338ad5968400823c10ca3802b91ee96e",
+    1797489664746124900
+  ],
+  "data/upgrade_v2/biomedbert_four/noisy.jsonl": [
+    "7e19485d7700c879d4712f563bed5aac69b4121b70943e863ab29daeacba5414",
+    1797469799000000000
+  ],
+  "data/upgrade_v2/biomedbert_four/random_control.jsonl": [
+    "36df398bbfe0d232761205cae31a7e2d70d09740dc0892f2e8744b44ccb6e4fe",
+    1797469799000000000
+  ],
+  "data/upgrade_v2/biomedbert_four/thrive-ade-bert-v2.log": [
+    "086216418950d13fe54da73b7dda0d3c983f9d0cdbbadeed901e44f408a99490",
+    1797489652265510200
+  ],
+  "data/upgrade_v2/biomedbert_four/verified.jsonl": [
+    "63b6ecac5aa0984e18a4b18e7d5fefd9f79ea1f789786ce9ffc3faa0d464dfda",
+    1797469799000000000
+  ]
+}

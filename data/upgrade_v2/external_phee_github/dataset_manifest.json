@@ -1,0 +1,341 @@
+{
+  "repository": "https://github.com/ZhaoyueSun/PHEE",
+  "commit": "41489b08675d0b63a1eb7cd4f2d1946952833eb1",
+  "license": "MIT (repository LICENSE)",
+  "files": {
+    "clean.zip": "c806d84afb9f37c7f96dab346f4f8089533f67d8eafdc2493ce7763a78199375",
+    "dev.json": "e1e24c0dfbe6f624e590a26d294f3082d0142ffc28b9da56761f1dd45e96aa53",
+    "LICENSE": "0496a9a5addf622bb0b909f116a5279554f4982c4ff2f3c04cc2dfb5b7e28302",
+    "README.md": "df4989a2fef63dd48df40466fe75e447b4cabcd1031db5022079e8c4bf3c14bd",
+    "test.json": "ca7e24a88f62e8201583e14f206cd4df5c543acc627abd195bea4df8acd9afdf",
+    "train.json": "a2d6cbdae3d95cb3a7e13439164c002041061f6f9823608af483c82d17a31f2b"
+  },
+  "ade_files": {
+    "train": {
+      "sha256": "f3aa046f997ce74cd34e08c47e365a40083ec9e0fea99bde7339e3861a75f06c",
+      "sentences": 17761
+    },
+    "test": {
+      "sha256": "a974e2868d9f1077b6b5e30f90b64a03a4bcab41c313977e18b81fb02335f1ae",
+      "sentences": 3135
+    }
+  },
+  "ade_distinct_texts": 20896,
+  "ade_distinct_normalized": 20895,
+  "schema": "One JSON object per line. Use context and annotations[0].events[].event_type. Any true Negated.value or Speculated.value marks a sentence for that subgroup, without changing its class. BRAT Combination describes treatment structure and is absent from the JSON event type list.",
+  "event_fields": {
+    "event_id": 5019,
+    "event_type": 5019,
+    "Trigger": 5019,
+    "Treatment": 5018,
+    "Effect": 4593,
+    "Subject": 2424,
+    "Speculated": 633,
+    "Severity": 412,
+    "Negated": 76
+  },
+  "raw_attributes": {
+    "Speculated": 327,
+    "Severity": 337,
+    "Negated": 68
+  },
+  "rule": "Pool train/dev/test in source line order. Exclude ADE exact or casefold + collapsed whitespace matches first, then mixed types, conflicting normalized duplicates, then equivalent duplicates after first. No tuning.",
+  "source": {
+    "sentences": 4827,
+    "event_counts": {
+      "Adverse_event": 4485,
+      "Potential_therapeutic_event": 534
+    },
+    "adverse_only": 4304,
+    "therapeutic_only": 413,
+    "mixed": 110,
+    "official_is_mult_event": 813,
+    "multi_binary_events": 183,
+    "binary_events_per_row": {
+      "1": 4644,
+      "2": 176,
+      "4": 2,
+      "3": 5
+    },
+    "raw_combinations": 660,
+    "json_flag_events": {
+      "negated": 76,
+      "speculative": 633
+    },
+    "json_flag_sentences": {
+      "negated": 76,
+      "speculative": 630
+    },
+    "both_flags": 11,
+    "raw_brat_flags": {
+      "negated": 68,
+      "speculative": 324
+    },
+    "flag_disagreements": {
+      "negated": 44,
+      "speculative": 326
+    },
+    "overlap": {
+      "train": {
+        "exact": 3542,
+        "normalized": 3542
+      },
+      "test": {
+        "exact": 637,
+        "normalized": 638
+      },
+      "all": {
+        "exact": 4179,
+        "normalized": 4180
+      }
+    },
+    "exclusive_disposition": {
+      "ade_exact": 4179,
+      "retained": 634,
+      "mixed_only": 13,
+      "ade_normalized_only": 1
+    }
+  },
+  "by_split": {
+    "train": {
+      "sentences": 2898,
+      "event_counts": {
+        "Adverse_event": 2710,
+        "Potential_therapeutic_event": 296
+      },
+      "adverse_only": 2605,
+      "therapeutic_only": 229,
+      "mixed": 64,
+      "official_is_mult_event": 459,
+      "multi_binary_events": 102,
+      "binary_events_per_row": {
+        "1": 2796,
+        "2": 98,
+        "4": 2,
+        "3": 2
+      },
+      "raw_combinations": 380,
+      "json_flag_events": {
+        "negated": 40,
+        "speculative": 367
+      },
+      "json_flag_sentences": {
+        "negated": 40,
+        "speculative": 364
+      },
+      "both_flags": 4,
+      "raw_brat_flags": {
+        "negated": 42,
+        "speculative": 189
+      },
+      "flag_disagreements": {
+        "negated": 22,
+        "speculative": 189
+      },
+      "overlap": {
+        "train": {
+          "exact": 2159,
+          "normalized": 2159
+        },
+        "test": {
+          "exact": 389,
+          "normalized": 390
+        },
+        "all": {
+          "exact": 2548,
+          "normalized": 2549
+        }
+      },
+      "exclusive_disposition": {
+        "ade_exact": 2548,
+        "retained": 341,
+        "mixed_only": 8,
+        "ade_normalized_only": 1
+      }
+    },
+    "dev": {
+      "sentences": 961,
+      "event_counts": {
+        "Adverse_event": 886,
+        "Potential_therapeutic_event": 117
+      },
+      "adverse_only": 848,
+      "therapeutic_only": 91,
+      "mixed": 22,
+      "official_is_mult_event": 190,
+      "multi_binary_events": 41,
+      "binary_events_per_row": {
+        "1": 920,
+        "2": 40,
+        "3": 1
+      },
+      "raw_combinations": 152,
+      "json_flag_events": {
+        "negated": 18,
+        "speculative": 143
+      },
+      "json_flag_sentences": {
+        "negated": 18,
+        "speculative": 143
+      },
+      "both_flags": 4,
+      "raw_brat_flags": {
+        "negated": 15,
+        "speculative": 75
+      },
+      "flag_disagreements": {
+        "negated": 9,
+        "speculative": 68
+      },
+      "overlap": {
+        "train": {
+          "exact": 677,
+          "normalized": 677
+        },
+        "test": {
+          "exact": 121,
+          "normalized": 121
+        },
+        "all": {
+          "exact": 798,
+          "normalized": 798
+        }
+      },
+      "exclusive_disposition": {
+        "ade_exact": 798,
+        "retained": 160,
+        "mixed_only": 3
+      }
+    },
+    "test": {
+      "sentences": 968,
+      "event_counts": {
+        "Adverse_event": 889,
+        "Potential_therapeutic_event": 121
+      },
+      "adverse_only": 851,
+      "therapeutic_only": 93,
+      "mixed": 24,
+      "official_is_mult_event": 164,
+      "multi_binary_events": 40,
+      "binary_events_per_row": {
+        "1": 928,
+        "2": 38,
+        "3": 2
+      },
+      "raw_combinations": 128,
+      "json_flag_events": {
+        "negated": 18,
+        "speculative": 123
+      },
+      "json_flag_sentences": {
+        "negated": 18,
+        "speculative": 123
+      },
+      "both_flags": 3,
+      "raw_brat_flags": {
+        "negated": 11,
+        "speculative": 60
+      },
+      "flag_disagreements": {
+        "negated": 13,
+        "speculative": 69
+      },
+      "overlap": {
+        "train": {
+          "exact": 706,
+          "normalized": 706
+        },
+        "test": {
+          "exact": 127,
+          "normalized": 127
+        },
+        "all": {
+          "exact": 833,
+          "normalized": 833
+        }
+      },
+      "exclusive_disposition": {
+        "ade_exact": 833,
+        "retained": 133,
+        "mixed_only": 2
+      }
+    }
+  },
+  "exact_unique": 4825,
+  "normalized_unique": 4824,
+  "overlapping_mixed": 97,
+  "normalized_duplicate_groups": 3,
+  "duplicate_excess": 3,
+  "final": {
+    "sentences": 634,
+    "event_counts": {
+      "Adverse_event": 456,
+      "Potential_therapeutic_event": 196
+    },
+    "adverse_only": 444,
+    "therapeutic_only": 190,
+    "mixed": 0,
+    "official_is_mult_event": 303,
+    "multi_binary_events": 16,
+    "binary_events_per_row": {
+      "1": 618,
+      "2": 14,
+      "3": 2
+    },
+    "raw_combinations": 297,
+    "json_flag_events": {
+      "negated": 27,
+      "speculative": 129
+    },
+    "json_flag_sentences": {
+      "negated": 27,
+      "speculative": 128
+    },
+    "both_flags": 6,
+    "raw_brat_flags": {
+      "negated": 16,
+      "speculative": 59
+    },
+    "flag_disagreements": {
+      "negated": 17,
+      "speculative": 69
+    },
+    "overlap": {
+      "train": {
+        "exact": 0,
+        "normalized": 0
+      },
+      "test": {
+        "exact": 0,
+        "normalized": 0
+      },
+      "all": {
+        "exact": 0,
+        "normalized": 0
+      }
+    },
+    "exclusive_disposition": {
+      "retained": 634
+    }
+  },
+  "evaluation_sha256": "e2120d83d24c86a41a12381cc47136166779e3b50dfb1c043efcf9614913437a",
+  "selection_audit_sha256": "b7c519052bd2b3e2e9161a7c2ae75c9419b6d45ad3be44598b3bf19def380e4e",
+  "punctuation_ignored_remaining_overlap": 0,
+  "retained_rows_sharing_id_prefix_with_excluded_ade_matches": {
+    "train": 18,
+    "test": 6,
+    "all": 18
+  },
+  "retained_distinct_id_prefixes": 235,
+  "flag_classes": {
+    "negated": {
+      "1": 21,
+      "0": 6
+    },
+    "speculative": {
+      "1": 117,
+      "0": 11
+    }
+  }
+}
